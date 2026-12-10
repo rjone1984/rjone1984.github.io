@@ -1,0 +1,13 @@
+{
+  "policy": "chronological-review-v1",
+  "families": {
+    "flat": {
+      "verified_races": 8,
+      "status": "collecting"
+    },
+    "jumps": {
+      "verified_races": 9,
+      "status": "collecting"
+    }
+  }
+}

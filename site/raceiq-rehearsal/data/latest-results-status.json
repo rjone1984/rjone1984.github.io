@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T20:48:49Z",
+  "provider_races": 24,
+  "reason": "no_pre_race_forecasts",
+  "source": "The Racing API",
+  "check_url": "https://github.com/rjone1984/RaceIQ/actions/runs/48158008998"
+}

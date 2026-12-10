@@ -1,2 +1,3 @@
-# rjone1984.github.io
-Static site files for RaceIQ. Prediction source is kept separately.
+# RaceIQ site
+
+This repository contains only the public site files. The RaceIQ prediction engine runs separately.
