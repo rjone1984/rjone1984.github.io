@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title credit">
+  <title id="title">RaceIQ — The Rail</title>
+  <desc id="credit">Created by Rob Jones</desc>
+  <rect width="128" height="128" rx="25" fill="#041639"/>
+  <g transform="translate(-20 -9) scale(.134)">
+    <path fill="#fafbff" d="M315 779C390 611 548 432 707 313 590 347 510 412 437 480 375 497 319 521 264 556 325 473 407 411 488 362l-69 4c83-69 185-105 299-105l91-81-27 93 90 89 13 22 117 135q6 8 2 20l-14 38-25-19q-10-15-12-3-2 6 6 13l21 17-11 11q-10 9-34 5l-18-5-16-34-78-33c-55 13-101-4-132-56-15 45-22 107-16 148-172 21-295 72-360 158z"/>
+    <path fill="#041639" d="m790 362 57 18 26 45-20-13-30-9z"/>
+    <path fill="#0bc65f" d="M323 825C402 701 610 645 864 630c6 0 11 19 4 33l-104 13v103h-29v-98c-65 12-125 27-180 47v128h-31V739c-68 31-115 72-145 113-7 11-44-1-56-18q-3-4 0-9z"/>
+  </g>
+</svg>

@@ -1,0 +1,3900 @@
+{
+  "generated_at": "2026-12-10T08:30:13.501461+00:00",
+  "sealed_at": "2026-12-10T08:30:15.341102+00:00",
+  "forecast_date": "2026-12-10",
+  "forecast_policy": "morning-lock-free-results-v1",
+  "source": "The Racing API",
+  "model_version": "api-form-v1-unvalidated",
+  "races": [
+    {
+      "race_id": "rac_32307104271",
+      "course": "Newcastle",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T12:45:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.337125+00:00",
+      "snapshot_id": "a4e1dceab647a661e94af106bfedf7022fa24efb82b3369e845c6e7144add830",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_41346277",
+          "horse": "Travis Wheatley",
+          "probability": 0.12337746932431908,
+          "form": "13-837",
+          "jockey": "Jack Power",
+          "trainer": "Adam Nicol",
+          "rating": "100",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_40919445",
+          "horse": "Imperial Trooper",
+          "probability": 0.12814382606559838,
+          "form": "5333",
+          "jockey": "Luke Scott(3)",
+          "trainer": "Jennie Candlish",
+          "rating": "100",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_43002680",
+          "horse": "Donegal",
+          "probability": 0.1193326747672062,
+          "form": "27-4",
+          "jockey": "Daire McConville(3)",
+          "trainer": "Charlie Longsdon",
+          "rating": "99",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_41190149",
+          "horse": "Betteryouthanme",
+          "probability": 0.12003939023908972,
+          "form": "5-3135",
+          "jockey": "William Shanahan",
+          "trainer": "R. Mike Smith",
+          "rating": "93",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_38188808",
+          "horse": "Jolyjump",
+          "probability": 0.09739165952601567,
+          "form": "48-974",
+          "jockey": "Ben Smith(3)",
+          "trainer": "R. Mike Smith",
+          "rating": "92",
+          "weight_lbs": "160",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50936081",
+          "horse": "Born Like Me",
+          "probability": 0.10044373487057054,
+          "form": "0-5426",
+          "jockey": "Oscar Palmer(3)",
+          "trainer": "Joel Parkinson & Sue Smith",
+          "rating": "90",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50339793",
+          "horse": "Jedhi Knight",
+          "probability": 0.08131392616351843,
+          "form": "378-96",
+          "jockey": "Tom Midgley",
+          "trainer": "Paul Midgley",
+          "rating": "84",
+          "weight_lbs": "152",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_29509676",
+          "horse": "National Question",
+          "probability": 0.085202117781601,
+          "form": "16-587",
+          "jockey": "Joshua Thompson",
+          "trainer": "Adam Nicol",
+          "rating": "84",
+          "weight_lbs": "152",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_412652912",
+          "horse": "Snapaudaciaheros",
+          "probability": 0.08606114535771746,
+          "form": "P17358",
+          "jockey": "Benjamin Macey",
+          "trainer": "Rebecca Menzies",
+          "rating": "83",
+          "weight_lbs": "151",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_29523151",
+          "horse": "Jeepydoff Meel",
+          "probability": 0.05869405590436358,
+          "form": "49-R44",
+          "jockey": "Dominic Hislop(5)",
+          "trainer": "Lisa Harrison",
+          "rating": "72",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307106208",
+      "course": "Newcastle",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T13:15:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.337421+00:00",
+      "snapshot_id": "eb632c012d2b11a9c961405b1b8fd1c729b9be5bc43ca1d01b618355c227b545",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_47531491",
+          "horse": "Avide",
+          "probability": 0.09927033159306636,
+          "form": "4",
+          "jockey": "Brian Hughes",
+          "trainer": "Donald McCain",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395001414",
+          "horse": "Beluga Lagoon",
+          "probability": 0.0931471112021724,
+          "form": "U156",
+          "jockey": "Mr Thomas Easterby(7)",
+          "trainer": "Tim Easterby",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_49757722",
+          "horse": "Chisum",
+          "probability": 0.10065870536487258,
+          "form": "9/43-2",
+          "jockey": "William Shanahan(5)",
+          "trainer": "Jennie Candlish",
+          "rating": "109",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395067123",
+          "horse": "Forbidden Cargo",
+          "probability": 0.06830870610867097,
+          "form": "P7",
+          "jockey": "Tom Midgley(3)",
+          "trainer": "Mark Walford",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_57758428",
+          "horse": "Icy Glen",
+          "probability": 0.08883099570267546,
+          "form": "60-6",
+          "jockey": "Peter Kavanagh",
+          "trainer": "Joel Parkinson & Sue Smith",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50556499",
+          "horse": "Kaldoun des Rocs",
+          "probability": 0.11684482248257927,
+          "form": "/33-52",
+          "jockey": "Tristan Durrell",
+          "trainer": "Dan Skelton",
+          "rating": "115",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_58347534",
+          "horse": "Pedro The Poet",
+          "probability": 0.08798900207751169,
+          "form": "60-7",
+          "jockey": "Callum Bewley",
+          "trainer": "Nicky Richards",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395517699",
+          "horse": "Twentysixsoldiers",
+          "probability": 0.10150103273237039,
+          "form": "3-4",
+          "jockey": "Sean Quinlan",
+          "trainer": "Billy Aprahamian",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_22568434",
+          "horse": "Vino Victrix",
+          "probability": 0.09537788621576739,
+          "form": "/-",
+          "jockey": "Derek Fox",
+          "trainer": "Lucinda Russell & Michael Scudamore",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 9,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_65642563",
+          "horse": "Who's The Goat",
+          "probability": 0.04929618777161682,
+          "form": "UP",
+          "jockey": "Conor O'Farrell",
+          "trainer": "Micky Hammond & Becky Smith",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_17396664999",
+          "horse": "Red Savannah",
+          "probability": 0.09877521874869663,
+          "form": "-",
+          "jockey": "Bruce Lynn",
+          "trainer": "N. W. Alexander",
+          "rating": "-",
+          "weight_lbs": "151",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 11,
+          "reasons": [
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307110082",
+      "course": "Newcastle",
+      "type": "Chase",
+      "scheduled_off": "2026-12-10T13:45:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.337655+00:00",
+      "snapshot_id": "1952ba1d584e55aea3d0d1db820fb072a29f352687daa8b4a0f6de3ee05a4f15",
+      "review_applied": false,
+      "handicap": null,
+      "runners": [
+        {
+          "id": "hrs_47807109",
+          "horse": "Carlenrig",
+          "probability": 0.38829601255182244,
+          "form": "/21F-2",
+          "jockey": "Tristan Durrell",
+          "trainer": "Dan Skelton",
+          "rating": "138",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight equal to field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_51185890",
+          "horse": "Green Angel",
+          "probability": 0.20474554570470047,
+          "form": "/443-4",
+          "jockey": "J. J. Slevin",
+          "trainer": "S. R. B. Crawford",
+          "rating": "113",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight equal to field average"
+          ]
+        },
+        {
+          "id": "hrs_40786627",
+          "horse": "Joltin N Jiving",
+          "probability": 0.1909246941447347,
+          "form": "52-43U",
+          "jockey": "Peter Kavanagh",
+          "trainer": "Donald McCain",
+          "rating": "116",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight equal to field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_38073987",
+          "horse": "Lawrenny",
+          "probability": 0.21603374759874244,
+          "form": "/P5-43",
+          "jockey": "Sean Quinlan",
+          "trainer": "Jennie Candlish",
+          "rating": "121",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight equal to field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307108145",
+      "course": "Newcastle",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T14:15:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.337824+00:00",
+      "snapshot_id": "b4fd57afc3dc8205e179e669dc267400ccbb7cf560fd0876ce37ce7716bdd99b",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_40394452",
+          "horse": "Glen Road",
+          "probability": 0.1141654806137687,
+          "form": "642P-P",
+          "jockey": "Peter Kavanagh",
+          "trainer": "Joel Parkinson & Sue Smith",
+          "rating": "117",
+          "weight_lbs": "170",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_20662383",
+          "horse": "Evaluation",
+          "probability": 0.16400078303523982,
+          "form": "24-232",
+          "jockey": "Brian Hughes",
+          "trainer": "Adam Nicol",
+          "rating": "114",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_32682636",
+          "horse": "Double Digits",
+          "probability": 0.14461765889496353,
+          "form": "-22533",
+          "jockey": "Joshua Thompson(5)",
+          "trainer": "Ann Hamilton",
+          "rating": "111",
+          "weight_lbs": "164",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_47773922",
+          "horse": "El Gavilan",
+          "probability": 0.11590374837800468,
+          "form": "15P-55",
+          "jockey": "Tristan Durrell",
+          "trainer": "Dan Skelton",
+          "rating": "110",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_37774611",
+          "horse": "Just Call Me Lucy",
+          "probability": 0.14951949085927568,
+          "form": "42515-",
+          "jockey": "Jamie Hamilton",
+          "trainer": "Mark Walford",
+          "rating": "108",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_58196530",
+          "horse": "Flaming Norman",
+          "probability": 0.09444516018662735,
+          "form": "940P-5",
+          "jockey": "Ryan Mania",
+          "trainer": "Adam Nicol",
+          "rating": "104",
+          "weight_lbs": "157",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_35596610",
+          "horse": "Vanilla Dancer",
+          "probability": 0.1311271546634084,
+          "form": "-49613",
+          "jockey": "Danny McMenamin",
+          "trainer": "Chris Grant",
+          "rating": "102",
+          "weight_lbs": "155",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_55061580",
+          "horse": "Largy Meadow",
+          "probability": 0.08622052336871175,
+          "form": "2P-296",
+          "jockey": "Ben Smith(5)",
+          "trainer": "R. Mike Smith",
+          "rating": "95",
+          "weight_lbs": "148",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307112019",
+      "course": "Newcastle",
+      "type": "Chase",
+      "scheduled_off": "2026-12-10T14:45:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338024+00:00",
+      "snapshot_id": "f98c213ab66f19ffd930b1bdf2e3b1399a8f79b6e754f4a17c150752ebed36bc",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_34252841",
+          "horse": "Diamond Dealer",
+          "probability": 0.11758090119698404,
+          "form": "1P21-5",
+          "jockey": "Tristan Durrell",
+          "trainer": "Dan Skelton",
+          "rating": "122",
+          "weight_lbs": "170",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_23596622",
+          "horse": "Twoshotsoftequila",
+          "probability": 0.07960895746510753,
+          "form": "11/PP-",
+          "jockey": "Shane Fitzgerald",
+          "trainer": "Rebecca Menzies",
+          "rating": "118",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_33644842",
+          "horse": "Hombre de Guerra",
+          "probability": 0.1001958346560597,
+          "form": "863-43",
+          "jockey": "Patrick Wadge",
+          "trainer": "Lucinda Russell & Michael Scudamore",
+          "rating": "118",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_38979192",
+          "horse": "Tanking Along",
+          "probability": 0.13099073787900908,
+          "form": "225114",
+          "jockey": "Brian Hughes",
+          "trainer": "Patrick Neville",
+          "rating": "118",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_34745928",
+          "horse": "Move With The Beat",
+          "probability": 0.12686539182723117,
+          "form": "11-152",
+          "jockey": "Sean Quinlan",
+          "trainer": "Lizzie Quinlan",
+          "rating": "116",
+          "weight_lbs": "164",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_32911074",
+          "horse": "Looking Splendid",
+          "probability": 0.11758090119698404,
+          "form": "12-314",
+          "jockey": "Ryan Mania",
+          "trainer": "Gary Rutherford",
+          "rating": "115",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_39996481",
+          "horse": "Irish Champ",
+          "probability": 0.10147627529115322,
+          "form": "43272-",
+          "jockey": "J. J. Slevin",
+          "trainer": "S. R. B. Crawford",
+          "rating": "115",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_20049841",
+          "horse": "Geryville",
+          "probability": 0.09074156365794338,
+          "form": "135-85",
+          "jockey": "Conor O'Farrell",
+          "trainer": "Micky Hammond & Becky Smith",
+          "rating": "114",
+          "weight_lbs": "162",
+          "draw": "0",
+          "age": "10",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_34073158",
+          "horse": "Always A Reason",
+          "probability": 0.08993854623466016,
+          "form": "11525-",
+          "jockey": "Danny McMenamin",
+          "trainer": "Rebecca Menzies",
+          "rating": "106",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_34253688",
+          "horse": "Tommys Law",
+          "probability": 0.04502089059486772,
+          "form": "22P/UP",
+          "jockey": "Derek Fox",
+          "trainer": "Lucinda Russell & Michael Scudamore",
+          "rating": "100",
+          "weight_lbs": "148",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307113956",
+      "course": "Newcastle",
+      "type": "NH Flat",
+      "scheduled_off": "2026-12-10T15:15:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338197+00:00",
+      "snapshot_id": "fae2ad6d647b6e6f12a7be7e6734ae0f52b1bd9583b5bfbe86e6b80bf447ca03",
+      "review_applied": false,
+      "handicap": null,
+      "runners": [
+        {
+          "id": "hrs_17396722364",
+          "horse": "Cashmere Baby",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Callum Bewley",
+          "trainer": "Ewan Whillans",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 1,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396723407",
+          "horse": "Delta Lion",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Oscar Palmer(5)",
+          "trainer": "Andrew Crook",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_52710399",
+          "horse": "Fleet Street Flyer",
+          "probability": 0.08908059406783589,
+          "form": "4-",
+          "jockey": "Nathan Moscrop",
+          "trainer": "David Thompson",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395340389",
+          "horse": "I'll Start Monday",
+          "probability": 0.10880328329300122,
+          "form": "2",
+          "jockey": "Conor O'Farrell",
+          "trainer": "John Dawson",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396724450",
+          "horse": "Le Sebliarno",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Joshua Thompson(5)",
+          "trainer": "Micky Hammond & Becky Smith",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 5,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17394131552",
+          "horse": "Maliko des Pins",
+          "probability": 0.09522173056230594,
+          "form": "3",
+          "jockey": "Brian Hughes",
+          "trainer": "Lucinda Hughes",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396221724",
+          "horse": "Master Jo",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Toby Wynne",
+          "trainer": "Oliver Greenall & Josh Guerriero",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396191477",
+          "horse": "Sometouch",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Sean Quinlan",
+          "trainer": "Daragh Bourke",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396223810",
+          "horse": "Timberwacker",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "Danny McMenamin",
+          "trainer": "Nicky Richards",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 9,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396192520",
+          "horse": "York Hall",
+          "probability": 0.08558769401379182,
+          "form": "",
+          "jockey": "J. J. Slevin",
+          "trainer": "S. R. B. Crawford",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 10,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_57504363",
+          "horse": "Milano Lady",
+          "probability": 0.10778053398031426,
+          "form": "3-2",
+          "jockey": "Joe Williamson",
+          "trainer": "Philip Kirby",
+          "rating": "-",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307115893",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T12:35:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338294+00:00",
+      "snapshot_id": "b2ec3c3eebcb83f087c73c841b1f119fc110b17e16a710c12a753f7ad496c9c6",
+      "review_applied": false,
+      "handicap": null,
+      "runners": [
+        {
+          "id": "hrs_17395612612",
+          "horse": "Hera d'Inor",
+          "probability": 0.40508405949637055,
+          "form": "1",
+          "jockey": "Rex Dingle",
+          "trainer": "Warren Greatrex",
+          "rating": "-",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396171660",
+          "horse": "Catch Your Dreams",
+          "probability": 0.2212060455303665,
+          "form": "",
+          "jockey": "Harry Reed",
+          "trainer": "Harry Derham",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 2,
+          "reasons": [
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_17396716106",
+          "horse": "Mighty Mouse",
+          "probability": 0.2212060455303665,
+          "form": "",
+          "jockey": "Chad Bament(5)",
+          "trainer": "Jeremy Scott",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 3,
+          "reasons": [
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_17394610289",
+          "horse": "Poppy's Mist",
+          "probability": 0.15250384944289638,
+          "form": "7U",
+          "jockey": "Sean Houlihan",
+          "trainer": "Mitchell Hunt & Tim Vaughan",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307117830",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T13:05:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338430+00:00",
+      "snapshot_id": "ed01ee65543bab799ba4221d4081f96a1c0b453bb07c4a23a771b76b03b1c4c5",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_17393890619",
+          "horse": "Finisk Wings",
+          "probability": 0.09133414009198425,
+          "form": "FPF/0",
+          "jockey": "Rex Dingle",
+          "trainer": "Jimmy Frost",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_17396030855",
+          "horse": "Gaelic Storm",
+          "probability": 0.1559483169578584,
+          "form": "",
+          "jockey": "Bryan Carver",
+          "trainer": "Chris Honour",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 2,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_60310761",
+          "horse": "Mighty Mass",
+          "probability": 0.19824916542673063,
+          "form": "2-",
+          "jockey": "Adam Wedge",
+          "trainer": "Mrs C. Williams",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_44199162",
+          "horse": "Orchard",
+          "probability": 0.11168865419304272,
+          "form": "P7",
+          "jockey": "Craig Nichol",
+          "trainer": "Warren Greatrex",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_61750164",
+          "horse": "Thunderous Sea",
+          "probability": 0.14850754453711673,
+          "form": "86-8",
+          "jockey": "Ben Godfrey",
+          "trainer": "Nigel Hawke",
+          "rating": "-",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_57845473",
+          "horse": "Great Dance",
+          "probability": 0.1777760568817889,
+          "form": "34-253",
+          "jockey": "Lorcan Williams",
+          "trainer": "Chester Williams",
+          "rating": "109",
+          "weight_lbs": "147",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating equal to field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_61110924",
+          "horse": "West Hill Rosie",
+          "probability": 0.11649612191147843,
+          "form": "0-P0",
+          "jockey": "Jack Stenhouse(7)",
+          "trainer": "Seamus Mullins",
+          "rating": "-",
+          "weight_lbs": "147",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307119767",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T13:35:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338610+00:00",
+      "snapshot_id": "75f2aeb48d1ffad1d5423d76c2bf25264e83987375ecd6fb55f203e9d9251d96",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_56559447",
+          "horse": "Crest of Arms",
+          "probability": 0.17286799704507702,
+          "form": "P-2322",
+          "jockey": "Chad Bament(5)",
+          "trainer": "Anthony Honeyball",
+          "rating": "100",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_61046657",
+          "horse": "Thepassingcyclone",
+          "probability": 0.1392062786065755,
+          "form": "6-U537",
+          "jockey": "Sean Houlihan",
+          "trainer": "Dominic Ffrench Davis",
+          "rating": "99",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_39768624",
+          "horse": "Devon Dude",
+          "probability": 0.10013272283560186,
+          "form": "P67PP-",
+          "jockey": "Adam Wedge",
+          "trainer": "Mrs C. Williams",
+          "rating": "98",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_36137234",
+          "horse": "Happy Chandler",
+          "probability": 0.12743110930977405,
+          "form": "5437",
+          "jockey": "Harry Reed",
+          "trainer": "Michael Blake",
+          "rating": "88",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight equal to field average"
+          ]
+        },
+        {
+          "id": "hrs_42554225",
+          "horse": "Louie The Legend",
+          "probability": 0.11867398744564088,
+          "form": "55-369",
+          "jockey": "Jamie Brace(5)",
+          "trainer": "Shaun Lycett",
+          "rating": "86",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_59895766",
+          "horse": "Jerseygeordie",
+          "probability": 0.19873508860464717,
+          "form": "323",
+          "jockey": "Calum Hogan(5)",
+          "trainer": "Harry Derham",
+          "rating": "100",
+          "weight_lbs": "153",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_30765154",
+          "horse": "Future Times",
+          "probability": 0.0781507295047762,
+          "form": "4808-6",
+          "jockey": "Jack Stenhouse(7)",
+          "trainer": "Gordon Edwards",
+          "rating": "69",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_29212582",
+          "horse": "Freddie Fleetfoot",
+          "probability": 0.06480208664790726,
+          "form": "22-P7P",
+          "jockey": "Lilly Pinchin",
+          "trainer": "Carroll Gray",
+          "rating": "69",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307121704",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T14:05:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338760+00:00",
+      "snapshot_id": "bd7967b288165fed90d1e86587fcff092866bbbee5eb2f6da59390915598d4dc",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_40942118",
+          "horse": "Fidendum",
+          "probability": 0.19172332279699422,
+          "form": "131262",
+          "jockey": "Nick Slatter(3)",
+          "trainer": "David Killahena & Graeme McPherson",
+          "rating": "120",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_57909600",
+          "horse": "Dakota Star",
+          "probability": 0.16373929983691504,
+          "form": "331-9",
+          "jockey": "Jack Stenhouse(7)",
+          "trainer": "Philip Hobbs & Johnson White",
+          "rating": "113",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_58195515",
+          "horse": "Bandjo",
+          "probability": 0.12868745549935925,
+          "form": "05-884",
+          "jockey": "Robert Dunne",
+          "trainer": "Georgina Nicholls",
+          "rating": "112",
+          "weight_lbs": "160",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_37686894",
+          "horse": "Lightning Flash",
+          "probability": 0.1793585076700597,
+          "form": "-34161",
+          "jockey": "Amber Jackson-Fennell(7)",
+          "trainer": "Nigel & Willy Twiston-Davies",
+          "rating": "110",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_54678442",
+          "horse": "Martin's Denuo",
+          "probability": 0.09584381814520326,
+          "form": "1142PU",
+          "jockey": "Ellis Collier(5)",
+          "trainer": "David Pipe",
+          "rating": "106",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_56961765",
+          "horse": "Arms Park",
+          "probability": 0.1155134113706384,
+          "form": "31-P43",
+          "jockey": "Adam Wedge",
+          "trainer": "Mrs C. Williams",
+          "rating": "105",
+          "weight_lbs": "153",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_34788572",
+          "horse": "Ellerton",
+          "probability": 0.12513418468083007,
+          "form": "2P1233",
+          "jockey": "Lorcan Williams",
+          "trainer": "Joe Tizzard",
+          "rating": "105",
+          "weight_lbs": "153",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307123641",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T14:35:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.338960+00:00",
+      "snapshot_id": "91b8604230328cba0b013c0af38a9538189665bbd6b42d91bf6a0bf734e14f15",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_57654415",
+          "horse": "Black Dakota",
+          "probability": 0.17202084370628043,
+          "form": "643521",
+          "jockey": "Robbie David(5)",
+          "trainer": "Daisy Hitchins",
+          "rating": "95",
+          "weight_lbs": "175",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_35580734",
+          "horse": "Jefe Triunfo",
+          "probability": 0.14501510015990166,
+          "form": "-54130",
+          "jockey": "Freddie Gordon",
+          "trainer": "Chris Gordon",
+          "rating": "94",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_40553604",
+          "horse": "Katana",
+          "probability": 0.12516085885005437,
+          "form": "635-27",
+          "jockey": "Adam Wedge",
+          "trainer": "Robert Stephens",
+          "rating": "89",
+          "weight_lbs": "162",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_18582249",
+          "horse": "Jack's A Legend",
+          "probability": 0.07787150513773744,
+          "form": "7403PP",
+          "jockey": "Miss Imogen Mathias(7)",
+          "trainer": "John & Rhys Flint",
+          "rating": "83",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "11",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_46449795",
+          "horse": "Diamond Days",
+          "probability": 0.07853187102405346,
+          "form": "5P-4F6",
+          "jockey": "Dylan Johnston",
+          "trainer": "Joe Tizzard",
+          "rating": "82",
+          "weight_lbs": "155",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_41378393",
+          "horse": "Makinbecon",
+          "probability": 0.08768288837771225,
+          "form": "1665P4",
+          "jockey": "Robert Dunne",
+          "trainer": "Barry Murphy",
+          "rating": "81",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_49578200",
+          "horse": "Dalcassian Girl",
+          "probability": 0.08858379915794021,
+          "form": "62-4P2",
+          "jockey": "Bryan Carver",
+          "trainer": "Chris Honour",
+          "rating": "76",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_52772209",
+          "horse": "Anothermanicmonday",
+          "probability": 0.088516332444403,
+          "form": "-571P3",
+          "jockey": "Sean Houlihan",
+          "trainer": "Susan Gardner",
+          "rating": "74",
+          "weight_lbs": "147",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_19709403",
+          "horse": "Talap",
+          "probability": 0.07952031146920353,
+          "form": "7P025-",
+          "jockey": "Jack Stenhouse(7)",
+          "trainer": "Gordon Edwards",
+          "rating": "74",
+          "weight_lbs": "147",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_16929052",
+          "horse": "Poet's Reflection",
+          "probability": 0.0570964896727136,
+          "form": "P0977-",
+          "jockey": "Ben Godfrey",
+          "trainer": "Linda Blackford",
+          "rating": "63",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "11",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307125578",
+      "course": "Taunton",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T15:05:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.339105+00:00",
+      "snapshot_id": "7b186f861d67938f9c387d3f77457e878da30eac98e191351d843a7fc7deea26",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_30738134",
+          "horse": "Leave Her To Me",
+          "probability": 0.18101901010883897,
+          "form": "P-6271",
+          "jockey": "Nick Slatter(3)",
+          "trainer": "David Killahena & Graeme McPherson",
+          "rating": "100",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_412694800",
+          "horse": "Reel Orange",
+          "probability": 0.2078911763967192,
+          "form": "-21414",
+          "jockey": "Dylan Johnston",
+          "trainer": "Joe Tizzard",
+          "rating": "99",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50402401",
+          "horse": "Rhythm of Life",
+          "probability": 0.15922974329821118,
+          "form": "344442",
+          "jockey": "Harry Reed",
+          "trainer": "Nick Scholfield",
+          "rating": "95",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_37275357",
+          "horse": "Barafundle Bay",
+          "probability": 0.16572803239666645,
+          "form": "780411",
+          "jockey": "Mr J. J. Murphy-Knight(7)",
+          "trainer": "Christian Williams",
+          "rating": "84",
+          "weight_lbs": "152",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_59710798",
+          "horse": "Ashpriors",
+          "probability": 0.08781354945890901,
+          "form": "07F-89",
+          "jockey": "Sean Houlihan",
+          "trainer": "Philip Hobbs & Johnson White",
+          "rating": "80",
+          "weight_lbs": "148",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_48112183",
+          "horse": "Freddiemissmolli",
+          "probability": 0.09299728581520514,
+          "form": "U0-643",
+          "jockey": "Adam Wedge",
+          "trainer": "Mrs C. Williams",
+          "rating": "78",
+          "weight_lbs": "146",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_53359033",
+          "horse": "Yanka Blue",
+          "probability": 0.10532120252545013,
+          "form": "443942",
+          "jockey": "Robert Dunne",
+          "trainer": "Barry Murphy",
+          "rating": "75",
+          "weight_lbs": "143",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307509104",
+      "course": "Warwick",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T11:55:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.339391+00:00",
+      "snapshot_id": "849a4fb2a911a72d8621fb77f99fdd0cad066c93996d083d8f09d741a4e24d6f",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_61842081",
+          "horse": "Blue's Secret Gem",
+          "probability": 0.051183163978438924,
+          "form": "43-75",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "Lucy Wadham",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_63875413",
+          "horse": "Bonnie Lazarevic",
+          "probability": 0.03719493344116873,
+          "form": "7P0",
+          "jockey": "Finn Lambert(3)",
+          "trainer": "Sheila Lewis",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_38203179",
+          "horse": "Boombox Baby",
+          "probability": 0.060839305141669964,
+          "form": "419/",
+          "jockey": "Jack Tudor",
+          "trainer": "Oliver Greenall & Josh Guerriero",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_63357336",
+          "horse": "Crescendo Lady",
+          "probability": 0.039182728344626286,
+          "form": "5-P9",
+          "jockey": "Kevin Brogan",
+          "trainer": "Laura Horsfall",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_60722529",
+          "horse": "Crystalate",
+          "probability": 0.05976727488691991,
+          "form": "4-223",
+          "jockey": "Sean Bowen",
+          "trainer": "Olly Murphy",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50402611",
+          "horse": "Gaelic Heather",
+          "probability": 0.049700441880886057,
+          "form": "2/4-99",
+          "jockey": "Jack Andrews",
+          "trainer": "Tom Ellis",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_62393905",
+          "horse": "Island Jetaway",
+          "probability": 0.05917258056543588,
+          "form": "1-28",
+          "jockey": "Gavin Sheehan",
+          "trainer": "Billy Aprahamian",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_61110917",
+          "horse": "Jota's Gold",
+          "probability": 0.05032759356773678,
+          "form": "8-74",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "Jonjo & A.J. O'Neill",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_43197721",
+          "horse": "Lady Kameko",
+          "probability": 0.05059190593829145,
+          "form": "",
+          "jockey": "Jack Quinlan",
+          "trainer": "Simon Pearce",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 9,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_65190643",
+          "horse": "La Fille Friday",
+          "probability": 0.05059190593829145,
+          "form": "",
+          "jockey": "Freddie Mitchell(3)",
+          "trainer": "Tom Gretton",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 10,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_51558150",
+          "horse": "Millstatt Abbey",
+          "probability": 0.07348820632183521,
+          "form": "2/12-",
+          "jockey": "Jonathan Burke",
+          "trainer": "Harry Fry",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_63171619",
+          "horse": "Numero Ventotto",
+          "probability": 0.09594658225956436,
+          "form": "1-",
+          "jockey": "Nico de Boinville",
+          "trainer": "Nicky Henderson",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_62876331",
+          "horse": "Roxy Rocks",
+          "probability": 0.050032885072794825,
+          "form": "43-69",
+          "jockey": "David Noonan",
+          "trainer": "Chris Honour",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 13,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50841945",
+          "horse": "Seven Stars",
+          "probability": 0.06346307676235424,
+          "form": "/316-2",
+          "jockey": "Tom Cannon",
+          "trainer": "Alan King",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_51897559",
+          "horse": "Sheezer Dancer",
+          "probability": 0.05666319802231069,
+          "form": "/683-2",
+          "jockey": "Harry Skelton",
+          "trainer": "Dan Skelton",
+          "rating": "112",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 15,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating equal to field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395221487",
+          "horse": "Sightforsoreeyes",
+          "probability": 0.05059190593829145,
+          "form": "",
+          "jockey": "Liam Harrison",
+          "trainer": "Tom George",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 16,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_59710854",
+          "horse": "Wait For This",
+          "probability": 0.049166877401407925,
+          "form": "576-",
+          "jockey": "Ben Jones",
+          "trainer": "Emma Lavelle",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 17,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_7000000203",
+          "horse": "Hey Stella",
+          "probability": 0.052095434537975854,
+          "form": "7",
+          "jockey": "Harry Kimber",
+          "trainer": "Faye Bramley",
+          "rating": "-",
+          "weight_lbs": "144",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 18,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307127515",
+      "course": "Warwick",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T12:25:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.339717+00:00",
+      "snapshot_id": "aab8ced96f678fc107ac84f31195c62ce5706949777dd5a50a961ffa252172b0",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_50667274",
+          "horse": "Burds of A Feather",
+          "probability": 0.06337016760435973,
+          "form": "/R110-",
+          "jockey": "Freddie Mitchell(3)",
+          "trainer": "Max Comley",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_62202112",
+          "horse": "Donwell Abbey",
+          "probability": 0.04813421275636564,
+          "form": "00-",
+          "jockey": "Jonathan Burke",
+          "trainer": "Hughie Morrison",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395624085",
+          "horse": "Fiercestone",
+          "probability": 0.07180780739146575,
+          "form": "2-16",
+          "jockey": "Harry Cobden",
+          "trainer": "Emma Lavelle",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_60722543",
+          "horse": "Golden Sanjida",
+          "probability": 0.05355236042668441,
+          "form": "02-680",
+          "jockey": "Sean Bowen",
+          "trainer": "Olly Murphy",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_39431469",
+          "horse": "Handfulofpromises",
+          "probability": 0.058530545527763815,
+          "form": "22/69",
+          "jockey": "Ben Poste",
+          "trainer": "Sheila Lewis",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17393554773",
+          "horse": "Iconic Elsa",
+          "probability": 0.05623553001089971,
+          "form": "46",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "Nigel & Willy Twiston-Davies",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_48886278",
+          "horse": "Jem's Lilly",
+          "probability": 0.06807839269012816,
+          "form": "/342-2",
+          "jockey": "Paul O'Brien",
+          "trainer": "Harry Derham",
+          "rating": "109",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating equal to field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_64967896",
+          "horse": "Lady Coco",
+          "probability": 0.06991823874936562,
+          "form": "15",
+          "jockey": "David Bass",
+          "trainer": "Henry Daly",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395300755",
+          "horse": "Made For Mary",
+          "probability": 0.06284427712798576,
+          "form": "3",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "Jonjo & A.J. O'Neill",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_61110903",
+          "horse": "Martini Majesty",
+          "probability": 0.057819526163020635,
+          "form": "10-8",
+          "jockey": "Tom Cannon",
+          "trainer": "Alan King",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_58315985",
+          "horse": "Pixie Dust",
+          "probability": 0.05755033031976789,
+          "form": "352-0",
+          "jockey": "Kielan Woods",
+          "trainer": "D. J. Jeffreys",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_65549960",
+          "horse": "Queens Glance",
+          "probability": 0.05600392511476165,
+          "form": "475",
+          "jockey": "Ciaran Gethings",
+          "trainer": "Mark Rimell",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_52897040",
+          "horse": "Rose of Knocknamoe",
+          "probability": 0.04839468693284285,
+          "form": "267-F7",
+          "jockey": "Liam Harrison",
+          "trainer": "Fergal O'Brien",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 13,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_62326383",
+          "horse": "She's A Driver",
+          "probability": 0.04453232947305044,
+          "form": "6-P6",
+          "jockey": "James Turner(5)",
+          "trainer": "David Bridgwater",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_47531582",
+          "horse": "Soizick",
+          "probability": 0.053870649896204714,
+          "form": "5/9",
+          "jockey": "Richie McLernon",
+          "trainer": "Henry Oliver",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 15,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_51124234",
+          "horse": "Sparkling Water",
+          "probability": 0.07007378537883045,
+          "form": "/42-19",
+          "jockey": "David Noonan",
+          "trainer": "Joe Tickle",
+          "rating": "-",
+          "weight_lbs": "159",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 16,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_53743515",
+          "horse": "Pepper Fizz",
+          "probability": 0.059283234436502866,
+          "form": "6",
+          "jockey": "Lorcan Murtagh",
+          "trainer": "Georgina Nicholls",
+          "rating": "-",
+          "weight_lbs": "144",
+          "draw": "0",
+          "age": "3",
+          "saddlecloth": 17,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307129452",
+      "course": "Warwick",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T12:55:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.339972+00:00",
+      "snapshot_id": "f3b96d730edf8264af5b6379f821f32de2f681d29a0b2e2e085d9079774b2521",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_58963352",
+          "horse": "Barascaria Ten",
+          "probability": 0.05781528514652653,
+          "form": "6-40",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "Jonjo & A.J. O'Neill",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_58745533",
+          "horse": "Baron du Brizais",
+          "probability": 0.08435473709451886,
+          "form": "12-2",
+          "jockey": "Ben Jones",
+          "trainer": "Ben Pauling",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17394673912",
+          "horse": "Georgie Simmons",
+          "probability": 0.060404446116338245,
+          "form": "6/57",
+          "jockey": "Lee Edwards",
+          "trainer": "Simon Edwards",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395104671",
+          "horse": "Itsyourcall",
+          "probability": 0.053786955094118696,
+          "form": "1-P",
+          "jockey": "Jonathan Burke",
+          "trainer": "Robert Stephens",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_63323575",
+          "horse": "Jack The Master",
+          "probability": 0.06754599310479516,
+          "form": "4-3",
+          "jockey": "Ciaran Gethings",
+          "trainer": "Henry Daly",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17394674955",
+          "horse": "Little Patience",
+          "probability": 0.11772651920398097,
+          "form": "1-1",
+          "jockey": "Harry Skelton",
+          "trainer": "Dan Skelton",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_63809501",
+          "horse": "Longlands",
+          "probability": 0.06044281032344303,
+          "form": "6-",
+          "jockey": "James Bowen",
+          "trainer": "Nicky Henderson",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395669977",
+          "horse": "Musical Chairs",
+          "probability": 0.06460968361599162,
+          "form": "4-",
+          "jockey": "Harry Cobden",
+          "trainer": "Nicky Henderson",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_62361229",
+          "horse": "Navy Boy",
+          "probability": 0.06207630168521763,
+          "form": "5-5",
+          "jockey": "Gavin Sheehan",
+          "trainer": "Billy Aprahamian",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17393046832",
+          "horse": "Orchard County",
+          "probability": 0.05469091643190143,
+          "form": "F-02",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "Nigel & Willy Twiston-Davies",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_61078654",
+          "horse": "Soldier In Defence",
+          "probability": 0.05612736930669951,
+          "form": "909-",
+          "jockey": "James Best",
+          "trainer": "Syd Hosie",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395265293",
+          "horse": "Talktotherocks",
+          "probability": 0.06906381742709058,
+          "form": "33-",
+          "jockey": "Lorcan Murtagh",
+          "trainer": "Harry Ryall",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395342475",
+          "horse": "The Bardman",
+          "probability": 0.06044281032344303,
+          "form": "6",
+          "jockey": "David Bass",
+          "trainer": "Charlie Longsdon",
+          "rating": "-",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 13,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_52021389",
+          "horse": "Clemcos Revenge",
+          "probability": 0.06428744147460265,
+          "form": "5/",
+          "jockey": "David Noonan",
+          "trainer": "Joe Tickle",
+          "rating": "-",
+          "weight_lbs": "151",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_35416710",
+          "horse": "Gone Away Madam",
+          "probability": 0.06662491365133202,
+          "form": "1487/",
+          "jockey": "Jack Quinlan",
+          "trainer": "Neil King",
+          "rating": "-",
+          "weight_lbs": "151",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 15,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307131389",
+      "course": "Warwick",
+      "type": "Chase",
+      "scheduled_off": "2026-12-10T13:25:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.340136+00:00",
+      "snapshot_id": "6c79037a3eab5e51625128cd77982b83459bdb81c0906078ef1db91b8255af59",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_41052235",
+          "horse": "Tap Tap Shamie",
+          "probability": 0.16032542553662954,
+          "form": "22-142",
+          "jockey": "Sean Bowen",
+          "trainer": "Olly Murphy",
+          "rating": "120",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_51341388",
+          "horse": "Minella Marathon",
+          "probability": 0.13610084733089078,
+          "form": "/176-2",
+          "jockey": "Harry Skelton",
+          "trainer": "Dan Skelton",
+          "rating": "118",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_37446871",
+          "horse": "Across Earth",
+          "probability": 0.13451155467124984,
+          "form": "12326-",
+          "jockey": "Caoilin Quinn",
+          "trainer": "Jamie Moore & Josh Moore",
+          "rating": "117",
+          "weight_lbs": "165",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_51558199",
+          "horse": "Ionian",
+          "probability": 0.11404244898563978,
+          "form": "2437-3",
+          "jockey": "Nico de Boinville",
+          "trainer": "Nicky Henderson",
+          "rating": "113",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_47098821",
+          "horse": "Legal Weapon",
+          "probability": 0.08818420642180536,
+          "form": "440-F3",
+          "jockey": "Ben Jones",
+          "trainer": "Ben Pauling",
+          "rating": "110",
+          "weight_lbs": "158",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_41346634",
+          "horse": "Soldier's Leap",
+          "probability": 0.11940713933271886,
+          "form": "5522-2",
+          "jockey": "Jack Andrews",
+          "trainer": "Tom Ellis",
+          "rating": "109",
+          "weight_lbs": "157",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_17389106378",
+          "horse": "Modus Operendi",
+          "probability": 0.14267067361094443,
+          "form": "F2-212",
+          "jockey": "James Bowen",
+          "trainer": "Deborah Cole",
+          "rating": "115",
+          "weight_lbs": "157",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_54178488",
+          "horse": "Word For Word",
+          "probability": 0.10475770411012146,
+          "form": "15-9",
+          "jockey": "Jack Tudor",
+          "trainer": "Oliver Greenall & Josh Guerriero",
+          "rating": "107",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307133326",
+      "course": "Warwick",
+      "type": "Chase",
+      "scheduled_off": "2026-12-10T13:55:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.340286+00:00",
+      "snapshot_id": "7ee601a5679798a6b49356704c8c68193345a74a7c1b09f7daa4dd825e4fdc3e",
+      "review_applied": false,
+      "handicap": false,
+      "runners": [
+        {
+          "id": "hrs_45887688",
+          "horse": "Getawhisky",
+          "probability": 0.1619252179727093,
+          "form": "145-21",
+          "jockey": "Harry Skelton",
+          "trainer": "Dan Skelton",
+          "rating": "128",
+          "weight_lbs": "157",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_35243502",
+          "horse": "Dream Shadow",
+          "probability": 0.15185291516651278,
+          "form": "421-32",
+          "jockey": "Kielan Woods",
+          "trainer": "Fergal O'Brien",
+          "rating": "127",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_40553835",
+          "horse": "Lau And Shaz",
+          "probability": 0.1061798772609082,
+          "form": "1F13-3",
+          "jockey": "Ben Jones",
+          "trainer": "Kayley Woollacott",
+          "rating": "119",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_40959219",
+          "horse": "Mighty Fleur",
+          "probability": 0.17054914575574565,
+          "form": "-11113",
+          "jockey": "Sean Bowen",
+          "trainer": "Mickey Bowen",
+          "rating": "124",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_41324717",
+          "horse": "Miss Wood",
+          "probability": 0.13909186459500925,
+          "form": "438-63",
+          "jockey": "Gavin Sheehan",
+          "trainer": "Jamie Snowden",
+          "rating": "133",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_40493908",
+          "horse": "Onefournine",
+          "probability": 0.16404398797209038,
+          "form": "201-12",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "Jonjo & A.J. O'Neill",
+          "rating": "126",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_37659034",
+          "horse": "Sunset Marquesa",
+          "probability": 0.10635699127702454,
+          "form": "43F2-6",
+          "jockey": "Harry Cobden",
+          "trainer": "Joe Tizzard",
+          "rating": "126",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307135263",
+      "course": "Warwick",
+      "type": "Hurdle",
+      "scheduled_off": "2026-12-10T14:25:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.340583+00:00",
+      "snapshot_id": "a41611e140cfcd216e0d965cae1225184b78471a24e2dd827a12163ba86d2b9e",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_35335741",
+          "horse": "Fresh Speculation",
+          "probability": 0.11141540708623025,
+          "form": "/6112-",
+          "jockey": "David Bass",
+          "trainer": "Henry Daly",
+          "rating": "120",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_59116792",
+          "horse": "Blue Run",
+          "probability": 0.109001414609144,
+          "form": "71-",
+          "jockey": "Nico de Boinville",
+          "trainer": "Nicky Henderson",
+          "rating": "119",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_24568803",
+          "horse": "Firestream",
+          "probability": 0.06290232223075078,
+          "form": "P56-67",
+          "jockey": "Gavin Sheehan",
+          "trainer": "Chester Williams",
+          "rating": "119",
+          "weight_lbs": "167",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_35650804",
+          "horse": "Zillow",
+          "probability": 0.055158894060947976,
+          "form": "-7P050",
+          "jockey": "Richie McLernon",
+          "trainer": "Faye Bramley",
+          "rating": "116",
+          "weight_lbs": "164",
+          "draw": "0",
+          "age": "6",
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_49389193",
+          "horse": "Sir Hobnob",
+          "probability": 0.08050962425381951,
+          "form": "5261-6",
+          "jockey": "Toby McCain-Mitchell(3)",
+          "trainer": "Nigel & Willy Twiston-Davies",
+          "rating": "115",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_50590127",
+          "horse": "Lovely Gino",
+          "probability": 0.04453291528503095,
+          "form": "2FFP-9",
+          "jockey": "Ben Jones",
+          "trainer": "Ben Pauling",
+          "rating": "115",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_30567810",
+          "horse": "Golden Maverick",
+          "probability": 0.060356317441033557,
+          "form": "F/5-26",
+          "jockey": "David Noonan",
+          "trainer": "Mitchell Hunt & Tim Vaughan",
+          "rating": "114",
+          "weight_lbs": "162",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_51800091",
+          "horse": "Leo Wood",
+          "probability": 0.06742685629427464,
+          "form": "3/44-",
+          "jockey": "Ciaran Gethings",
+          "trainer": "Kim Bailey & Mat Nicholls",
+          "rating": "113",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_29736420",
+          "horse": "Mostly Sunny",
+          "probability": 0.06169201530842463,
+          "form": "434-08",
+          "jockey": "Harry Skelton",
+          "trainer": "Dan Skelton",
+          "rating": "113",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_41052431",
+          "horse": "Sign Again",
+          "probability": 0.04995104370608643,
+          "form": "63U-P4",
+          "jockey": "Jonathan Burke",
+          "trainer": "Charlie Longsdon",
+          "rating": "113",
+          "weight_lbs": "161",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_39431630",
+          "horse": "Karma Police",
+          "probability": 0.06420971421465012,
+          "form": "36324-",
+          "jockey": "Ben Sutton(5)",
+          "trainer": "Olly Murphy",
+          "rating": "108",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_47621056",
+          "horse": "At Mangan Bridge",
+          "probability": 0.06739689546104442,
+          "form": "511-05",
+          "jockey": "Sean Bowen",
+          "trainer": "Stuart Edmunds",
+          "rating": "107",
+          "weight_lbs": "155",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_39507860",
+          "horse": "Hot Goddess",
+          "probability": 0.059062662433592164,
+          "form": "/352-8",
+          "jockey": "Freddie Keighley(5)",
+          "trainer": "Martin Keighley",
+          "rating": "106",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 13,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_51434376",
+          "horse": "Theabsolutegov'nor",
+          "probability": 0.05039703221809233,
+          "form": "8088-",
+          "jockey": "Lee Edwards",
+          "trainer": "Sarah-Jayne Davies",
+          "rating": "105",
+          "weight_lbs": "153",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_34788887",
+          "horse": "Super Saint",
+          "probability": 0.05598688539687829,
+          "form": "P9314/",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "Paul Nicholls",
+          "rating": "102",
+          "weight_lbs": "150",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 15,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307137200",
+      "course": "Warwick",
+      "type": "Chase",
+      "scheduled_off": "2026-12-10T14:55:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.340856+00:00",
+      "snapshot_id": "501492206d27e9fe44b4ffa5f8fe78397e9584015e68f5e3b73fc781303f0363",
+      "review_applied": false,
+      "handicap": true,
+      "runners": [
+        {
+          "id": "hrs_37081303",
+          "horse": "Saint Bath",
+          "probability": 0.1052385420675879,
+          "form": "88271-",
+          "jockey": "Harry Kimber",
+          "trainer": "Chester Williams",
+          "rating": "110",
+          "weight_lbs": "168",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 1,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_27846560",
+          "horse": "Thruthelookinglass",
+          "probability": 0.09114212295104233,
+          "form": "/3423-",
+          "jockey": "David Bass",
+          "trainer": "Kim Bailey & Mat Nicholls",
+          "rating": "108",
+          "weight_lbs": "166",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_35416801",
+          "horse": "Jongleur d'Etoiles",
+          "probability": 0.08302043194610738,
+          "form": "P2-818",
+          "jockey": "Harry Cobden",
+          "trainer": "Neil Mulholland",
+          "rating": "107",
+          "weight_lbs": "165",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 3,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_59150651",
+          "horse": "Chemoulin",
+          "probability": 0.08850745143964192,
+          "form": "5414-5",
+          "jockey": "Jonathan Burke",
+          "trainer": "Charlie Longsdon",
+          "rating": "106",
+          "weight_lbs": "164",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 4,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_41052144",
+          "horse": "Vanderflier",
+          "probability": 0.07756270806655512,
+          "form": "/554-5",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "Jonjo & A.J. O'Neill",
+          "rating": "106",
+          "weight_lbs": "164",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_48112162",
+          "horse": "Le Soleil Reve",
+          "probability": 0.07428994660428861,
+          "form": "220-68",
+          "jockey": "Ciaran Gethings",
+          "trainer": "Mrs Jane Williams",
+          "rating": "105",
+          "weight_lbs": "163",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_35389004",
+          "horse": "The Grey Man",
+          "probability": 0.07169493323004326,
+          "form": "P11P-4",
+          "jockey": "James Best",
+          "trainer": "Harriet Dickin",
+          "rating": "104",
+          "weight_lbs": "162",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating above field average",
+            "Carried weight above field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_41814171",
+          "horse": "Onehundredneighty",
+          "probability": 0.08302043194610738,
+          "form": "-42124",
+          "jockey": "Ben Jones",
+          "trainer": "Ben Pauling",
+          "rating": "98",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_35388990",
+          "horse": "Gustoso",
+          "probability": 0.06849123584038419,
+          "form": "2/6-73",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "Henry Daly",
+          "rating": "98",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 9,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_47868989",
+          "horse": "The Magus",
+          "probability": 0.054306411804506655,
+          "form": "62F-P2",
+          "jockey": "Conor Ring",
+          "trainer": "Mrs C. Williams",
+          "rating": "97",
+          "weight_lbs": "155",
+          "draw": "0",
+          "age": "6",
+          "saddlecloth": 10,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_34253639",
+          "horse": "Girls Best Friend",
+          "probability": 0.06183194120128172,
+          "form": "1252F-",
+          "jockey": "Ned Fox(3)",
+          "trainer": "Venetia Williams",
+          "rating": "96",
+          "weight_lbs": "154",
+          "draw": "0",
+          "age": "7",
+          "saddlecloth": 11,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_28400260",
+          "horse": "Yes And Yes",
+          "probability": 0.05815353949835229,
+          "form": "51-1P4",
+          "jockey": "Lee Edwards",
+          "trainer": "Belinda Clarke",
+          "rating": "88",
+          "weight_lbs": "146",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        },
+        {
+          "id": "hrs_24115364",
+          "horse": "Nine Nine Nine",
+          "probability": 0.05147777893627077,
+          "form": "72426-",
+          "jockey": "Tabitha Worsley",
+          "trainer": "Sarah-Jayne Davies",
+          "rating": "82",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "9",
+          "saddlecloth": 13,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_29523158",
+          "horse": "John W Creasy",
+          "probability": 0.03126252446783051,
+          "form": "5PP5-F",
+          "jockey": "David Noonan",
+          "trainer": "Chris Honour",
+          "rating": "82",
+          "weight_lbs": "142",
+          "draw": "0",
+          "age": "8",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Official rating below field average",
+            "Carried weight below field average",
+            "Recent non-completions reduce the model score"
+          ]
+        }
+      ]
+    },
+    {
+      "race_id": "rac_32307139137",
+      "course": "Warwick",
+      "type": "NH Flat",
+      "scheduled_off": "2026-12-10T15:25:00+00:00",
+      "generated_at": "2026-12-10T08:30:15.341075+00:00",
+      "snapshot_id": "1ee71f6f62feb3d7dedf197221a7cc8a6539954bb7971f290ae8445cae600c74",
+      "review_applied": false,
+      "handicap": null,
+      "runners": [
+        {
+          "id": "hrs_17395974533",
+          "horse": "Dewk",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "Isabelle Ryder(5)",
+          "trainer": "Hughie Morrison",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 1,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396734880",
+          "horse": "Drumlee Jet",
+          "probability": 0.10801317622547756,
+          "form": "1-",
+          "jockey": "Freddie Keighley(5)",
+          "trainer": "Paul Nicholls",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 2,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396736966",
+          "horse": "G'Day Yeats",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "Lewis Saunders(5)",
+          "trainer": "Claire Dyson",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 3,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395686665",
+          "horse": "Highstool Jury",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "Harry Atkins(5)",
+          "trainer": "Dan Skelton",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 4,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396738009",
+          "horse": "Hillsyde Hope",
+          "probability": 0.06336552148994724,
+          "form": "3-",
+          "jockey": "Murray Dodd(5)",
+          "trainer": "Toby Lawes",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 5,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17394653052",
+          "horse": "Iceman Harry",
+          "probability": 0.07240339725991772,
+          "form": "2",
+          "jockey": "Mr Hugo Hunt(7)",
+          "trainer": "Harry Fry",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 6,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17394947178",
+          "horse": "Magimax",
+          "probability": 0.06624528767360124,
+          "form": "2-3",
+          "jockey": "Cameron Johnstone-Baker(7)",
+          "trainer": "Emma Lavelle",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 7,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396740095",
+          "horse": "Milford Road",
+          "probability": 0.10801317622547756,
+          "form": "1-",
+          "jockey": "Fern O'Brien(5)",
+          "trainer": "Fergal O'Brien",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 8,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396741138",
+          "horse": "Mr Toffee",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "James Turner(5)",
+          "trainer": "Alex Hales",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 9,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395924469",
+          "horse": "Tir Chonaill Chief",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "Troy Walsh(10)",
+          "trainer": "Olly Murphy",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 10,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17395693966",
+          "horse": "Whispering Waves",
+          "probability": 0.056954529520521026,
+          "form": "",
+          "jockey": "Toby McCain-Mitchell(3)",
+          "trainer": "Alex Hales",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 11,
+          "reasons": [
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396742181",
+          "horse": "Yorgunnabestella",
+          "probability": 0.05927888796401673,
+          "form": "4-",
+          "jockey": "Beau Morgan(5)",
+          "trainer": "Robert Hawker",
+          "rating": "-",
+          "weight_lbs": "156",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 12,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight above field average"
+          ]
+        },
+        {
+          "id": "hrs_17396735923",
+          "horse": "Frontara",
+          "probability": 0.05898323327686154,
+          "form": "",
+          "jockey": "Ned Fox(3)",
+          "trainer": "Claire Dyson",
+          "rating": "-",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "5",
+          "saddlecloth": 13,
+          "reasons": [
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_17394680170",
+          "horse": "Givemeyourword",
+          "probability": 0.06562258291335543,
+          "form": "2-4",
+          "jockey": "Miss Gina Andrews",
+          "trainer": "Tom Ellis",
+          "rating": "-",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 14,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        },
+        {
+          "id": "hrs_17393581891",
+          "horse": "It's Luna Sea",
+          "probability": 0.05634755984821889,
+          "form": "7",
+          "jockey": "H. J. Horgan(5)",
+          "trainer": "Chris Honour",
+          "rating": "-",
+          "weight_lbs": "149",
+          "draw": "0",
+          "age": "4",
+          "saddlecloth": 15,
+          "reasons": [
+            "Recent runs considered",
+            "Carried weight below field average"
+          ]
+        }
+      ]
+    }
+  ]
+}
