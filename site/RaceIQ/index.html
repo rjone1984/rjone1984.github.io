@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'sha256-+GwRXxR72tg+NY9nG3acu+cCpotJhCH0AfnDuHVT4r8='; style-src 'sha256-0E45Pzufja1NkM/i33gmqSlx4EGXlKiStRbg16+MlKU='; img-src 'self'; connect-src 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RaceIQ</title><link rel="icon" type="image/svg+xml" href="raceiq-icon.svg?v=rail"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=rail"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:dark;--ink:#f5f7fb;--muted:#a9b5c9;--accent:#79e5c8}*{box-sizing:border-box}body{margin:0 auto;-webkit-font-smoothing:antialiased}h1{font-size:44px;letter-spacing:-2.5px;line-height:1.1;margin:12px 0 4px;font-weight:750}h3{font-size:16px;letter-spacing:-.3px;margin:0 0 14px}p{margin:8px 0 14px}section,article{border:1px solid #ffffff18;background:linear-gradient(145deg,#ffffff10,#ffffff06);border-radius:26px;padding:22px;margin:16px 0;box-shadow:0 12px 36px #0002,inset 0 1px #ffffff0b;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}article{border-radius:19px;padding:17px;background:#ffffff06;box-shadow:none}small,.muted{color:var(--muted);font-size:13px}a{color:var(--accent)}summary{cursor:pointer;font-weight:650;letter-spacing:-.3px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--muted)}details[open]>summary:after{content:"−"} .metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{background:#ffffff09;border:1px solid #ffffff0d;padding:15px;border-radius:18px}.metric strong{display:block;font-size:32px;letter-spacing:-1.5px;font-variant-numeric:tabular-nums}.runner strong{font-variant-numeric:tabular-nums}.track{height:5px;border-radius:8px;margin-top:6px;overflow:hidden}.fill{height:100%;border-radius:8px}.good,.bad{font-size:13px;font-weight:600;margin:16px 0 0}footer{text-align:center;padding:16px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:650}.hero{padding:8px 4px 14px}.hero p{margin:10px 0 0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.race-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.race-time{font-size:20px;font-weight:750;letter-spacing:-.6px}.race-meta{font-size:12px;color:var(--muted)}.race-time{white-space:nowrap;flex:none}.race-meta{text-align:right}.full-field{margin-top:12px;border-top:1px solid #ffffff18;padding-top:12px}.full-field summary{font-size:13px;color:var(--accent)}.meeting{margin:12px 0;border:1px solid #ffffff18;border-radius:20px;padding:16px;background:#ffffff06}.meeting>summary{font-size:17px}.meeting article{margin:12px 0 0}.refresh{margin-left:auto;background:#ffffff12;color:var(--ink);border:1px solid #ffffff22;border-radius:12px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}section.panel{padding:0;overflow:hidden}.panel>details>summary{padding:20px 22px;font-size:21px;letter-spacing:-.6px}.panel-body{padding:0 22px 22px}.panel>details:not([open])>summary{padding-bottom:20px}.credit{display:block;margin-top:7px;font-size:11px;letter-spacing:.3px;color:var(--muted)}@media(max-width:480px){.panel>details>summary{padding:16px;font-size:19px}.panel-body{padding:0 16px 16px}.metric strong{overflow-wrap:anywhere}.runner{overflow-wrap:anywhere}}[hidden]{display:none!important}summary:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'sha256-r4yLsB2n2dt7SI0nVaZhXIOvosM/BkBYV/ERiRexubE='; style-src 'sha256-x1GMs02nUwx5dP+5UXvdumzvxGlCf5biWKUMWjdVUUI='; img-src 'self'; connect-src 'self' https://aabkozogxcwkxtjzbkoa.supabase.co/functions/v1/raceiq-exchange-odds"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RaceIQ</title><link rel="icon" type="image/svg+xml" href="raceiq-icon.svg?v=rail"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=rail"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:dark;--ink:#f5f7fb;--muted:#a9b5c9;--accent:#79e5c8}*{box-sizing:border-box}body{margin:0 auto;-webkit-font-smoothing:antialiased}h1{font-size:44px;letter-spacing:-2.5px;line-height:1.1;margin:12px 0 4px;font-weight:750}h3{font-size:16px;letter-spacing:-.3px;margin:0 0 14px}p{margin:8px 0 14px}section,article{border:1px solid #ffffff18;background:linear-gradient(145deg,#ffffff10,#ffffff06);border-radius:26px;padding:22px;margin:16px 0;box-shadow:0 12px 36px #0002,inset 0 1px #ffffff0b;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}article{border-radius:19px;padding:17px;background:#ffffff06;box-shadow:none}small,.muted{color:var(--muted);font-size:13px}a{color:var(--accent)}summary{cursor:pointer;font-weight:650;letter-spacing:-.3px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--muted)}details[open]>summary:after{content:"−"} .metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{background:#ffffff09;border:1px solid #ffffff0d;padding:15px;border-radius:18px}.metric strong{display:block;font-size:32px;letter-spacing:-1.5px;font-variant-numeric:tabular-nums}.runner strong{font-variant-numeric:tabular-nums}.track{height:5px;border-radius:8px;margin-top:6px;overflow:hidden}.fill{height:100%;border-radius:8px}.good,.bad{font-size:13px;font-weight:600;margin:16px 0 0}footer{text-align:center;padding:16px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:650}.hero{padding:8px 4px 14px}.hero p{margin:10px 0 0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.race-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.race-time{font-size:20px;font-weight:750;letter-spacing:-.6px}.race-meta{font-size:12px;color:var(--muted)}.race-time{white-space:nowrap;flex:none}.race-meta{text-align:right}.full-field{margin-top:12px;border-top:1px solid #ffffff18;padding-top:12px}.full-field summary{font-size:13px;color:var(--accent)}.meeting{margin:12px 0;border:1px solid #ffffff18;border-radius:20px;padding:16px;background:#ffffff06}.meeting>summary{font-size:17px}.meeting article{margin:12px 0 0}.refresh{margin-left:auto;background:#ffffff12;color:var(--ink);border:1px solid #ffffff22;border-radius:12px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}section.panel{padding:0;overflow:hidden}.panel>details>summary{padding:20px 22px;font-size:21px;letter-spacing:-.6px}.panel-body{padding:0 22px 22px}.panel>details:not([open])>summary{padding-bottom:20px}.credit{display:block;margin-top:7px;font-size:11px;letter-spacing:.3px;color:var(--muted)}@media(max-width:480px){.panel>details>summary{padding:16px;font-size:19px}.panel-body{padding:0 16px 16px}.metric strong{overflow-wrap:anywhere}.runner{overflow-wrap:anywhere}}[hidden]{display:none!important}summary:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .result-card{display:grid;gap:12px;padding:14px 15px}
 .result-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .result-top time,.result-top .result-time{font-weight:700;font-variant-numeric:tabular-nums}
@@ -533,7 +533,7 @@ body { min-height: 100svh; }
 }
 @media (max-width: 650px) {
   .nav-inner { grid-template-columns: auto minmax(0, 1fr); }
-  .nav-links { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, .67fr) minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .nav-links { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, .68fr) minmax(0, .70fr) minmax(0, 1.5fr) minmax(0, .91fr) minmax(0, .92fr); }
   .nav-links button { min-width: 0; padding-inline: 3px; font-size: 12px; }
   #tab-results { line-height: 1.12; white-space: normal; text-wrap: balance; }
   .hero p { margin-top: 8px; }
@@ -558,6 +558,16 @@ body { min-height: 100svh; }
   .nav-links { gap: 2px; }
 }
 .history-race:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.odds-panel{padding:clamp(16px,3vw,25px)}
+.odds-panel h2{margin-block:0 .35rem}
+.odds-panel label{display:grid;gap:6px;max-width:24rem;font-size:.86rem;font-weight:650;margin-block:1rem}
+.odds-panel select{max-width:100%}
+.odds-rows{list-style:none;padding:0;margin:1rem 0 0}
+.odds-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:14px;padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.odds-row div:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.odds-row small{display:block}
+.odds-result-link{display:inline-block;margin-top:8px;font-size:.82rem}
 </style><a class="skip-link" href="#dashboard">Skip to content</a><nav class="site-nav" aria-label="RaceIQ sections"><div class="nav-inner">
     <button class="nav-brand" id="refresh-data" type="button" aria-label="RaceIQ: Refresh data" title="Refresh data">
       <img class="brand-mark" src="raceiq-icon.svg?v=rail" alt="" width="20" height="20">
@@ -590,6 +600,7 @@ body { min-height: 100svh; }
     <div class="nav-links" role="tablist" aria-label="Dashboard views">
       <button id="tab-today" role="tab" type="button" data-view="racecards" aria-controls="panel-today" aria-selected="true">Today</button>
       <button id="tab-live" role="tab" type="button" data-view="live" aria-controls="view-live" aria-selected="false" tabindex="-1">Live</button>
+      <button id="tab-odds" role="tab" type="button" data-view="odds" aria-controls="view-odds" aria-selected="false" tabindex="-1">Odds</button>
       <button id="tab-results" role="tab" type="button" disabled aria-description="Opens after the final race." title="Opens after the final race." data-view="results" aria-controls="panel-results" aria-selected="false" tabindex="-1">End Of Day Results</button>
       <button id="tab-lookup" role="tab" type="button" data-view="lookup" aria-controls="view-lookup" aria-selected="false" tabindex="-1">Lookup</button>
       <button id="tab-history" role="tab" type="button" data-view="history" aria-controls="view-history" aria-selected="false" tabindex="-1">History</button>
@@ -629,6 +640,15 @@ body { min-height: 100svh; }
         <p id="live-results-status" class="muted" role="status">Waiting for today’s racing.</p>
         <div id="live-sort" class="today-controls" hidden><div role="group" aria-label="Sort live results"><button id="live-by-meeting" type="button" aria-pressed="true">By meeting</button><button id="live-by-time" type="button" aria-pressed="false">By time</button></div></div>
         <div id="live-race-list" class="live-races" aria-label="Today’s live race reports" hidden></div>
+      </section>
+    </div>
+    <div class="tab-view" id="view-odds" role="tabpanel" aria-labelledby="tab-odds" tabindex="0" hidden>
+      <section class="panel odds-panel" aria-labelledby="odds-title">
+        <h2 id="odds-title">Pre-race odds</h2>
+        <p class="muted">Betfair Exchange win prices via <a href="https://prop-line.com/horse-racing-odds-api">PropLine</a>, captured around five minutes before the scheduled start. Shows RaceIQ’s pick and verified top-three finishers when prices are available.</p>
+        <label for="odds-race">Today’s races<select id="odds-race" disabled><option value="">Choose a race</option></select></label>
+        <p id="odds-status" class="muted" role="status">Waiting for today’s racecards.</p>
+        <ul id="odds-rows" class="odds-rows" aria-label="Captured exchange prices"></ul>
       </section>
     </div>
     <div id="panel-results" role="tabpanel" aria-labelledby="tab-results" tabindex="0" hidden>
@@ -690,13 +710,13 @@ body { min-height: 100svh; }
     <small>RaceIQ · Independent racing research</small><span class="credit">Created by Rob Jones</span>
   </footer><script>
 const el=id=>document.getElementById(id);
-const viewNames=["racecards","today","top3","lookup","live","results","history","model"];
+const viewNames=["racecards","today","top3","lookup","live","odds","results","history","model"];
 const tabs=[...document.querySelectorAll(".nav-links [role=tab]")],resultsTab=el("tab-results");
 const subviews=[...document.querySelectorAll("[data-subview]")];
 const primaryOf=view=>["racecards","today","top3"].includes(view)?"racecards":view;
 const subviewOf=view=>view==="top3"?"today":view;
 const panelOf=view=>el("view-"+subviewOf(view));
-const primaryPanels=[el("panel-today"),el("panel-results"),el("view-live"),el("view-lookup"),el("view-history"),el("view-model")];
+const primaryPanels=[el("panel-today"),el("panel-results"),el("view-live"),el("view-odds"),el("view-lookup"),el("view-history"),el("view-model")];
 const legacy={"#racecards":"racecards","#race-results":"results","#performance":"results","#eachway":"results","#model":"model"};
 const validView=name=>name==="eachway"?"results":viewNames.includes(name)?name:"racecards";
 const viewInUrl=()=>validView(new URL(location.href).searchParams.get("view")||legacy[location.hash]);
@@ -706,6 +726,7 @@ const viewUrl=view=>{
   url.searchParams.delete("historyDay");
   url.searchParams.delete("historyRace");
   url.searchParams.delete("historyRaceId");
+  if(view!=="odds")url.searchParams.delete("oddsRace");
   if(view==="racecards")url.searchParams.delete("view");else url.searchParams.set("view",view);
   if(legacy[url.hash]||url.hash==="#top")url.hash="";
   return url;
@@ -748,6 +769,7 @@ function showView(name,writeHistory=false){
     dashboard.dataset.view=view;
     if(["today","top3","live","results"].includes(view))queueMicrotask(refreshPickResults);
     if(view==="history")queueMicrotask(showHistoryFromUrl);
+    if(view==="odds")queueMicrotask(()=>void paintOdds(true));
     if(view==="lookup")queueMicrotask(()=>{updateLookup();void loadLookup();});
     if(["today","top3","live","results"].includes(view))queueMicrotask(refreshLiveResults);
     for(const tab of tabs){
@@ -1787,7 +1809,7 @@ function rememberUpcoming(data,kind){
   const previous=kind==="Forecasts"?savedForecasts:savedSchedule;
   if(previous&&Date.parse(data.generated_at)<Date.parse(previous.data.generated_at))return false;
   const next={data,races,key:JSON.stringify(data)};
-  if(kind==="Forecasts")savedForecasts=next;else savedSchedule=next;
+  if(kind==="Forecasts"){savedForecasts=next;if(!el("view-odds").hidden)queueMicrotask(()=>void paintOdds());}else savedSchedule=next;
   syncResultsTab();
   return true;
 }
@@ -1956,6 +1978,88 @@ function showLinkedRace(focus=false){
   window.scrollBy(0,head.getBoundingClientRect().top-siteNav.getBoundingClientRect().bottom-18);
   pendingRaceLink=false;
 }
+
+const oddsPanel=el("view-odds"),oddsSelect=el("odds-race"),oddsStatus=el("odds-status"),oddsRows=el("odds-rows");
+let oddsRaceKey="",oddsLoad=0,oddsInFlight="",oddsChecked=0,oddsLoadedKey="";
+const oddsEndpoint="https://aabkozogxcwkxtjzbkoa.supabase.co/functions/v1/raceiq-exchange-odds";
+function refreshOddsOptions(){
+  const day=ukDay(Date.now()),races=(savedForecasts?.races??[])
+    .filter(r=>/^rac_\d{1,20}$/.test(r.race_id)&&ukDay(Date.parse(r.scheduled_off))===day)
+    .sort((a,b)=>Date.parse(a.scheduled_off)-Date.parse(b.scheduled_off)||a.course.localeCompare(b.course));
+  const key=JSON.stringify([day,races.map(r=>[r.race_id,r.course,r.scheduled_off])]);
+  if(key!==oddsRaceKey){
+    oddsRaceKey=key;
+    const old=oddsSelect.value,first=node("option","Choose a race");
+    first.value="";
+    oddsSelect.replaceChildren(first,...races.map(r=>{
+      const o=node("option",raceClock.format(Date.parse(r.scheduled_off))+" · "+r.course);
+      o.value=r.race_id;return o;
+    }));
+    const linked=new URL(location.href).searchParams.get("oddsRace");
+    const selected=[linked,old].find(i=>races.some(r=>r.race_id===i));
+    oddsSelect.value=selected??"";
+    oddsSelect.disabled=!races.length;
+  }
+  return races.find(r=>r.race_id===oddsSelect.value);
+}
+async function paintOdds(force=false){
+  if(oddsPanel.hidden||document.hidden)return;
+  const race=refreshOddsOptions(),now=Date.now(),day=ukDay(now);
+  if(!race){
+    ++oddsLoad;oddsLoadedKey="";oddsInFlight="";oddsRows.replaceChildren();
+    oddsStatus.textContent=oddsSelect.disabled?"Waiting for today’s racecards.":"Choose a race to see its captured prices.";
+    return;
+  }
+  const key=day+"|"+race.race_id,off=Date.parse(race.scheduled_off);
+  const changed=key!==oddsLoadedKey;
+  if(oddsInFlight===key||(!force&&!changed&&now-oddsChecked<55000))return;
+  const token=++oddsLoad;
+  oddsLoadedKey=key;oddsChecked=now;
+  if(changed)oddsRows.replaceChildren();
+  if(now<off-300000){
+    oddsStatus.textContent="The snapshot is due around "+raceClock.format(off-300000)+".";
+    return;
+  }
+  oddsInFlight=key;
+  if(!oddsRows.childElementCount)oddsStatus.textContent="Checking for a captured price…";
+  try{
+    const response=await fetch(oddsEndpoint+"?race="+encodeURIComponent(race.race_id),{signal:AbortSignal.timeout(8500)});
+    if(!response.ok)throw Error("Unavailable");
+    const data=await response.json();
+    if(token!==oddsLoad||oddsSelect.value!==race.race_id)return;
+    if(data?.date!==day||data.race_id!==race.race_id||!Array.isArray(data.quotes)||data.quotes.length>9)throw Error("Invalid response");
+    const byId=new Map(race.runners.map(r=>[r.id,r]));
+    const rows=[];
+    for(const quote of data.quotes){
+      const captured=Date.parse(quote?.captured_at),stamp=Date.parse(quote?.quote_at),price=Number(quote?.decimal_price);
+      const runner=byId.get(quote?.runner_id),finish=[1,2,3].includes(quote?.finish)?["","1st","2nd","3rd"][quote.finish]:"";
+      if(!runner||!Number.isFinite(captured)||!Number.isFinite(stamp)||!Number.isFinite(price)||price<=1||
+        captured<off-305000||captured>=off||stamp>captured||captured-stamp>120000||(!finish&&quote.pick!==true))continue;
+      const li=node("li","","odds-row");
+      const role=[quote.pick===true?"RaceIQ pick":"",finish?finish+" · Verified":""].filter(Boolean).join(" · ");
+      const title=node("div","");title.append(horseNameNode(runner.horse,runner,"strong"),node("small",role,"muted"));
+      const value=node("div","");value.append(node("strong",price.toFixed(2)),node("small","Quote "+raceClock.format(stamp),"muted"));
+      li.append(title,value);rows.push(li);
+    }
+    oddsRows.replaceChildren(...rows);
+    oddsStatus.textContent=rows.length?"Decimal win odds. Not a live price or a place payout.":
+      now<off?"No fresh price captured for this race yet.":"No eligible pre-race price was saved for this race.";
+  }catch{
+    if(token===oddsLoad)oddsStatus.textContent=oddsRows.childElementCount?"Couldn’t refresh. Showing the last prices loaded.":"Couldn’t load odds just now.";
+  }finally{if(oddsInFlight===key)oddsInFlight="";}
+}
+oddsSelect.addEventListener("change",()=>{
+  const url=new URL(location.href);
+  if(oddsSelect.value)url.searchParams.set("oddsRace",oddsSelect.value);else url.searchParams.delete("oddsRace");
+  history.replaceState(null,"",url);
+  void paintOdds(true);
+});
+setInterval(paintOdds,30000);
+function raceOddsLink(id){
+  const url=viewUrl("odds");url.searchParams.set("oddsRace",id);
+  const a=node("a","Pre-race odds","odds-result-link");a.href=url;return a;
+}
+
 const liveRefreshInterval=60_000,livePath="data/latest-live-results.json";
 let liveMode="meeting",liveModeDay="";
 const liveOpen=new Set();
@@ -2559,6 +2663,7 @@ function renderResults(d){
       }
       if(finishers.childElementCount)pair.append(finishers);
       a.append(head,pair);
+      if(/^rac_\d{1,20}$/.test(x.race_id)&&d.date===ukDay(Date.now()))a.append(raceOddsLink(x.race_id));
       if(reconciled&&d.source==="The Racing API"&&!x.withdrew&&
         (x.field_changed===true||(Number.isInteger(x.confirmed_withdrawals)&&x.confirmed_withdrawals>0))){
         a.append(node("small","Field changed. The original pick still ran and was scored.","muted"));
