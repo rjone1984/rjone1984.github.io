@@ -1788,8 +1788,8 @@ function paintLookup(){
           if(result?.stage)runnerLine.append(node("small",result.stage,"muted lookup-result-stage"));
         }
         li.append(runnerLine);
-        if(showFinish&&!confirmed&&entry.kind!=="horse"){
-          li.append(node("small",entry.kind==="jockey"?"Ride not confirmed in result":"Trainer not confirmed in result","muted"));
+        if(showFinish&&!confirmed&&entry.kind==="jockey"){
+          li.append(node("small","Ride not confirmed in result","muted"));
         }
       }
       list.append(li);
