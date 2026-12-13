@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-uXOkovhwG6/2De0p1r+idL1j5oAqoT5X8ND4ETEl800='; script-src 'sha256-p/qIyK0QmtFm8tw8kL1wOwkg73RrbydWCkzg78deHDk='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-Hrz6G7YfQyQPD+Ax8ZxDTmQPa0pFXpbmr+pxKYvXCPo='; script-src 'sha256-cQE3g/+41TOQf2zizUSSf0aITspE6gbBb5o698KT0GE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -15,7 +15,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .open-raceiq{display:flex;align-items:center;justify-content:center;min-height:44px;padding:.58rem .75rem;border:1px solid var(--accent);border-radius:11px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:730}
 #session:not([hidden])~.account-back{display:none}
 
-#passwordField{margin-top:.9rem}#passwordHint,#newPasswordHint{margin:.4rem 0 .1rem}
+#passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField{margin-top:.9rem;margin-bottom:0}#passwordUsername{color:var(--muted);background:var(--wash)}#passwordHint,#newPasswordHint{margin:.4rem 0 .1rem}
 .switches{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.75rem}.switches .secondary{margin:0}
 .switches .secondary:focus-visible,.secondary:focus-visible{outline-offset:2px}
 #status:not(:empty){padding:.65rem .8rem;border-radius:10px;background:var(--wash)}
@@ -34,9 +34,9 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 <header><span class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span>Race<b>IQ</b></span></span><span class="tag">Account</span></header>
 <div class="account-body"><h1 id="title">Log in to RaceIQ</h1>
 <p id="intro">Use the email address for your RaceIQ account.</p>
-<form id="emailForm">
-  <label for="email">Email address</label><input type="email" id="email" autocomplete="email" maxlength="254" required placeholder="you@example.com">
-  <div id="passwordField" hidden><label for="password">Password</label><input type="password" id="password" autocomplete="current-password" maxlength="128" aria-describedby="passwordHint" disabled><p id="passwordHint" class="small" hidden>Use at least 12 characters (up to 72 UTF-8 bytes).</p></div>
+<form id="emailForm" method="post">
+  <label for="email">Email address</label><input type="email" id="email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="you@example.com">
+  <div id="passwordField" hidden><label for="password">Password</label><input type="password" id="password" name="password" autocomplete="current-password" maxlength="128" aria-describedby="passwordHint" disabled><p id="passwordHint" class="small" hidden>Use at least 12 characters (up to 72 UTF-8 bytes).</p></div>
   <button type="submit" id="send" class="primary">Log in</button>
 </form>
 <div id="accountSwitch" class="switches">
@@ -45,22 +45,23 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <button type="button" id="useSignup" class="secondary">Create an account</button>
   <button type="button" id="useLogin" class="secondary" hidden>Back to login</button>
 </div>
-<form id="codeForm" hidden>
+<form id="codeForm" method="post" hidden>
   <p id="delivery" class="small"></p>
-  <label for="code">Email code</label><input type="text" id="code" autocomplete="one-time-code" inputmode="numeric" maxlength="12" aria-describedby="delivery" placeholder="Enter your code" required>
+  <label for="code">Email code</label><input type="text" id="code" name="one-time-code" autocomplete="one-time-code" inputmode="numeric" maxlength="12" aria-describedby="delivery" placeholder="Enter your code" required>
   <button type="submit" id="confirm" class="primary">Verify code</button>
   <button type="button" id="resend" class="secondary">Send a new code</button>
   <button type="button" id="changeEmail" class="secondary">Change email</button>
 </form>
-<form id="setPasswordForm" hidden>
-  <label for="newPassword">New password</label><input type="password" id="newPassword" autocomplete="new-password" minlength="12" maxlength="128" aria-describedby="newPasswordHint" required>
+<form id="setPasswordForm" method="post" hidden>
+  <label for="passwordUsername">Account email</label><input type="email" id="passwordUsername" name="username" autocomplete="username" readonly>
+  <label for="newPassword">New password</label><input type="password" id="newPassword" name="new-password" autocomplete="new-password" minlength="12" maxlength="128" aria-describedby="newPasswordHint" required>
   <p id="newPasswordHint" class="small">Use at least 12 characters (up to 72 UTF-8 bytes).</p>
   <button type="submit" id="savePassword" class="primary">Save password</button>
   <button type="button" id="cancelPassword" class="secondary">Cancel</button>
 </form>
 <div id="session" hidden>
   <p id="signed"></p><a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
-  <p id="autoOpenNote" class="small" hidden>RaceIQ will open in 10 seconds. Select an account option to stay here.</p>
+  <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
   <div class="switches"><button type="button" id="setPassword" class="secondary">Set or change password</button> <button type="button" id="out" class="secondary">Log out</button></div>
 </div>
 <p id="status" role="status" aria-live="polite"></p><a class="back account-back" href="./">Back to RaceIQ</a>
@@ -102,12 +103,22 @@ function stopAutoOpen() {
 function startAutoOpen() {
   stopAutoOpen();
   if (manageAccount || !user || changingPassword || recovering || document.hidden) return;
+  const opensAt = Date.now() + 5000;
   $('autoOpenNote').hidden = false;
-  openingTimer = setTimeout(() => {
-    stopAutoOpen();
-    if (!user || busy || changingPassword || recovering || document.hidden) return;
-    location.assign(dashboardLink.href);
-  }, 10000);
+  const tick = () => {
+    if (!user || changingPassword || recovering || document.hidden) return stopAutoOpen();
+    const remaining = opensAt - Date.now();
+    if (remaining <= 0) {
+      stopAutoOpen();
+      if (!busy) location.assign(dashboardLink.href);
+      return;
+    }
+    const seconds = Math.ceil(remaining / 1000);
+    copy('autoOpenSeconds', String(seconds));
+    copy('autoOpenUnit', seconds === 1 ? ' second' : ' seconds');
+    openingTimer = setTimeout(tick, Math.min(1000, remaining));
+  };
+  tick();
 }
 function status(message = '', isError = false) {
   $('status').textContent = message;
@@ -144,6 +155,8 @@ function paint() {
     challenge ? ({ signup:'Verify your email', recovery:'Enter your recovery code', code:'Enter your sign-in code' })[challenge.kind] : views[mode][0]);
   copy('intro', views[mode][1]);
   copy('signed', user ? 'Signed in as ' + (user.email || '') : '');
+  const accountEmail = user?.email || '';
+  if ($('passwordUsername').value !== accountEmail) $('passwordUsername').value = accountEmail;
   copy('delivery', challenge ? 'If the address is eligible, we’ll email a code to ' + challenge.address + '.' : '');
   $('send').disabled = busy || (mode !== 'login' && wait > 0);
   resend.disabled = busy || wait > 0;
@@ -251,16 +264,21 @@ emailForm.addEventListener('submit', e => {
     password.focus();
     return;
   }
-  password.value = '';
+  // Keep the browser’s password field intact while the actual submission is being verified.
+  // Safari and password managers decide whether to offer a save or update prompt.
   void run(async () => {
-    if (selected !== 'login') return sendCode(selected, address, selected === 'signup' ? credential : null);
-    const { data, error } = await Dt.signInWithPassword({ email: address, password: credential });
-    if (error?.status === 429) return status('Too many attempts. Please wait and try again.', true);
-    if (error || !verified(data)) {
-      if (data?.session) await Dt.signOut({ scope: 'local' });
-      return status('Email or password didn’t work. Try again, or use an email code.', true);
+    try {
+      if (selected !== 'login') return await sendCode(selected, address, selected === 'signup' ? credential : null);
+      const { data, error } = await Dt.signInWithPassword({ email: address, password: credential });
+      if (error?.status === 429) return status('Too many attempts. Please wait and try again.', true);
+      if (error || !verified(data)) {
+        if (data?.session) await Dt.signOut({ scope: 'local' });
+        return status('Email or password didn’t work. Try again, or use an email code.', true);
+      }
+      sessionStart(data.user);
+    } finally {
+      password.value = '';
     }
-    sessionStart(data.user);
   });
 });
 resend.addEventListener('click', () => { if (challenge) void run(() => sendCode(challenge.kind, challenge.address)); });
@@ -313,9 +331,11 @@ setPasswordForm.addEventListener('submit', e => {
     newPassword.focus();
     return;
   }
-  newPassword.value = '';
   void run(async () => {
-    const { data, error } = await Dt.updateUser({ password: value });
+    let result;
+    try { result = await Dt.updateUser({ password: value }); }
+    finally { newPassword.value = ''; }
+    const { data, error } = result;
     if (error?.code === 'reauthentication_needed') return status('Log out, then sign in with a fresh email code before changing your password.', true);
     if (error?.code === 'weak_password') return status('Choose a stronger password and try again.', true);
     if (error?.code === 'same_password') return status('Choose a password that’s different from the old one.', true);
