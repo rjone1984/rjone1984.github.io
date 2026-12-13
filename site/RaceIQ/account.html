@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-XcYfSQR7svyowrHAX19jqbzKey/459chf0+3d6dQG8I='; script-src 'sha256-uoQ/AqqrvJDS4VeiaE2KyjYzPcR73ClvD0viYcC2i1c='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-XcYfSQR7svyowrHAX19jqbzKey/459chf0+3d6dQG8I='; script-src 'sha256-7WXuxGZn8fwQx3tFQtUlM1uQ4+yBvsHelYbviHyklnE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -102,7 +102,6 @@ const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
 const fragment = new URLSearchParams(location.hash.slice(1));
 const manageAccount = params.get('manage') === '1';
-const deletionPreview = params.get('deletion-preview') === '1';
 const dashboardLink = $('session').querySelector('.open-raceiq');
 let openingTimer = null;
 let deleteStage = null, deletionAllowed = false;
@@ -202,7 +201,7 @@ function signIn(value, fromRecovery = false) {
   changingPassword = recovering = fromRecovery;
   email.value = code.value = password.value = newPassword.value = '';
   paint();
-  if (manageAccount && deletionPreview && value && !fromRecovery) void checkDeletionAllowed(value.id);
+  if (manageAccount && value && !fromRecovery) void checkDeletionAllowed(value.id);
 }
 function choose(next) {
   if (busy || user) return;
