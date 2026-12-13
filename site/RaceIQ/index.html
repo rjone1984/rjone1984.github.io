@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-/3gftu2CNhPC65D9+DYpSJKOwbCk9aSKex9zCf1FUsA='; script-src 'sha256-LrdViR2ed7yXOmHQuGToUPLrcQqVNBgkHisvv9c33Tg='; img-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-uaRaTtC5kNJ2xjGRii7Wwoy6lZwXsDYBXedy2Crj0dg='; script-src 'sha256-LrdViR2ed7yXOmHQuGToUPLrcQqVNBgkHisvv9c33Tg='; img-src 'self'">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -17,7 +17,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-of
 header{background:var(--header);color:#fff}
 .top,main,footer{width:min(100% - 36px, 58rem);margin-inline:auto}
 .top{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:1.5rem;font-weight:800;letter-spacing:-.06em}.brand span{color:var(--mint)}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-size:1.5rem;font-weight:800;letter-spacing:-.06em}.brand b{color:var(--mint);font-weight:inherit}
 .top a{color:#e9f1f1;padding:9px 0}.top a:focus-visible{outline-color:var(--mint)}
 main{padding:clamp(22px,5vw,54px) 0 18px}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:26px}
@@ -38,10 +38,21 @@ summary strong{display:inline-block;margin-left:.15rem}summary span{color:var(--
 dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .9rem;margin:.6rem 0 0}dt{font-weight:650;color:var(--ink)}dd{margin:0}
 footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 @media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px}.callout{display:none}h1{max-width:18ch}}
+.brand-gallop{display:block;flex:none;width:36px;height:36px}
+.brand-stride:not(:first-of-type) { visibility:hidden; }
+    @media (prefers-reduced-motion:no-preference) {
+      .brand-stride { animation:brand-stride .72s step-end infinite; }
+      .brand-stride:nth-of-type(2) { animation-delay:.18s; }
+      .brand-stride:nth-of-type(3) { animation-delay:.36s; }
+      .brand-stride:nth-of-type(4) { animation-delay:.54s; }
+      .brand-horse { animation:brand-bound .72s ease-in-out infinite; }
+      @keyframes brand-stride { 0% { visibility:visible; } 25%,100% { visibility:hidden; } }
+      @keyframes brand-bound { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-.75px); } }
+    }
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand">Race<span>IQ</span></div><a href="./account.html">Log in</a></div></header>
+<header><div class="top"><div class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span>Race<b>IQ</b></span></div><a href="./account.html">Log in</a></div></header>
 <main>
 <section class="hero" aria-labelledby="hero-title">
 <div><p class="kicker">Independent racing research</p><h1 id="hero-title">See how RaceIQ reads a race.</h1>
