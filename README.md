@@ -1,3 +1,5 @@
-# RaceIQ site
+# RaceIQ
 
-This repository contains only the public site files. The RaceIQ prediction engine runs separately.
+[Open RaceIQ](https://rjone1984.github.io/RaceIQ/)
+
+Created by Rob Jones.
