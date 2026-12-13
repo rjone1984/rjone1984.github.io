@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="same-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-/3gftu2CNhPC65D9+DYpSJKOwbCk9aSKex9zCf1FUsA='; script-src 'sha256-LrdViR2ed7yXOmHQuGToUPLrcQqVNBgkHisvv9c33Tg='; img-src 'self'">
+<link rel="icon" href="./raceiq-icon.svg">
+<title>Preview RaceIQ</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif;--surface:#fff;--page:#edf2f4;--ink:#15252a;--muted:#42545a;--line:#cbd8d8;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--mint:#84e3b1;--deep:#0c252a;--shadow:#10282e0c}
+@media(prefers-color-scheme:dark){:root{--surface:#192b2e;--page:#101a1c;--ink:#ecf4f2;--muted:#bacdc9;--line:#567170;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--shadow:#0002}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink)}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+header{background:var(--header);color:#fff}
+.top,main,footer{width:min(100% - 36px, 58rem);margin-inline:auto}
+.top{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:1.5rem;font-weight:800;letter-spacing:-.06em}.brand span{color:var(--mint)}
+.top a{color:#e9f1f1;padding:9px 0}.top a:focus-visible{outline-color:var(--mint)}
+main{padding:clamp(22px,5vw,54px) 0 18px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:26px}
+.kicker{margin:0 0 .65rem;color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0;font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.06em;line-height:1.07;max-width:16ch}
+.lede{font-size:clamp(1rem,2vw,1.14rem);max-width:45ch;color:var(--muted);margin:.85rem 0 1.1rem}
+.hero-small{color:var(--muted);font-size:.88rem;margin:.5rem 0 0}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem 1.05rem;color:var(--on);background:var(--accent);border-radius:12px;font-weight:750;text-decoration:none}
+.callout{border:1px solid var(--line);background:var(--wash);border-radius:16px;padding:19px 21px}
+.callout h2{font-size:1.075rem;margin:0 0 .4rem}.callout ul{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.94rem}
+.demo{border:1px solid var(--line);margin-top:clamp(24px,6vw,42px);background:var(--surface);border-radius:19px;box-shadow:0 8px 30px var(--shadow)}
+.demo-head{padding:clamp(16px,4vw,25px);border-bottom:1px solid var(--line)}.demo-head h2{margin:.1rem 0 .25rem;font-size:1.35rem;letter-spacing:-.025em}.demo-head p{margin:0;color:var(--muted);font-size:.93rem}
+.badge{display:inline-flex;border-radius:999px;padding:.18rem .58rem;font-size:.73rem;color:var(--accent);background:var(--wash);font-weight:750}
+details{padding:0 clamp(16px,4vw,25px)}details+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;display:list-item;padding:15px 0;font-weight:720;min-height:48px}summary::marker{color:var(--accent)}
+summary strong{display:inline-block;margin-left:.15rem}summary span{color:var(--muted);font-size:.83rem;font-weight:500;margin-left:.5rem}
+.detail{padding:0 0 18px;color:var(--muted);max-width:65ch}.detail p{margin:.3rem 0}.detail strong{color:var(--ink)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .9rem;margin:.6rem 0 0}dt{font-weight:650;color:var(--ink)}dd{margin:0}
+footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
+@media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px}.callout{display:none}h1{max-width:18ch}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand">Race<span>IQ</span></div><a href="./account.html">Log in</a></div></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div><p class="kicker">Independent racing research</p><h1 id="hero-title">See how RaceIQ reads a race.</h1>
+<p class="lede">Explore a sample meeting below. Create a free account to open live racecards, RaceIQ picks, results and horse Lookup.</p>
+<a class="cta" href="./account.html">Create a free account</a><p class="hero-small">Sign in with a one-time email code. No password needed.</p></div>
+<aside class="callout" aria-labelledby="member-features"><h2 id="member-features">What members see</h2><ul><li>Today’s racecards and picks</li><li>Results as they come in</li><li>Horse, jockey and trainer Lookup</li></ul></aside>
+</section>
+<section class="demo" aria-labelledby="sample-title">
+<div class="demo-head"><span class="badge">Illustrative preview</span><h2 id="sample-title">Sandmere · Sample meeting</h2><p>Fictional runners and results. This isn’t today’s racing.</p></div>
+<details open><summary><strong>13:40 · Racecard</strong><span>1 mile · 8 runners</span></summary><div class="detail"><p><strong>Harbour Slate</strong> · Draw 3 · Official rating 78</p><p>Moorland Signal · Draw 5 · Official rating 80</p><p>Silver Quay · Draw 1 · Official rating 76</p></div></details>
+<details><summary><strong>13:40 · RaceIQ pick</strong><span>Before the race</span></summary><div class="detail"><p><strong>Harbour Slate</strong></p><p>Placed twice in its last three runs over this distance.</p><p>Highest official rating: <strong>Moorland Signal</strong></p></div></details>
+<details><summary><strong>13:40 · Result</strong><span>After the race</span></summary><div class="detail"><dl><dt>1st</dt><dd>Moorland Signal</dd><dt>2nd</dt><dd>Harbour Slate · RaceIQ pick</dd><dt>3rd</dt><dd>Silver Quay</dd></dl></div></details>
+</section>
+</main>
+<footer>RaceIQ · Created by Rob Jones</footer>
+<script>try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k?.startsWith('raceiq-report:'))localStorage.removeItem(k);}}catch{}try{const s=JSON.parse(sessionStorage.getItem('raceiq-email-pilot-v1')||'null');if(typeof s?.access_token==='string'&&typeof s?.refresh_token==='string')location.replace('./dashboard.html'+location.search+location.hash);}catch{}</script></body></html>
