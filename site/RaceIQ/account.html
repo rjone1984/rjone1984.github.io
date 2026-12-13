@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-sXok3UyX8aiCfPeVMgarMouyZbqJFdggFMmVA2/qUQM='; script-src 'sha256-cQE3g/+41TOQf2zizUSSf0aITspE6gbBb5o698KT0GE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-XcYfSQR7svyowrHAX19jqbzKey/459chf0+3d6dQG8I='; script-src 'sha256-uoQ/AqqrvJDS4VeiaE2KyjYzPcR73ClvD0viYcC2i1c='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -33,6 +33,10 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 #session .switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,4vw,1.15rem);margin-top:1rem}
 #session .switches .secondary{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;padding:.55rem .35rem;text-align:center;line-height:1.2;white-space:normal}
+#deleteAccount{display:block;width:fit-content;margin:.8rem 0 0;padding:.2rem .1rem;min-height:44px;border:0;background:none;color:var(--error);text-decoration:underline;text-underline-offset:.2em;font-weight:650}
+#deletePanel .warning{padding:.75rem;border:1px solid var(--line);border-radius:11px;background:var(--quiet,var(--wash))}
+#deletePanel .destructive{background:var(--error);border-color:var(--error);color:var(--surface)}
+#deletePanel label{margin-top:1rem}
 </style></head><body><main>
 <header><span class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span>Race<b>IQ</b></span></span><span class="tag">Account</span></header>
 <div class="account-body"><h1 id="title">Log in to RaceIQ</h1>
@@ -66,7 +70,23 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <p id="signed"></p><a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
   <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
   <div class="switches"><button type="button" id="setPassword" class="secondary">Set or change password</button> <button type="button" id="out" class="secondary">Log out</button></div>
+  <button type="button" id="deleteAccount" hidden>Delete account</button>
 </div>
+<section id="deletePanel" aria-labelledby="title" hidden>
+  <p class="warning">This permanently removes your RaceIQ account and signs you out. It won’t remove racing records. You can cancel before the final step.</p>
+  <div id="deleteCheck">
+    <p id="deleteDelivery">We’ll send a verification code to your account email.</p>
+    <button type="button" id="sendDeleteCode" class="primary">Email me a verification code</button>
+  </div>
+  <form id="deleteCodeForm" method="post" hidden>
+    <label for="deleteCode">Email code</label>
+    <input id="deleteCode" name="deletion-code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="12" required>
+    <button type="submit" id="verifyDeleteCode" class="primary">Verify code</button>
+    <button type="button" id="resendDeleteCode" class="secondary">Send a new code</button>
+  </form>
+  <button type="button" id="confirmDeleteAccount" class="primary destructive" hidden>Permanently delete my account</button>
+  <button type="button" id="cancelDeleteAccount" class="secondary">Cancel</button>
+</section>
 <p id="status" role="status" aria-live="polite"></p><a class="back account-back" href="./">Back to RaceIQ</a>
 <footer class="account-foot"><p class="small"><a href="mailto:raceiqsiteuk@outlook.com">Contact RaceIQ</a> for account help or to request account deletion.</p></footer>
 </div></main><script>(function(){function e(e,t){var n={};for(var r in e)Object.prototype.hasOwnProperty.call(e,r)&&t.indexOf(r)<0&&(n[r]=e[r]);if(e!=null&&typeof Object.getOwnPropertySymbols==`function`)for(var i=0,r=Object.getOwnPropertySymbols(e);i<r.length;i++)t.indexOf(r[i])<0&&Object.prototype.propertyIsEnumerable.call(e,r[i])&&(n[r[i]]=e[r[i]]);return n}let t=`2.120.0`,n=3e4,r=3*n,i={"X-Client-Info":`gotrue-js/${t}`},a=`X-Supabase-Api-Version`,o={"2024-01-01":{timestamp:Date.parse(`2024-01-01T00:00:00.0Z`),name:`2024-01-01`}},s=/^([a-z0-9_-]{4})*($|[a-z0-9_-]{3}$|[a-z0-9_-]{2}$)$/i,c=`sb_flow_id`;var l=class extends Error{constructor(e,t,n){super(e),this.__isAuthError=!0,this.name=`AuthError`,this.status=t,this.code=n}toJSON(){return{name:this.name,message:this.message,status:this.status,code:this.code}}};function u(e){return typeof e==`object`&&!!e&&`__isAuthError`in e}var d=class extends l{constructor(e,t,n){super(e,t,n),this.name=`AuthApiError`,this.status=t,this.code=n}};function f(e){return u(e)&&e.name===`AuthApiError`}var p=class extends l{constructor(e,t){super(e),this.name=`AuthUnknownError`,this.originalError=t}},m=class extends l{constructor(e,t,n,r){super(e,n,r),this.name=t,this.status=n}},h=class extends m{constructor(){super(`Auth session missing!`,`AuthSessionMissingError`,400,void 0)}};function g(e){return u(e)&&e.name===`AuthSessionMissingError`}var _=class extends m{constructor(){super(`Auth session or user missing`,`AuthInvalidTokenResponseError`,500,void 0)}},v=class extends m{constructor(e){super(e,`AuthInvalidCredentialsError`,400,void 0)}},y=class extends m{constructor(e,t=null){super(e,`AuthImplicitGrantRedirectError`,500,void 0),this.details=null,this.details=t}toJSON(){return Object.assign(Object.assign({},super.toJSON()),{details:this.details})}};function ee(e){return u(e)&&e.name===`AuthImplicitGrantRedirectError`}var te=class extends m{constructor(e,t=null){super(e,`AuthPKCEGrantCodeExchangeError`,500,void 0),this.details=null,this.details=t}toJSON(){return Object.assign(Object.assign({},super.toJSON()),{details:this.details})}},ne=class extends m{constructor(){super(`PKCE code verifier not found in storage. This can happen if the auth flow was initiated in a different browser or device, or if the storage was cleared. For SSR frameworks (Next.js, SvelteKit, etc.), use @supabase/ssr on both the server and client to store the code verifier in cookies.`,`AuthPKCECodeVerifierMissingError`,400,`pkce_code_verifier_not_found`)}},b=class extends m{constructor(e,t){super(e,`AuthRetryableFetchError`,t,void 0)}};function x(e){return u(e)&&e.name===`AuthRetryableFetchError`}var re=class extends m{constructor(e=`Refresh result discarded: session state changed mid-flight (e.g., concurrent signOut)`){super(e,`AuthRefreshDiscardedError`,409,void 0)}};function ie(e){return u(e)&&e.name===`AuthRefreshDiscardedError`}var ae=class extends m{constructor(e,t,n){super(e,`AuthWeakPasswordError`,t,`weak_password`),this.reasons=n}toJSON(){return Object.assign(Object.assign({},super.toJSON()),{reasons:this.reasons})}},S=class extends m{constructor(e){super(e,`AuthInvalidJwtError`,400,`invalid_jwt`)}};let C=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`.split(``),oe=` 	
@@ -82,8 +102,11 @@ const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
 const fragment = new URLSearchParams(location.hash.slice(1));
 const manageAccount = params.get('manage') === '1';
+const deletionPreview = params.get('deletion-preview') === '1';
 const dashboardLink = $('session').querySelector('.open-raceiq');
 let openingTimer = null;
+let deleteStage = null, deletionAllowed = false;
+const deleteCode = $('deleteCode');
 const oldCode = params.get('code');
 const oldError = params.has('error') || params.has('error_code') || fragment.has('error') || fragment.has('access_token');
 if (oldCode || oldError) history.replaceState(null, '', location.pathname);
@@ -142,7 +165,8 @@ function paint() {
   emailForm.hidden = $('accountSwitch').hidden = $('intro').hidden = !entering;
   codeForm.hidden = !challenge || Boolean(user);
   setPasswordForm.hidden = !user || !changingPassword;
-  $('session').hidden = !user || changingPassword;
+  $('session').hidden = !user || changingPassword || Boolean(deleteStage);
+  paintDeletion(wait);
   $('passwordField').hidden = !passwordRequired;
   $('passwordHint').hidden = mode !== 'signup';
   $('useCode').hidden = mode !== 'login';
@@ -154,7 +178,7 @@ function paint() {
   password.autocomplete = mode === 'signup' ? 'new-password' : 'current-password';
   if (mode === 'signup') password.minLength = 12;
   else password.removeAttribute('minlength');
-  copy('title', user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
+  copy('title', deleteStage ? 'Delete your RaceIQ account' : user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
     challenge ? ({ signup:'Verify your email', recovery:'Enter your recovery code', code:'Enter your sign-in code' })[challenge.kind] : views[mode][0]);
   copy('intro', views[mode][1]);
   copy('signed', user ? 'Signed in as ' + (user.email || '') : '');
@@ -171,10 +195,14 @@ function paint() {
 function signIn(value, fromRecovery = false) {
   stopAutoOpen();
   user = value;
+  deleteStage = null;
+  deletionAllowed = false;
+  deleteCode.value = '';
   challenge = null;
   changingPassword = recovering = fromRecovery;
   email.value = code.value = password.value = newPassword.value = '';
   paint();
+  if (manageAccount && deletionPreview && value && !fromRecovery) void checkDeletionAllowed(value.id);
 }
 function choose(next) {
   if (busy || user) return;
@@ -345,6 +373,116 @@ setPasswordForm.addEventListener('submit', e => {
     if (error || data?.user?.id !== user.id) return status('Couldn’t save the password. Please try again.', true);
     sessionStart(data.user, false, false);
     status('Password saved. You can use it next time you log in.');
+  });
+});
+
+const deletionMethods = new Set([
+  'raceiq_account_deletion_allowed', 'raceiq_begin_account_deletion',
+  'raceiq_cancel_account_deletion', 'raceiq_confirm_account_deletion'
+]);
+async function deletionRequest(name) {
+  if (!deletionMethods.has(name)) return false;
+  const { data } = await Dt.getSession();
+  const access = data?.session?.access_token;
+  if (!access || !user) return false;
+  const reply = await fetch('https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/' + name, {
+    method: 'POST', redirect: 'error', cache: 'no-store', credentials: 'omit',
+    signal: AbortSignal.timeout(7500),
+    headers: { apikey: wt, Authorization: 'Bearer ' + access, 'Content-Type': 'application/json' },
+    body: '{}'
+  });
+  return reply.ok && (await reply.json()) === true;
+}
+async function checkDeletionAllowed(id) {
+  const ok = await deletionRequest('raceiq_account_deletion_allowed').catch(() => false);
+  if (user?.id !== id || !manageAccount) return;
+  deletionAllowed = ok;
+  paint();
+}
+function paintDeletion(wait) {
+  $('deleteAccount').hidden = !manageAccount || !deletionAllowed || !user;
+  $('deletePanel').hidden = !deleteStage;
+  $('deleteCheck').hidden = deleteStage !== 'notice';
+  $('deleteCodeForm').hidden = deleteStage !== 'code';
+  $('confirmDeleteAccount').hidden = deleteStage !== 'confirmed';
+  copy('deleteDelivery', 'We’ll send a verification code to ' + (user?.email || 'your account email') + '.');
+  for (const id of ['deleteAccount','sendDeleteCode','verifyDeleteCode','resendDeleteCode','confirmDeleteAccount','cancelDeleteAccount'])
+    $(id).disabled = busy;
+  $('sendDeleteCode').disabled = $('resendDeleteCode').disabled = busy || wait > 0;
+  copy('sendDeleteCode', wait ? 'Try again in ' + wait + 's' : 'Email me a verification code');
+  copy('resendDeleteCode', wait ? 'Resend in ' + wait + 's' : 'Send a new code');
+}
+$('deleteAccount').addEventListener('click', () => {
+  if (busy || !deletionAllowed || !manageAccount || !user) return;
+  stopAutoOpen();
+  deleteStage = 'notice';
+  status('');
+  paint();
+});
+function requestDeleteCode() {
+  if (!user?.email || !['notice','code'].includes(deleteStage)) return;
+  const address = user.email;
+  void run(() => withEmailCooldown(async () => {
+    if (!(await deletionRequest('raceiq_begin_account_deletion')))
+      return status('Account deletion isn’t available. Contact RaceIQ for help.', true);
+    const { error } = await Dt.signInWithOtp({ email:address, options:{shouldCreateUser:false, emailRedirectTo:callback} });
+    if (error) return status('Couldn’t send a code. Please wait before trying again.', true);
+    deleteStage = 'code';
+    deleteCode.value = '';
+    paint();
+    status('Enter the newest code to continue. Check Junk or Spam if needed.');
+    deleteCode.focus();
+  }));
+}
+$('sendDeleteCode').addEventListener('click', requestDeleteCode);
+$('resendDeleteCode').addEventListener('click', requestDeleteCode);
+$('deleteCodeForm').addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (!user?.email || busy || deleteStage !== 'code') return;
+  const token = deleteCode.value.replace(/[\s-]/g, '');
+  if (!/^(?:[0-9]{6}|[0-9]{8})$/.test(token)) return status('Enter the full code from your email.', true);
+  void run(async () => {
+    const { data, error } = await Dt.verifyOtp({ email:user.email, token, type:'email' });
+    deleteCode.value = '';
+    if (error || !verified(data)) return status('That code didn’t work. Try the newest email code.', true);
+    if (data.user.id !== user.id) {
+      await signOut();
+      return status('Account verification didn’t match. Sign in and try again.', true);
+    }
+    user = data.user;
+    deleteStage = 'confirmed';
+    status('Email verified. Your account has not been deleted yet.');
+  });
+});
+$('confirmDeleteAccount').addEventListener('click', () => {
+  if (busy || !user || deleteStage !== 'confirmed') return;
+  void run(async () => {
+    if (!(await deletionRequest('raceiq_confirm_account_deletion'))) {
+      deleteStage = 'notice';
+      return status('This deletion couldn’t be confirmed. Request a fresh code or contact RaceIQ.', true);
+    }
+    await Dt.signOut({scope:'local'}).catch(() => {});
+    Y.delete(Tt);
+    try { sessionStorage.removeItem(Tt); } catch {}
+    mode = 'login';
+    signIn(null);
+    status('Your RaceIQ account was deleted.');
+  });
+});
+$('cancelDeleteAccount').addEventListener('click', () => {
+  if (busy || !deleteStage) return;
+  if (deleteStage === 'notice') {
+    deleteStage = null;
+    status('');
+    paint();
+    $('deleteAccount').focus();
+    return;
+  }
+  void run(async () => {
+    await deletionRequest('raceiq_cancel_account_deletion').catch(() => false);
+    deleteCode.value = '';
+    deleteStage = null;
+    status('Account deletion cancelled.');
   });
 });
 out.addEventListener('click', () => { stopAutoOpen(); void run(signOut); });
