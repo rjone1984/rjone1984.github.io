@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-P7EnwTcKpOIkfcanl/fMg0XngQpD8uwsdNOc5KDFXL4='; script-src 'sha256-58nsePz0mT1Opt9FCjoLcGwnEKJE/AeYJBShOP4T4U4='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-P7EnwTcKpOIkfcanl/fMg0XngQpD8uwsdNOc5KDFXL4='; script-src 'sha256-W2MeS/9vidll5WYjpZqnzsu1YTLrPQaxYKgE5WaFrrI='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -61,7 +61,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 <header><span class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span>Race<b>IQ</b></span></span><span class="tag">Account</span></header>
 <div class="account-body"><h1 id="title">Log in to RaceIQ</h1>
 <p id="intro">Use the email address for your RaceIQ account.</p>
-<form id="emailForm" method="post">
+<form id="emailForm" method="post" autocomplete="on">
   <label for="email">Email address</label><input type="email" id="email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="you@example.com">
   <div id="signupNames" hidden>
     <div><label for="firstName">First name <span class="small">(optional)</span></label><input type="text" id="firstName" name="given-name" autocomplete="given-name" maxlength="80" disabled></div>
@@ -206,28 +206,34 @@ function paint() {
   const wait = Math.max(0, Math.ceil((readDeadline() - Date.now()) / 1000));
   const passwordRequired = mode === 'login' || mode === 'signup';
   const entering = !challenge && !user;
+  if (entering && !emailForm.isConnected) $('accountSwitch').before(emailForm);
   emailForm.hidden = $('accountSwitch').hidden = $('intro').hidden = !entering;
   codeForm.hidden = !challenge || Boolean(user);
   setPasswordForm.hidden = !user || !changingPassword;
   $('session').hidden = !user || changingPassword || Boolean(deleteStage);
   paintDeletion(wait);
   $('openUsers').hidden = !manageAccount || !usersAllowed || !user;
-  $('passwordField').hidden = !passwordRequired;
-  $('passwordHint').hidden = mode !== 'signup';
-  const confirmingPassword = entering && mode === 'signup';
-  $('confirmPasswordField').hidden = $('signupNames').hidden = !confirmingPassword;
-  firstName.disabled = lastName.disabled = !confirmingPassword || busy;
-  confirmPassword.required = confirmingPassword;
-  confirmPassword.disabled = !confirmingPassword || busy;
+  if (emailForm.isConnected) {
+    $('passwordField').hidden = !passwordRequired;
+    $('passwordHint').hidden = mode !== 'signup';
+    const confirmingPassword = entering && mode === 'signup';
+    $('confirmPasswordField').hidden = $('signupNames').hidden = !confirmingPassword;
+    firstName.disabled = lastName.disabled = !confirmingPassword || busy;
+    confirmPassword.required = confirmingPassword;
+    confirmPassword.disabled = !confirmingPassword || busy;
+    // Keep the login fields recognizable to AutoFill during the one in-flight request.
+    password.required = passwordRequired;
+    password.disabled = !entering || !passwordRequired || (busy && mode !== 'login');
+    password.autocomplete = mode === 'signup' ? 'new-password' : 'current-password';
+    if (mode === 'signup') password.minLength = 12;
+    else password.removeAttribute('minlength');
+    $('send').disabled = busy || (mode !== 'login' && wait > 0);
+    copy('send', mode !== 'login' && wait ? 'Try again in ' + wait + 's' : views[mode][2]);
+  }
   $('useCode').hidden = mode !== 'login';
   $('forgotPassword').hidden = mode !== 'login';
   $('useSignup').hidden = mode !== 'login';
   $('useLogin').hidden = mode === 'login';
-  password.required = passwordRequired;
-  password.disabled = !entering || !passwordRequired || busy;
-  password.autocomplete = mode === 'signup' ? 'new-password' : 'current-password';
-  if (mode === 'signup') password.minLength = 12;
-  else password.removeAttribute('minlength');
   copy('title', deleteStage ? 'Delete your RaceIQ account' : user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
     challenge ? ({ signup:'Verify your email', recovery:'Enter your recovery code', code:'Enter your sign-in code' })[challenge.kind] : views[mode][0]);
   copy('intro', views[mode][1]);
@@ -235,11 +241,9 @@ function paint() {
   const accountEmail = user?.email || '';
   if ($('passwordUsername').value !== accountEmail) $('passwordUsername').value = accountEmail;
   copy('delivery', challenge ? 'If the address is eligible, we’ll email a code to ' + challenge.address + '.' : '');
-  $('send').disabled = busy || (mode !== 'login' && wait > 0);
   resend.disabled = busy || wait > 0;
   for (const id of ['confirm','changeEmail','out','useCode','forgotPassword','useSignup','useLogin','setPassword','savePassword','cancelPassword']) $(id).disabled = busy;
   $('cancelPassword').textContent = recovering ? 'Cancel and log out' : 'Cancel';
-  copy('send', mode !== 'login' && wait ? 'Try again in ' + wait + 's' : views[mode][2]);
   copy('resend', wait ? 'Resend in ' + wait + 's' : 'Send a new code');
 }
 function signIn(value, fromRecovery = false) {
@@ -386,6 +390,12 @@ emailForm.addEventListener('submit', e => {
         if (data?.session) await Dt.signOut({ scope: 'local' });
         return status('Email or password didn’t work. Try again, or use an email code.', true);
       }
+      // Signal a successful async login by removing the populated form, not merely hiding it.
+      // Clear the detached inputs immediately; keep the session and the five-second screen unchanged.
+      if (email.value.trim().toLowerCase() !== address || password.value !== credential) {
+        email.value = password.value = '';
+      }
+      emailForm.remove();
       sessionStart(data.user);
     } finally {
       password.value = confirmPassword.value = '';
