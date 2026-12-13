@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title credit">
+  <title id="title">Padeswood Shift Tracker</title>
+  <desc id="credit">Created by Rob Jones</desc>
   <defs>
     <linearGradient id="bg" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#2ecc5c"/>
@@ -11,4 +13,5 @@
   <circle cx="256" cy="256" r="94" fill="#111418"/>
   <path d="M256 178v82l56 34" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="28"/>
   <circle cx="256" cy="256" r="12" fill="#ffffff"/>
+  <text x="256" y="430" fill="#f6fbf7" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" aria-hidden="true">Created by Rob Jones</text>
 </svg>
