@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-/lUsA/AqfmBXpfvInOaBGVQvihhV7nisR7MUTt839R0='; script-src 'sha256-ID/b3VvuyFmQLnWyTrQZnJTJNeCHF62noO8oCjF3bys='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-xXXtyGryI1vxW+pHqowLW2ig2f3BIJYP82yX9YIklks='; script-src 'sha256-M2imCM7Qo4WKZANm+OU+BUeHh1xlTPHdgUWu1h86URc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -17,7 +17,11 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 #passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField,#confirmPasswordField,#confirmNewPasswordField{margin-top:.9rem;margin-bottom:0}
 #signupNames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.9rem}
-#signupNames label .small{font-weight:400;color:var(--muted)}
+#signed{font-size:1.15rem;font-weight:750;overflow-wrap:anywhere}
+#editName{margin:.8rem 0 0}
+#nameForm .name-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+#nameForm .name-fields input{min-width:0}
+@media(max-width:420px){#nameForm .name-fields{grid-template-columns:1fr}}
 @media(max-width:420px){#signupNames{grid-template-columns:1fr}}#passwordUsername{color:var(--muted);background:var(--wash)}#passwordHint,#newPasswordHint{margin:.4rem 0 .1rem}
 .switches{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.75rem}.switches .secondary{margin:0}
 .switches .secondary:focus-visible,.secondary:focus-visible{outline-offset:2px}
@@ -103,9 +107,19 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <button type="submit" id="savePassword" class="primary">Save password</button>
   <button type="button" id="cancelPassword" class="secondary">Cancel</button>
 </form>
+<form id="nameForm" method="post" hidden>
+  <p class="small">This changes the name you see when signed in, not the email you use to log in.</p>
+  <div class="name-fields">
+    <div><label for="editFirstName">First name</label><input id="editFirstName" name="given-name" type="text" maxlength="80" autocomplete="given-name" required></div>
+    <div><label for="editLastName">Last name</label><input id="editLastName" name="family-name" type="text" maxlength="80" autocomplete="family-name" required></div>
+  </div>
+  <button type="submit" id="saveName" class="primary">Save name</button>
+  <button type="button" id="cancelName" class="secondary">Cancel</button>
+</form>
 <div id="session" hidden>
   <p id="signed"></p><a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
   <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
+  <button type="button" id="editName" class="secondary">Edit name</button>
   <div class="switches"><button type="button" id="setPassword" class="secondary">Set or change password</button> <button type="button" id="out" class="secondary">Log out</button></div>
   <button type="button" id="openUsers" class="secondary" aria-controls="usersPanel" aria-expanded="false" hidden>Users</button>
   <section id="usersPanel" aria-labelledby="usersHeading" hidden>
@@ -161,6 +175,13 @@ const $ = id => document.getElementById(id);
 const emailForm = $('emailForm'), codeForm = $('codeForm'), setPasswordForm = $('setPasswordForm');
 const email = $('email'), code = $('code'), password = $('password'), newPassword = $('newPassword');
 const confirmNewPassword = $('confirmNewPassword');
+const nameForm = $('nameForm'), editFirstName = $('editFirstName'), editLastName = $('editLastName');
+let editingName = false;
+function profileName(value) {
+  if (typeof value !== 'string' || /[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]/u.test(value)) return '';
+  const name = value.trim().replace(/\s+/g, ' ');
+  return name.length <= 80 ? name : '';
+}
 const confirmPassword = $('confirmPassword'), firstName = $('firstName'), lastName = $('lastName');
 const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
@@ -243,7 +264,8 @@ function paint() {
     foundingChecked ? 'Signup availability couldn’t be checked. Reload to try again.' : 'Checking signup availability…');
   codeForm.hidden = !challenge || Boolean(user);
   setPasswordForm.hidden = !user || !changingPassword;
-  $('session').hidden = !user || changingPassword || Boolean(deleteStage);
+  nameForm.hidden = !user || !editingName;
+  $('session').hidden = !user || changingPassword || editingName || Boolean(deleteStage);
   paintDeletion(wait);
   $('openUsers').hidden = !manageAccount || !usersAllowed || !user;
   if (emailForm.isConnected) {
@@ -267,21 +289,24 @@ function paint() {
   $('forgotPassword').hidden = mode !== 'login';
   $('useSignup').hidden = mode !== 'login' || foundingOpen !== true;
   $('useLogin').hidden = mode === 'login';
-  copy('title', deleteStage ? 'Delete your RaceIQ account' : user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
+  copy('title', deleteStage ? 'Delete your RaceIQ account' : user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : editingName ? 'Edit your name' : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
     challenge ? ({ signup:'Verify your email', recovery:'Enter your recovery code', code:'Enter your sign-in code' })[challenge.kind] : signupUnavailable && foundingOpen === false ? 'Registration closed' : views[mode][0]);
   copy('intro', views[mode][1]);
-  copy('signed', user ? 'Signed in as ' + (user.email || '') : '');
+  const givenName = profileName(user?.user_metadata?.first_name);
+  copy('signed', user ? (givenName ? 'Hi, ' + givenName : 'Hi there') : '');
   const accountEmail = user?.email || '';
   if ($('passwordUsername').value !== accountEmail) $('passwordUsername').value = accountEmail;
   copy('delivery', challenge ? 'If the address is eligible, we’ll email a code to ' + challenge.address + '.' : '');
   resend.disabled = busy || wait > 0;
-  for (const id of ['confirm','changeEmail','out','useCode','forgotPassword','useSignup','useLogin','setPassword','savePassword','cancelPassword']) $(id).disabled = busy;
+  for (const id of ['confirm','changeEmail','out','useCode','forgotPassword','useSignup','useLogin','setPassword','savePassword','cancelPassword','editName','saveName','cancelName','editFirstName','editLastName']) $(id).disabled = busy;
   $('cancelPassword').textContent = recovering ? 'Cancel and log out' : 'Cancel';
   copy('resend', wait ? 'Resend in ' + wait + 's' : 'Send a new code');
 }
 function signIn(value, fromRecovery = false) {
   stopAutoOpen();
   user = value;
+  editingName = false;
+  editFirstName.value = editLastName.value = '';
   deleteStage = null;
   deletionAllowed = false;
   usersAllowed = false;
@@ -612,6 +637,48 @@ setPasswordForm.addEventListener('submit', e => {
     if (error || data?.user?.id !== user.id) return status('Couldn’t save the password. Please try again.', true);
     sessionStart(data.user, false, false);
     status('Password saved. You can use it next time you log in.');
+  });
+});
+
+$('editName').addEventListener('click', () => {
+  if (busy || !user || changingPassword || deleteStage) return;
+  stopAutoOpen();
+  closeUsers();
+  editFirstName.value = profileName(user.user_metadata?.first_name);
+  editLastName.value = profileName(user.user_metadata?.last_name);
+  editingName = true;
+  status();
+  paint();
+  editFirstName.focus();
+});
+$('cancelName').addEventListener('click', () => {
+  if (busy || !editingName) return;
+  editingName = false;
+  editFirstName.value = editLastName.value = '';
+  status();
+  paint();
+  $('editName').focus();
+});
+nameForm.addEventListener('submit', e => {
+  e.preventDefault();
+  if (busy || !user || !editingName || !nameForm.reportValidity()) return;
+  const first = profileName(editFirstName.value), last = profileName(editLastName.value);
+  if (!first || !last) {
+    status('Enter a valid first and last name.', true);
+    (first ? editLastName : editFirstName).focus();
+    return;
+  }
+  const id = user.id;
+  void run(async () => {
+    const {data:currentSession} = await Dt.getSession();
+    if (!(await acceptRaceIQLogin(currentSession)) || user?.id !== id) return;
+    const {data,error} = await Dt.updateUser({ data:{ first_name:first, last_name:last } });
+    if (error || data?.user?.id !== id ||
+        profileName(data.user.user_metadata?.first_name) !== first ||
+        profileName(data.user.user_metadata?.last_name) !== last)
+      return status('Couldn’t save your name. Please try again.', true);
+    sessionStart(data.user, false, false);
+    status('Name saved.');
   });
 });
 
