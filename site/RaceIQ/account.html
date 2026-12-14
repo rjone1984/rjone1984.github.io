@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-Vzml3JsNIwoNG7qC3gB4Sj8X6V5/J6PxmJm3qgo4j2s='; script-src 'sha256-NxDl2HddKZq91MjTgm5UyhkIeMa0EB8k7ElsjanZxgs='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-GEbLWlLKx5cLCdxogVW78QKxXwDCZJcK2D2O3+Dw0L0='; script-src 'sha256-DI+XBFRWwaEOZHmqBmMk5+Qa6+BzyMkUk6OMGwDbxew='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -57,12 +57,13 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #usersSearchForm label{grid-column:1/-1;margin:0}
 #usersSearchForm .secondary{margin:0}
 #usersSearch{min-width:0}
+#usersSort{grid-column:1/-1;width:100%;min-height:44px;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit}
 .users-list span{font-size:.82rem;color:var(--muted)}
 .users-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
 .users-nav .secondary{margin:0}
 #closeUsers{margin:.7rem 0 0}
 </style></head><body><main>
-<header><span class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 0 16 17" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(8.15 5.75) rotate(-23)"><rect x="-1.34" y=".65" width="2.68" height="10.65" rx=".38" fill="#fff" stroke="#841b2d" stroke-width=".62"/><path d="M-1.34 2.2h2.68v2h-2.68zm0 4.05h2.68v2h-2.68zm0 4.05h2.68v1h-2.68z" fill="#cb243a"/><circle r="2.35" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-1.45 0h2.9" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round"/></g></svg></b></span></span><span class="tag">Account</span></header>
+<header><span class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 0 16 17" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(8.5 7.65) rotate(-26)"><rect x="-1.28" y=".5" width="2.56" height="9.35" rx=".38" fill="#fff" stroke="#841b2d" stroke-width=".58"/><path d="M-1.28 2h2.56v1.8h-2.56zm0 3.3h2.56v1.8h-2.56zm0 3.3h2.56v1.22h-2.56z" fill="#cb243a"/><circle r="1.95" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-1.2 0h2.4" fill="none" stroke="#fff" stroke-width=".8" stroke-linecap="round"/></g></svg></b></span></span><span class="tag">Account</span></header>
 <div class="account-body"><h1 id="title">Log in to RaceIQ</h1>
 <p id="intro">Use the email address for your RaceIQ account.</p>
 <aside id="foundingOffer" class="founding-offer" aria-label="Early RaceIQ membership" hidden>
@@ -108,9 +109,18 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <section id="usersPanel" aria-labelledby="usersHeading" hidden>
     <h2 id="usersHeading" tabindex="-1">Registered users</h2>
     <form id="usersSearchForm" role="search" aria-label="Search registered users">
-      <label for="usersSearch">Search by email</label>
-      <input id="usersSearch" type="search" inputmode="email" autocomplete="off" spellcheck="false" maxlength="254">
+      <label for="usersSearch">Search by name or email</label>
+      <input id="usersSearch" type="search" autocomplete="off" spellcheck="false" maxlength="254">
       <button type="button" id="clearUsersSearch" class="secondary">Clear</button>
+      <label for="usersSort">Sort by</label>
+      <select id="usersSort">
+        <option value="newest">Sign-up date: newest first</option>
+        <option value="oldest">Sign-up date: oldest first</option>
+        <option value="name_asc">Name: A–Z</option>
+        <option value="name_desc">Name: Z–A</option>
+        <option value="email_asc">Email: A–Z</option>
+        <option value="email_desc">Email: Z–A</option>
+      </select>
     </form>
     <p id="usersSummary" role="status" aria-live="polite"></p>
     <ul id="usersList" class="users-list"></ul>
@@ -158,7 +168,7 @@ let openingTimer = null;
 let deleteStage = null, deletionAllowed = false;
 let usersAllowed = false, usersOpen = false, usersPage = 0, usersRequest = 0;
 let usersSearchTimer = null;
-const usersSearch = $('usersSearch');
+const usersSearch = $('usersSearch'), usersSort = $('usersSort');
 const deleteCode = $('deleteCode');
 const oldCode = params.get('code');
 const oldError = params.has('error') || params.has('error_code') || fragment.has('error') || fragment.has('access_token');
@@ -596,13 +606,12 @@ async function deletionRequest(name) {
   });
   return reply.ok && (await reply.json()) === true;
 }
-async function usersRpc(pageNumber, query = '') {
+async function usersRpc(pageNumber, query = '', ordering = 'newest') {
   const { data } = await Dt.getSession();
   const access = data?.session?.access_token;
   if (!access || !user) return null;
-  const method = query ? 'raceiq_search_registered_users' : 'raceiq_registered_users';
-  const request = {page_number:pageNumber};
-  if (query) request.email_query = query;
+  const method = 'raceiq_browse_registered_users';
+  const request = {page_number:pageNumber,search_query:query,sort_order:ordering};
   const response = await fetch('https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/' + method, {
     method:'POST', redirect:'error', cache:'no-store', credentials:'omit',
     signal:AbortSignal.timeout(7500),
@@ -623,6 +632,7 @@ function closeUsers(restoreFocus = false) {
   clearTimeout(usersSearchTimer);
   usersSearchTimer = null;
   usersSearch.value = '';
+  usersSort.value = 'newest';
   $('usersPanel').hidden = true;
   $('usersNav').hidden = true;
   $('usersList').textContent = '';
@@ -637,7 +647,7 @@ async function loadUsers(page) {
   $('usersNav').hidden = true;
   copy('usersSummary','Loading accounts…');
   const query = usersSearch.value.trim();
-  const result = await usersRpc(page,query).catch(() => null);
+  const result = await usersRpc(page,query,usersSort.value || 'newest').catch(() => null);
   if (!usersOpen || token !== usersRequest) return;
   if (!Number.isSafeInteger(result?.total) || !Array.isArray(result.users)) {
     copy('usersSummary','Couldn’t load accounts. Close and reopen Users to try again.');
@@ -709,6 +719,7 @@ function searchUsers(delay) {
   }
 }
 usersSearch.addEventListener('input', () => searchUsers(250));
+usersSort.addEventListener('change', () => searchUsers(0));
 $('usersSearchForm').addEventListener('submit', event => {
   event.preventDefault();
   searchUsers(0);
