@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-cNLJ6KEVDpbW8FqoZ+BHzgcT2QjuD0+VH/2cEAz0li8='; script-src 'sha256-TmyhxxVVrQ8jJMj8AUE4u0tBNIO802fopHfsQDecN5o='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-AfFYsSNa9QFFLL5e5x1xH3ruexrhAiwsPT3v0gVlEfM='; script-src 'sha256-tnVNFV528DGfRwCFXOGh6tNK2WCwuPPq5gsKT+rVyBU='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -70,7 +70,12 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #usersSearchForm label{grid-column:1/-1;margin:0}
 #usersSearchForm .secondary{margin:0}
 #usersSearch{min-width:0}
-#usersSort{grid-column:1/-1;width:100%;min-height:44px;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit}
+#watchlistDefaultSection{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}
+#watchlistDefaultSection h2{font-size:1.18rem;margin:0}
+#watchlistDefaultStatus{margin:.5rem 0 0}
+#watchlistDefaultStatus:empty{display:none}
+#watchlistDefault{height:var(--settings-control-size);min-width:0}
+#usersSort,#watchlistDefault{grid-column:1/-1;width:100%;min-height:44px;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit}
 .users-list span{font-size:.82rem;color:var(--muted)}
 .users-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
 .users-nav .secondary{margin:0}
@@ -135,6 +140,19 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
     <button type="button" id="out" class="secondary">Log out</button>
   </div>
   <p id="nameChangeTiming" class="small"></p>
+  <section id="watchlistDefaultSection" aria-labelledby="watchlistDefaultHeading" hidden>
+    <h2 id="watchlistDefaultHeading">Watchlist</h2>
+    <div id="watchlistDefaultControl" hidden>
+      <label for="watchlistDefault">Default for new saves</label>
+      <select id="watchlistDefault" aria-describedby="watchlistDefaultHelp">
+        <option value="keep">Keep until I remove them</option>
+        <option value="today">Remove at end of day</option>
+      </select>
+      <p id="watchlistDefaultHelp" class="small">Applies to new saves only. End of day is midnight UK time.</p>
+    </div>
+    <p id="watchlistDefaultStatus" class="small" role="status"></p>
+    <button type="button" id="retryWatchlistDefault" class="secondary" hidden>Try again</button>
+  </section>
   <button type="button" id="openUsers" class="secondary" aria-controls="usersPanel" aria-expanded="false" hidden>Users</button>
   <section id="usersPanel" aria-labelledby="usersHeading" hidden>
     <h2 id="usersHeading" tabindex="-1">Registered users</h2>
@@ -346,6 +364,7 @@ function paint() {
 function signIn(value, fromRecovery = false) {
   stopAutoOpen();
   user = value;
+  resetWatchlistDefault();
   editingName = false;
   editFirstName.value = editLastName.value = '';
   deleteStage = null;
@@ -362,6 +381,7 @@ function signIn(value, fromRecovery = false) {
   if (manageAccount && value && !fromRecovery) {
     void checkDeletionAllowed(value.id);
     void checkUsersAllowed(value.id);
+    void readOrSaveWatchlistDefault();
   }
 }
 function choose(next) {
@@ -764,6 +784,51 @@ async function usersRpc(pageNumber, query = '', ordering = 'newest') {
   });
   return response.ok ? await response.json() : null;
 }
+let watchlistDefault=null, watchlistDefaultBusy=false, watchlistDefaultTurn=0;
+function resetWatchlistDefault() {
+  ++watchlistDefaultTurn;
+  watchlistDefault=null;watchlistDefaultBusy=false;
+  $('watchlistDefaultSection').hidden=!manageAccount||!user;
+  $('watchlistDefaultControl').hidden=true;
+  $('watchlistDefault').disabled=true;
+  $('retryWatchlistDefault').hidden=true;copy('watchlistDefaultStatus','');
+}
+async function readOrSaveWatchlistDefault(choice=null) {
+  if(!manageAccount||!user||watchlistDefaultBusy)return;
+  const id=user.id,turn=++watchlistDefaultTurn,control=$('watchlistDefault');
+  watchlistDefaultBusy=true;control.disabled=true;
+  $('retryWatchlistDefault').hidden=true;copy('watchlistDefaultStatus','');
+  try {
+    const {data}=await Dt.getSession(),access=data?.session?.access_token;
+    if(turn!==watchlistDefaultTurn||user?.id!==id)return;
+    if(!access)throw Error('Sign-in required');
+    const reply=await fetch('https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_watchlist_default',{
+      method:'POST',redirect:'error',cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(6500),
+      headers:{apikey:wt,Authorization:'Bearer '+access,'Content-Type':'application/json'},
+      body:JSON.stringify(choice===null?{}:{remove_today:choice})
+    });
+    if(!reply.ok)throw Error('Setting unavailable');
+    const saved=await reply.json();
+    if(turn!==watchlistDefaultTurn||user?.id!==id)return;
+    if(typeof saved!=='boolean')throw Error('Invalid setting');
+    watchlistDefault=saved;control.value=saved?'today':'keep';$('watchlistDefaultControl').hidden=false;
+    if(choice!==null)copy('watchlistDefaultStatus','Default saved.');
+  } catch {
+    if(turn!==watchlistDefaultTurn||user?.id!==id)return;
+    if(watchlistDefault!==null)control.value=watchlistDefault?'today':'keep';
+    else $('retryWatchlistDefault').hidden=false;
+    copy('watchlistDefaultStatus',choice===null?'Couldn’t load your Watchlist default.':'Couldn’t save. Please try again.');
+  } finally {
+    if(turn===watchlistDefaultTurn&&user?.id===id){
+      watchlistDefaultBusy=false;control.disabled=watchlistDefault===null;
+    }
+  }
+}
+$('watchlistDefault').addEventListener('change',()=>{
+  const value=$('watchlistDefault').value;
+  if(watchlistDefault!==null&&(value==='today'||value==='keep'))void readOrSaveWatchlistDefault(value==='today');
+});
+$('retryWatchlistDefault').addEventListener('click',()=>void readOrSaveWatchlistDefault());
 async function checkUsersAllowed(id) {
   const result = await usersRpc(null).catch(() => null);
   if (user?.id !== id || !manageAccount) return;
