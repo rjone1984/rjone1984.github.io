@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-xXXtyGryI1vxW+pHqowLW2ig2f3BIJYP82yX9YIklks='; script-src 'sha256-M2imCM7Qo4WKZANm+OU+BUeHh1xlTPHdgUWu1h86URc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-YNcn6HYlZXvlKNPvtOuzkpvw1KSDVYPuVItsY6LZui8='; script-src 'sha256-dvekfN7o8jlH9mIPyjtH3yvG2kicQMtRE3vAiSODVXo='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -18,7 +18,13 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField,#confirmPasswordField,#confirmNewPasswordField{margin-top:.9rem;margin-bottom:0}
 #signupNames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.9rem}
 #signed{font-size:1.15rem;font-weight:750;overflow-wrap:anywhere}
-#editName{margin:.8rem 0 0}
+#nameChangeTiming{margin:.55rem 0 0}
+.account-body{--settings-control-size:46px}
+#session .account-actions,#nameForm .settings-actions,#setPasswordForm .settings-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(var(--settings-control-size),1fr);gap:.7rem;margin-top:.85rem}
+#session .account-actions :is(a,button),#openUsers,#nameForm .settings-actions button,#setPasswordForm .settings-actions button{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;min-height:var(--settings-control-size);padding:.36rem .4rem;text-align:center;white-space:normal;line-height:1.2}
+#session .account-actions :is(a,button),#nameForm .settings-actions button,#setPasswordForm .settings-actions button{margin:0}
+#nameForm input,#setPasswordForm input,#usersSearchForm :is(input,select){height:var(--settings-control-size);min-height:var(--settings-control-size);min-width:0;width:100%}
+#accountNameBlock button:disabled{cursor:default}
 #nameForm .name-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
 #nameForm .name-fields input{min-width:0}
 @media(max-width:420px){#nameForm .name-fields{grid-template-columns:1fr}}
@@ -38,8 +44,6 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
       @keyframes brand-bound { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-.75px); } }
     }
 
-#session .switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,4vw,1.15rem);margin-top:1rem}
-#session .switches .secondary{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;padding:.55rem .35rem;text-align:center;line-height:1.2;white-space:normal}
 #deleteAccount{display:block;width:fit-content;margin:.8rem 0 0;padding:.2rem .1rem;min-height:44px;border:0;background:none;color:var(--error);text-decoration:underline;text-underline-offset:.2em;font-weight:650}
 #deletePanel .warning{padding:.75rem;border:1px solid var(--line);border-radius:11px;background:var(--quiet,var(--wash))}
 #deletePanel .destructive{background:var(--error);border-color:var(--error);color:var(--surface)}
@@ -104,8 +108,8 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <label for="newPassword">New password</label><input type="password" id="newPassword" name="new-password" autocomplete="new-password" minlength="12" maxlength="128" aria-describedby="newPasswordHint" required>
   <p id="newPasswordHint" class="small">Use at least 12 characters (up to 72 UTF-8 bytes).</p>
   <div id="confirmNewPasswordField"><label for="confirmNewPassword">Confirm new password</label><input type="password" id="confirmNewPassword" name="confirm-new-password" autocomplete="new-password" maxlength="128" required></div>
-  <button type="submit" id="savePassword" class="primary">Save password</button>
-  <button type="button" id="cancelPassword" class="secondary">Cancel</button>
+  <div class="settings-actions"><button type="submit" id="savePassword" class="primary">Save password</button>
+  <button type="button" id="cancelPassword" class="secondary">Cancel</button></div>
 </form>
 <form id="nameForm" method="post" hidden>
   <p class="small">This changes the name you see when signed in, not the email you use to log in.</p>
@@ -113,14 +117,19 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
     <div><label for="editFirstName">First name</label><input id="editFirstName" name="given-name" type="text" maxlength="80" autocomplete="given-name" required></div>
     <div><label for="editLastName">Last name</label><input id="editLastName" name="family-name" type="text" maxlength="80" autocomplete="family-name" required></div>
   </div>
-  <button type="submit" id="saveName" class="primary">Save name</button>
-  <button type="button" id="cancelName" class="secondary">Cancel</button>
+  <div class="settings-actions"><button type="submit" id="saveName" class="primary">Save name</button>
+  <button type="button" id="cancelName" class="secondary">Cancel</button></div>
 </form>
 <div id="session" hidden>
-  <p id="signed"></p><a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
+  <p id="signed"></p>
   <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
-  <button type="button" id="editName" class="secondary">Edit name</button>
-  <div class="switches"><button type="button" id="setPassword" class="secondary">Set or change password</button> <button type="button" id="out" class="secondary">Log out</button></div>
+  <div id="accountNameBlock" class="account-actions">
+    <a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
+    <button type="button" id="editName" class="secondary" aria-describedby="nameChangeTiming">Edit name</button>
+    <button type="button" id="setPassword" class="secondary">Set or change password</button>
+    <button type="button" id="out" class="secondary">Log out</button>
+  </div>
+  <p id="nameChangeTiming" class="small"></p>
   <button type="button" id="openUsers" class="secondary" aria-controls="usersPanel" aria-expanded="false" hidden>Users</button>
   <section id="usersPanel" aria-labelledby="usersHeading" hidden>
     <h2 id="usersHeading" tabindex="-1">Registered users</h2>
@@ -177,6 +186,12 @@ const email = $('email'), code = $('code'), password = $('password'), newPasswor
 const confirmNewPassword = $('confirmNewPassword');
 const nameForm = $('nameForm'), editFirstName = $('editFirstName'), editLastName = $('editLastName');
 let editingName = false;
+const nameChangeClock = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hourCycle:'h23'});
+function nameEditLocked(value = user) {
+  const next = Date.parse(value?.app_metadata?.raceiq_name_edit_after || '');
+  return Number.isFinite(next) && next > Date.now() ? next : 0;
+}
+function nameEditMessage(next) { return 'You can edit your name again on ' + nameChangeClock.format(next) + ' UK time.'; }
 function profileName(value) {
   if (typeof value !== 'string' || /[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]/u.test(value)) return '';
   const name = value.trim().replace(/\s+/g, ' ');
@@ -294,11 +309,14 @@ function paint() {
   copy('intro', views[mode][1]);
   const givenName = profileName(user?.user_metadata?.first_name);
   copy('signed', user ? (givenName ? 'Hi, ' + givenName : 'Hi there') : '');
+  const nameLockedUntil = nameEditLocked();
+  copy('nameChangeTiming', user ? (nameLockedUntil ? nameEditMessage(nameLockedUntil) : 'You can change your name once a month.') : '');
   const accountEmail = user?.email || '';
   if ($('passwordUsername').value !== accountEmail) $('passwordUsername').value = accountEmail;
   copy('delivery', challenge ? 'If the address is eligible, we’ll email a code to ' + challenge.address + '.' : '');
   resend.disabled = busy || wait > 0;
-  for (const id of ['confirm','changeEmail','out','useCode','forgotPassword','useSignup','useLogin','setPassword','savePassword','cancelPassword','editName','saveName','cancelName','editFirstName','editLastName']) $(id).disabled = busy;
+  for (const id of ['confirm','changeEmail','out','useCode','forgotPassword','useSignup','useLogin','setPassword','savePassword','cancelPassword','cancelName','editFirstName','editLastName']) $(id).disabled = busy;
+  $('editName').disabled = $('saveName').disabled = busy || Boolean(nameLockedUntil);
   $('cancelPassword').textContent = recovering ? 'Cancel and log out' : 'Cancel';
   copy('resend', wait ? 'Resend in ' + wait + 's' : 'Send a new code');
 }
@@ -641,7 +659,7 @@ setPasswordForm.addEventListener('submit', e => {
 });
 
 $('editName').addEventListener('click', () => {
-  if (busy || !user || changingPassword || deleteStage) return;
+  if (busy || !user || changingPassword || deleteStage || nameEditLocked()) return;
   stopAutoOpen();
   closeUsers();
   editFirstName.value = profileName(user.user_metadata?.first_name);
@@ -662,6 +680,8 @@ $('cancelName').addEventListener('click', () => {
 nameForm.addEventListener('submit', e => {
   e.preventDefault();
   if (busy || !user || !editingName || !nameForm.reportValidity()) return;
+  const locked = nameEditLocked();
+  if (locked) return status(nameEditMessage(locked),true);
   const first = profileName(editFirstName.value), last = profileName(editLastName.value);
   if (!first || !last) {
     status('Enter a valid first and last name.', true);
@@ -675,8 +695,16 @@ nameForm.addEventListener('submit', e => {
     const {data,error} = await Dt.updateUser({ data:{ first_name:first, last_name:last } });
     if (error || data?.user?.id !== id ||
         profileName(data.user.user_metadata?.first_name) !== first ||
-        profileName(data.user.user_metadata?.last_name) !== last)
+        profileName(data.user.user_metadata?.last_name) !== last) {
+      // A change in another tab or device can start the waiting period.
+      const fresh = (await Dt.getUser().catch(()=>null))?.data?.user;
+      const next = fresh?.id === id ? nameEditLocked(fresh) : 0;
+      if (next) {
+        sessionStart(fresh, false, false);
+        return status(nameEditMessage(next),true);
+      }
       return status('Couldn’t save your name. Please try again.', true);
+    }
     sessionStart(data.user, false, false);
     status('Name saved.');
   });
