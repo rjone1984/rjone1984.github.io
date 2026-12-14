@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-AfFYsSNa9QFFLL5e5x1xH3ruexrhAiwsPT3v0gVlEfM='; script-src 'sha256-tnVNFV528DGfRwCFXOGh6tNK2WCwuPPq5gsKT+rVyBU='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-aFVh4+BW90Fdi/S8Hc0vx+u+ZhbJkDM+0MsaumR0JHQ='; script-src 'sha256-sJ1YbfxSxdwJkWo0JRmDbQLb51zWcFmEh7cRvXorXvU='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -58,6 +58,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .founding-offer p{margin:.3rem 0 0;font-size:.84rem}
 #signupAvailability{margin:.6rem 0}
 #openUsers{margin:.85rem 0 0}
+#openAppSettings{grid-column:1/-1}
 #usersPanel{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}
 #usersHeading{font-size:1.22rem;letter-spacing:-.025em;margin:0}
 #usersSummary{margin:.45rem 0 .65rem}
@@ -138,6 +139,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
     <button type="button" id="editName" class="secondary" aria-describedby="nameChangeTiming">Edit name</button>
     <button type="button" id="setPassword" class="secondary">Set or change password</button>
     <button type="button" id="out" class="secondary">Log out</button>
+    <button type="button" id="openAppSettings" class="secondary" aria-controls="watchlistDefaultSection" aria-expanded="false" hidden>App Settings</button>
   </div>
   <p id="nameChangeTiming" class="small"></p>
   <section id="watchlistDefaultSection" aria-labelledby="watchlistDefaultHeading" hidden>
@@ -381,7 +383,6 @@ function signIn(value, fromRecovery = false) {
   if (manageAccount && value && !fromRecovery) {
     void checkDeletionAllowed(value.id);
     void checkUsersAllowed(value.id);
-    void readOrSaveWatchlistDefault();
   }
 }
 function choose(next) {
@@ -788,7 +789,9 @@ let watchlistDefault=null, watchlistDefaultBusy=false, watchlistDefaultTurn=0;
 function resetWatchlistDefault() {
   ++watchlistDefaultTurn;
   watchlistDefault=null;watchlistDefaultBusy=false;
-  $('watchlistDefaultSection').hidden=!manageAccount||!user;
+  $('openAppSettings').hidden=!manageAccount||!user;
+  $('openAppSettings').setAttribute('aria-expanded','false');
+  $('watchlistDefaultSection').hidden=true;
   $('watchlistDefaultControl').hidden=true;
   $('watchlistDefault').disabled=true;
   $('retryWatchlistDefault').hidden=true;copy('watchlistDefaultStatus','');
@@ -827,6 +830,13 @@ async function readOrSaveWatchlistDefault(choice=null) {
 $('watchlistDefault').addEventListener('change',()=>{
   const value=$('watchlistDefault').value;
   if(watchlistDefault!==null&&(value==='today'||value==='keep'))void readOrSaveWatchlistDefault(value==='today');
+});
+$('openAppSettings').addEventListener('click',()=>{
+  if(!manageAccount||!user)return;
+  const section=$('watchlistDefaultSection'),opening=section.hidden;
+  section.hidden=!opening;
+  $('openAppSettings').setAttribute('aria-expanded',String(opening));
+  if(opening)void readOrSaveWatchlistDefault();
 });
 $('retryWatchlistDefault').addEventListener('click',()=>void readOrSaveWatchlistDefault());
 async function checkUsersAllowed(id) {
