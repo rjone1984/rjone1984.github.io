@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-aFVh4+BW90Fdi/S8Hc0vx+u+ZhbJkDM+0MsaumR0JHQ='; script-src 'sha256-sJ1YbfxSxdwJkWo0JRmDbQLb51zWcFmEh7cRvXorXvU='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-aFVh4+BW90Fdi/S8Hc0vx+u+ZhbJkDM+0MsaumR0JHQ='; script-src 'sha256-tRf8zF4uBgqFu+YRWjfsXNa0YuXupRDQp6F3wtBs8tE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -353,7 +353,7 @@ function paint() {
   clock.hidden = !user;
   if (user && !document.hidden) renderMemberClock(clock,Date.now());
   const nameLockedUntil = nameEditLocked();
-  copy('nameChangeTiming', user ? (nameLockedUntil ? nameEditMessage(nameLockedUntil) : 'You can change your name once a month.') : '');
+  copy('nameChangeTiming', user && nameLockedUntil ? nameEditMessage(nameLockedUntil) : '');
   const accountEmail = user?.email || '';
   if ($('passwordUsername').value !== accountEmail) $('passwordUsername').value = accountEmail;
   copy('delivery', challenge ? 'If the address is eligible, we’ll email a code to ' + challenge.address + '.' : '');
