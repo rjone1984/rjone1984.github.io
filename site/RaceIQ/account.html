@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-GEbLWlLKx5cLCdxogVW78QKxXwDCZJcK2D2O3+Dw0L0='; script-src 'sha256-DI+XBFRWwaEOZHmqBmMk5+Qa6+BzyMkUk6OMGwDbxew='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-/lUsA/AqfmBXpfvInOaBGVQvihhV7nisR7MUTt839R0='; script-src 'sha256-EFX1lde75xRLipBVXsxbLa3Do27qq7W7MzwqavYebrQ='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -15,7 +15,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .open-raceiq{display:flex;align-items:center;justify-content:center;min-height:44px;padding:.58rem .75rem;border:1px solid var(--accent);border-radius:11px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:730}
 #session:not([hidden])~.account-back{display:none}
 
-#passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField,#confirmPasswordField{margin-top:.9rem;margin-bottom:0}
+#passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField,#confirmPasswordField,#confirmNewPasswordField{margin-top:.9rem;margin-bottom:0}
 #signupNames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.9rem}
 #signupNames label .small{font-weight:400;color:var(--muted)}
 @media(max-width:420px){#signupNames{grid-template-columns:1fr}}#passwordUsername{color:var(--muted);background:var(--wash)}#passwordHint,#newPasswordHint{margin:.4rem 0 .1rem}
@@ -99,6 +99,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <label for="passwordUsername">Account email</label><input type="email" id="passwordUsername" name="username" autocomplete="username" readonly>
   <label for="newPassword">New password</label><input type="password" id="newPassword" name="new-password" autocomplete="new-password" minlength="12" maxlength="128" aria-describedby="newPasswordHint" required>
   <p id="newPasswordHint" class="small">Use at least 12 characters (up to 72 UTF-8 bytes).</p>
+  <div id="confirmNewPasswordField"><label for="confirmNewPassword">Confirm new password</label><input type="password" id="confirmNewPassword" name="confirm-new-password" autocomplete="new-password" maxlength="128" required></div>
   <button type="submit" id="savePassword" class="primary">Save password</button>
   <button type="button" id="cancelPassword" class="secondary">Cancel</button>
 </form>
@@ -159,6 +160,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 const $ = id => document.getElementById(id);
 const emailForm = $('emailForm'), codeForm = $('codeForm'), setPasswordForm = $('setPasswordForm');
 const email = $('email'), code = $('code'), password = $('password'), newPassword = $('newPassword');
+const confirmNewPassword = $('confirmNewPassword');
 const confirmPassword = $('confirmPassword'), firstName = $('firstName'), lastName = $('lastName');
 const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
@@ -287,8 +289,9 @@ function signIn(value, fromRecovery = false) {
   deleteCode.value = '';
   challenge = null;
   changingPassword = recovering = fromRecovery;
-  email.value = code.value = password.value = confirmPassword.value = newPassword.value = firstName.value = lastName.value = '';
+  email.value = code.value = password.value = confirmPassword.value = firstName.value = lastName.value = '';
   confirmPassword.removeAttribute('aria-invalid');
+  clearNewPasswordFields();
   paint();
   if (manageAccount && value && !fromRecovery) {
     void checkDeletionAllowed(value.id);
@@ -544,6 +547,16 @@ codeForm.addEventListener('submit', e => {
     if (await acceptRaceIQLogin(data)) sessionStart(data.user, kind === 'recovery');
   });
 });
+function clearNewPasswordFields() {
+  newPassword.value = confirmNewPassword.value = '';
+  confirmNewPassword.removeAttribute('aria-invalid');
+}
+for (const field of [newPassword, confirmNewPassword]) field.addEventListener('input', () => {
+  if (confirmNewPassword.getAttribute('aria-invalid') === 'true') {
+    confirmNewPassword.removeAttribute('aria-invalid');
+    status();
+  }
+});
 $('setPassword').addEventListener('click', () => {
   if (busy || !user) return;
   stopAutoOpen();
@@ -557,7 +570,7 @@ $('cancelPassword').addEventListener('click', () => {
   if (busy || !user) return;
   if (recovering) { void run(signOut); return; }
   changingPassword = false;
-  newPassword.value = '';
+  clearNewPasswordFields();
   status();
   paint();
   $('setPassword').focus();
@@ -571,15 +584,22 @@ setPasswordForm.addEventListener('submit', e => {
     newPassword.focus();
     return;
   }
+  if (value !== confirmNewPassword.value) {
+    confirmNewPassword.setAttribute('aria-invalid', 'true');
+    status('Passwords don’t match. Check your confirmation and try again.', true);
+    confirmNewPassword.focus();
+    return;
+  }
+  confirmNewPassword.removeAttribute('aria-invalid');
   void run(async () => {
     const {data:currentSession} = await Dt.getSession();
     if (!(await acceptRaceIQLogin(currentSession))) {
-      newPassword.value = '';
+      clearNewPasswordFields();
       return;
     }
     let result;
     try { result = await Dt.updateUser({ password: value }); }
-    finally { newPassword.value = ''; }
+    finally { clearNewPasswordFields(); }
     const { data, error } = result;
     if (error?.code === 'reauthentication_needed') return status('Log out, then sign in with a fresh email code before changing your password.', true);
     if (error?.code === 'weak_password') return status('Choose a stronger password and try again.', true);
