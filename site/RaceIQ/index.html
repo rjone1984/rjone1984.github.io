@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-uaRaTtC5kNJ2xjGRii7Wwoy6lZwXsDYBXedy2Crj0dg='; script-src 'sha256-LrdViR2ed7yXOmHQuGToUPLrcQqVNBgkHisvv9c33Tg='; img-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-NpZDqocA1ltQqgleQL0J4CLH2yVtan0bQLCDPQvzVtw='; script-src 'sha256-LrdViR2ed7yXOmHQuGToUPLrcQqVNBgkHisvv9c33Tg='; img-src 'self'">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -35,6 +35,9 @@ details{padding:0 clamp(16px,4vw,25px)}details+details{border-top:1px solid var(
 summary{cursor:pointer;display:list-item;padding:15px 0;font-weight:720;min-height:48px}summary::marker{color:var(--accent)}
 summary strong{display:inline-block;margin-left:.15rem}summary span{color:var(--muted);font-size:.83rem;font-weight:500;margin-left:.5rem}
 .detail{padding:0 0 18px;color:var(--muted);max-width:65ch}.detail p{margin:.3rem 0}.detail strong{color:var(--ink)}
+ .demo-form{padding:0;border-top:1px solid var(--line);margin-top:.7rem}
+.demo-form summary{color:var(--ink);padding:.6rem 0}
+.demo-form .form-tip{font-size:.87rem;margin-top:.7rem}
 dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .9rem;margin:.6rem 0 0}dt{font-weight:650;color:var(--ink)}dd{margin:0}
 footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 @media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px}.callout{display:none}h1{max-width:18ch}}
@@ -62,8 +65,16 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 </section>
 <section class="demo" aria-labelledby="sample-title">
 <div class="demo-head"><span class="badge">Illustrative preview</span><h2 id="sample-title">Sandmere · Sample meeting</h2><p>Fictional runners and results. This isn’t today’s racing.</p></div>
-<details open><summary><strong>13:40 · Racecard</strong><span>1 mile · 8 runners</span></summary><div class="detail"><p><strong>Harbour Slate</strong> · Draw 3 · Official rating 78</p><p>Moorland Signal · Draw 5 · Official rating 80</p><p>Silver Quay · Draw 1 · Official rating 76</p></div></details>
-<details><summary><strong>13:40 · RaceIQ pick</strong><span>Before the race</span></summary><div class="detail"><p><strong>Harbour Slate</strong></p><p>Placed twice in its last three runs over this distance.</p><p>Highest official rating: <strong>Moorland Signal</strong></p></div></details>
+<details open><summary><strong>13:40 · Racecard</strong><span>1 mile · 8 runners</span></summary>
+<div class="detail"><p>Three of the eight fictional runners are shown below.</p><p><strong>Harbour Slate</strong> · Stall 3 · Official rating 78</p><p>Moorland Signal · Stall 5 · Official rating 80</p><p>Silver Quay · Stall 1 · Official rating 76</p>
+<details class="demo-form"><summary>Form &amp; runner details</summary>
+<p><strong>Harbour Slate</strong></p>
+<p><strong>Last run:</strong> Finished 2nd.</p>
+<p><strong>Previous runs:</strong> Won the run before that; finished 4th three starts ago.</p>
+<p><strong>Today’s race:</strong> Stall 3 · Carries 9 st 2 lb · Official rating 78.</p>
+<p class="form-tip">The official rating is the handicapper’s mark. The weight shown is what the horse carries in this race.</p>
+</details></div></details>
+<details><summary><strong>13:40 · RaceIQ pick</strong><span>Before the race</span></summary><div class="detail"><p><strong>Harbour Slate</strong></p><p>Finished second last time and won the race before that. Moorland Signal has the higher official rating, so the top pick and highest-rated horse are different.</p><p>Highest official rating: <strong>Moorland Signal</strong></p></div></details>
 <details><summary><strong>13:40 · Result</strong><span>After the race</span></summary><div class="detail"><dl><dt>1st</dt><dd>Moorland Signal</dd><dt>2nd</dt><dd>Harbour Slate · RaceIQ pick</dd><dt>3rd</dt><dd>Silver Quay</dd></dl></div></details>
 </section>
 </main>
