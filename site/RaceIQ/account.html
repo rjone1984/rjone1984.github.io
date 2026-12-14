@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-uWO1QBhSl0xoe6y76MVSyXNEeflEi86/Bj/Jgtn5s3g='; script-src 'sha256-SPv/YErmaEiXEcAH4BofWxL1nilWDvYqPcGx3nGyhYI='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-cNLJ6KEVDpbW8FqoZ+BHzgcT2QjuD0+VH/2cEAz0li8='; script-src 'sha256-TmyhxxVVrQ8jJMj8AUE4u0tBNIO802fopHfsQDecN5o='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -18,8 +18,9 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #passwordField,#passwordUsername{margin-bottom:.85rem}#passwordField,#confirmPasswordField,#confirmNewPasswordField{margin-top:.9rem;margin-bottom:0}
 #signupNames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.9rem}
 #signed{font-size:1.15rem;font-weight:750;overflow-wrap:anywhere;margin:0}
-.signed-greeting{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .6rem;margin:.6rem 0 1rem}
-.account-clock{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.05rem;white-space:nowrap;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.signed-greeting{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .6rem;margin:.6rem 0 1rem}
+.account-clock{display:inline-grid;justify-items:start;text-align:left;gap:.06rem;padding-block:.14rem;white-space:nowrap;color:var(--muted);font-size:.74rem;font-variant-numeric:tabular-nums;line-height:1.1}
+.account-clock-day{font-weight:650}
 .account-clock-digits{font-size:.88rem;font-weight:650}
 @media(prefers-reduced-motion:no-preference){.account-clock-tick{animation:account-clock-tick 2s steps(1,end) infinite}@keyframes account-clock-tick{50%{opacity:.5}}}
 #nameChangeTiming{margin:.55rem 0 0}
@@ -125,7 +126,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   <button type="button" id="cancelName" class="secondary">Cancel</button></div>
 </form>
 <div id="session" hidden>
-  <div class="signed-greeting"><time id="account-live-clock" class="account-clock" hidden><span data-clock-date></span> <span class="account-clock-digits"><span data-clock-hour></span><span class="account-clock-tick">:</span><span data-clock-minute></span></span></time><p id="signed"></p></div>
+  <div class="signed-greeting"><time id="account-live-clock" class="account-clock" hidden><span class="account-clock-day" data-clock-day></span><span data-clock-date></span><span class="account-clock-digits"><span data-clock-hour></span><span class="account-clock-tick">:</span><span data-clock-minute></span></span></time><p id="signed"></p></div>
   <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
   <div id="accountNameBlock" class="account-actions">
     <a class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
@@ -268,13 +269,15 @@ function readDeadline() {
   return cooldownUntil;
 }
 function copy(id, value) { const element = $(id); if (element.textContent !== value) element.textContent = value; }
-const memberClockDate=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short",day:"numeric",month:"short"});
+const memberClockDate=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",day:"numeric",month:"short"});
+const memberClockDay=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"long"});
 const memberClockTime=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
 function renderMemberClock(clock,now){
   const key=Math.floor(now/60000);
   if(clock.dataset.clockMinute===String(key))return;
   const date=new Date(now);
   const [hour,minute]=memberClockTime.format(date).split(":");
+  clock.querySelector("[data-clock-day]").textContent=memberClockDay.format(date);
   clock.querySelector("[data-clock-date]").textContent=memberClockDate.format(date);
   clock.querySelector("[data-clock-hour]").textContent=hour;
   clock.querySelector("[data-clock-minute]").textContent=minute;
