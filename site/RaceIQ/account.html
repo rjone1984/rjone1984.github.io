@@ -78,10 +78,11 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
     <div><label for="firstName">First name <span class="small">(optional)</span></label><input type="text" id="firstName" name="given-name" autocomplete="given-name" maxlength="80" disabled></div>
     <div><label for="lastName">Last name <span class="small">(optional)</span></label><input type="text" id="lastName" name="family-name" autocomplete="family-name" maxlength="80" disabled></div>
   </div>
-  <div id="passwordField" hidden><label for="password">Password</label><input type="password" id="password" name="password" autocomplete="current-password" maxlength="128" aria-describedby="passwordHint" disabled><p id="passwordHint" class="small" hidden>Use at least 12 characters (up to 72 UTF-8 bytes).</p></div>
+  <div id="passwordField"><label for="password">Password</label><input type="password" id="password" name="password" autocomplete="current-password" maxlength="128" aria-describedby="passwordHint" required><p id="passwordHint" class="small" hidden>Use at least 12 characters (up to 72 UTF-8 bytes).</p></div>
   <div id="confirmPasswordField" hidden><label for="confirmPassword">Confirm password</label><input type="password" id="confirmPassword" name="confirm-password" autocomplete="new-password" maxlength="128" disabled><p class="small">Read the <a href="./privacy.html">Privacy notice</a> before creating your account.</p></div>
-  <button type="submit" id="send" class="primary">Log in</button>
+  <button type="submit" id="send" class="primary" disabled>Log in</button>
 </form>
+<noscript><p class="small">Turn on JavaScript to log in to RaceIQ.</p></noscript>
 <div id="accountSwitch" class="switches">
   <button type="button" id="useCode" class="secondary">Email me a code</button>
   <button type="button" id="forgotPassword" class="secondary">Forgot password?</button>
