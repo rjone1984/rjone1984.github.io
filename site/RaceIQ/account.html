@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-/lUsA/AqfmBXpfvInOaBGVQvihhV7nisR7MUTt839R0='; script-src 'sha256-EFX1lde75xRLipBVXsxbLa3Do27qq7W7MzwqavYebrQ='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-/lUsA/AqfmBXpfvInOaBGVQvihhV7nisR7MUTt839R0='; script-src 'sha256-ID/b3VvuyFmQLnWyTrQZnJTJNeCHF62noO8oCjF3bys='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--field:#789491;--wash:#233d36;--accent:#92e6b9;--on:#10282e;--header:#192b2e;--header-end:#233d36;--shadow:#0002;--error:#ffaaa4}}
@@ -75,8 +75,8 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 <form id="emailForm" method="post" autocomplete="on">
   <label for="email">Email address</label><input type="email" id="email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="you@example.com">
   <div id="signupNames" hidden>
-    <div><label for="firstName">First name <span class="small">(optional)</span></label><input type="text" id="firstName" name="given-name" autocomplete="given-name" maxlength="80" disabled></div>
-    <div><label for="lastName">Last name <span class="small">(optional)</span></label><input type="text" id="lastName" name="family-name" autocomplete="family-name" maxlength="80" disabled></div>
+    <div><label for="firstName">First name</label><input type="text" id="firstName" name="given-name" autocomplete="given-name" maxlength="80" required disabled></div>
+    <div><label for="lastName">Last name</label><input type="text" id="lastName" name="family-name" autocomplete="family-name" maxlength="80" required disabled></div>
   </div>
   <div id="passwordField"><label for="password">Password</label><input type="password" id="password" name="password" autocomplete="current-password" maxlength="128" aria-describedby="passwordHint" required><p id="passwordHint" class="small" hidden>Use at least 12 characters (up to 72 UTF-8 bytes).</p></div>
   <div id="confirmPasswordField" hidden><label for="confirmPassword">Confirm password</label><input type="password" id="confirmPassword" name="confirm-password" autocomplete="new-password" maxlength="128" disabled><p class="small">Read the <a href="./privacy.html">Privacy notice</a> before creating your account.</p></div>
@@ -372,7 +372,7 @@ async function sendCode(kind, address, initialPassword = null, signupNames = {})
       result = initialPassword === null
         ? await Dt.resend({ type: 'signup', email: address, options: { emailRedirectTo: callback } })
         : await Dt.signUp({ email: address, password: initialPassword, options: {
-          emailRedirectTo: callback, ...(Object.keys(signupNames).length ? {data:signupNames} : {})
+          emailRedirectTo: callback, data: signupNames
         } });
       if (result.data?.session) {
         // This site requires verification, never silently accept a signup session.
@@ -490,8 +490,13 @@ emailForm.addEventListener('submit', e => {
   if (selected === 'signup') {
     const cleanName = value => [...value.trim()].slice(0,80).join('').trim();
     const first = cleanName(firstName.value), last = cleanName(lastName.value);
-    if (first) signupNames.first_name = first;
-    if (last) signupNames.last_name = last;
+    if (!first || !last) {
+      status('Enter your first and last names to create your account.', true);
+      (first ? lastName : firstName).focus();
+      return;
+    }
+    signupNames.first_name = first;
+    signupNames.last_name = last;
   }
   // Keep the browser’s password field intact while the actual submission is being verified.
   // Safari and password managers decide whether to offer a save or update prompt.
