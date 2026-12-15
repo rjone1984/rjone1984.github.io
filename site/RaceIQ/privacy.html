@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-Ca3WUz0Mp6eMVYdXIZZSsrOkvDdBMPDCsTRHgVB2kfU='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-kRZTJ6RWeQAeF9edbYPcd2C1C91fpkcEuiBzUAtHJLQ='">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Privacy notice | RaceIQ</title>
@@ -173,9 +173,8 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   outline:2px solid var(--accent);outline-offset:3px;
 }
 
-/* The countdown and winning post remain; only the Christmas sleigh moves. */
-:is(.site-nav,.palette-snow-target) .brand-gallop,
-.site-nav .race-strip-horses{display:none}
+/* Hide only the galloping logo at top left, not the scene beside Next off. */
+:is(.site-nav,.palette-snow-target) .brand-gallop{display:none}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-1H2hIQNG0t/leXSsZzSfKQACi44RDnya5ExMF91W7JU='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-iBvwi8eCKx2QD+SOfVxLx3OEogRedEG40SLDqjGk8BQ='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -281,9 +281,8 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   outline:2px solid var(--accent);outline-offset:3px;
 }
 
-/* The countdown and winning post remain; only the Christmas sleigh moves. */
-:is(.site-nav,.palette-snow-target) .brand-gallop,
-.site-nav .race-strip-horses{display:none}
+/* Hide only the galloping logo at top left, not the scene beside Next off. */
+:is(.site-nav,.palette-snow-target) .brand-gallop{display:none}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
