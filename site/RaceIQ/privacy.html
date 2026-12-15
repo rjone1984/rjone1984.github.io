@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; style-src 'sha256-y/yPMMv1Cp6sZidE4fPYljazdkl/5S0Mt89gT8cgLkw='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-ZX5ZC/ppbMnfPKf5QuOlBO94qk9DeTYVEVVU3raoWkY='">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Privacy notice | RaceIQ</title>
 <style>
 :root{font:16px/1.55 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--accent:#145941;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--wash:#eaf5ef}
-@media(prefers-color-scheme:dark){:root{--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--accent:#92e6b9;--header:#192b2e;--header-end:#233d36;--wash:#233d36}}
+@media(prefers-color-scheme:dark){:root:where(:not([data-app-theme="light"])){--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--accent:#92e6b9;--header:#192b2e;--header-end:#233d36;--wash:#233d36}}
+:root:where([data-app-theme="dark"]){--ink:#ecf4f2;--muted:#bacdc9;--surface:#192b2e;--page:#101a1c;--line:#567170;--accent:#92e6b9;--header:#192b2e;--header-end:#233d36;--wash:#233d36}
+:root[data-app-theme="light"]{color-scheme:light}
+:root[data-app-theme="dark"]{color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;padding:clamp(.75rem,4vw,2rem);background:var(--page);color:var(--ink)}
 main{max-width:48rem;margin:auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 8px 30px #10282e17}
 header{display:flex;justify-content:space-between;align-items:center;gap:.7rem;padding:.85rem clamp(1rem,5vw,2rem);background:linear-gradient(120deg,var(--header),var(--header-end));color:#fff;border-bottom:1px solid var(--line)}
@@ -18,11 +21,65 @@ header{display:flex;justify-content:space-between;align-items:center;gap:.7rem;p
 article{padding:clamp(1.05rem,5vw,2.3rem);overflow-wrap:anywhere}h1{font-size:clamp(1.9rem,7vw,2.7rem);margin:0 0 .2rem;line-height:1.1;letter-spacing:-.055em}h2{font-size:1.28rem;letter-spacing:-.025em;margin:1.4rem 0 .35rem}p{margin:.4rem 0 .75rem}
 a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.home:focus-visible{outline-color:var(--mint)}
 .date{font-size:.88rem;color:var(--muted);margin-bottom:.9rem}.intro{padding:.7rem .85rem;background:var(--wash);border:1px solid var(--line);border-radius:12px}ul{padding-inline-start:1.3rem;margin:.35rem 0 .75rem}li+li{margin-top:.23rem}footer{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:.75rem;color:var(--muted);font-size:.88rem}
+
+/* Presentation only. Do not override win, place or loss colours. */
+:root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
+:root[data-app-palette="gold"]{--pal-header:#30251b;--pal-header-end:#47382a;--pal-mint:#f5d388;--pal-light-page:#f8f2e7;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#2e261c;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#211b17;--pal-dark-card:#30271e;--pal-dark-wash:#443421;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
+:root[data-app-palette="christmas"]{--pal-header:#102b42;--pal-header-end:#244c67;--pal-mint:#bbecff;--pal-light-page:#e7f3fa;--pal-light-card:#fcfeff;--pal-light-wash:#e3f4fc;--pal-light-line:#aac8da;--pal-light-ink:#142b40;--pal-light-muted:#405a70;--pal-light-accent:#125575;--pal-light-on:#ffffff;--pal-light-hover:#d6ecf9;--pal-dark-page:#0d1c2b;--pal-dark-card:#172d42;--pal-dark-wash:#213d55;--pal-dark-line:#507d99;--pal-dark-ink:#effaff;--pal-dark-muted:#c4e1ef;--pal-dark-accent:#a9e8ff;--pal-dark-on:#0b2b3f;--pal-dark-hover:#2a4c62}
+
+:root[data-app-palette]{--pal-page:var(--pal-light-page);--pal-card:var(--pal-light-card);--pal-wash:var(--pal-light-wash);--pal-line:var(--pal-light-line);--pal-ink:var(--pal-light-ink);--pal-muted:var(--pal-light-muted);--pal-accent:var(--pal-light-accent);--pal-on:var(--pal-light-on);--pal-hover:var(--pal-light-hover);
+  --header:var(--pal-header);--header-end:var(--pal-header-end);--mint:var(--pal-mint);
+  --member-header:var(--pal-header);--member-header-hover:var(--pal-header-end);
+  --member-header-contrast:var(--pal-header);--member-mint:var(--pal-mint);
+  --page:var(--pal-page);--page-surface:var(--pal-page);--surface:var(--pal-card);
+  --card:var(--pal-card);--display-surface:var(--pal-card);--glass-panel:var(--pal-card);
+  --wash:var(--pal-wash);--quiet:var(--pal-wash);--member-heading-end:var(--pal-wash);
+  --line:var(--pal-line);--field:var(--pal-line);--hairline:var(--pal-line);
+  --ink:var(--pal-ink);--muted:var(--pal-muted);--accent:var(--pal-accent);
+  --on:var(--pal-on);--segment-fill:var(--pal-accent);--segment-ink:var(--pal-on);
+  --hover-surface:var(--pal-hover);
+}
+:root[data-app-palette][data-app-theme="dark"]{--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}
+@media(prefers-color-scheme:dark){:root[data-app-palette]:not([data-app-theme="light"]){--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}}
+.palette-snow,.palette-sleigh{display:none}
+[data-app-palette="christmas"] .palette-snow-target{position:relative;isolation:isolate}
+[data-app-palette="christmas"] .palette-snow{
+  display:block;position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit;
+  background:
+    radial-gradient(ellipse at 92% 0%,#a9e6ff65,transparent 48%),
+    linear-gradient(155deg,transparent 66%,#c5f2ff40 85%,transparent 88%);
+}
+[data-app-palette="christmas"] .palette-snow svg{position:absolute;right:4%;top:5%;color:#a3e6ff;opacity:.45}
+[data-app-palette="christmas"] .palette-snow::after{
+  content:"";position:absolute;inset:0;opacity:.55;
+  background-image:radial-gradient(circle,#fff 1px,transparent 2px),radial-gradient(circle,#a8e1ff 1.1px,transparent 2.1px);
+  background-position:0 0,15px 38px;background-size:60px 60px,120px 120px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 32%,#000 84%);
+  mask-image:linear-gradient(90deg,transparent 32%,#000 84%);
+}
+[data-app-palette="christmas"] :is(.brand-gallop,.nav-brand img.brand-mark){display:none}
+[data-app-palette="christmas"] .palette-sleigh{display:block;flex:none}
+[data-app-palette="christmas"] .nav-brand .palette-sleigh{width:23px;height:23px}
+@media(prefers-reduced-motion:no-preference){
+  [data-app-palette="christmas"] .palette-snow::after{animation:raceiq-snow 12s linear infinite}
+  [data-app-palette="christmas"] .palette-snow svg{animation:raceiq-snowflakes 7s ease-in-out infinite}
+  [data-app-palette="christmas"] .palette-sleigh-body{animation:raceiq-sleigh 3.4s ease-in-out infinite}
+}
+@keyframes raceiq-snow{to{background-position:0 120px,15px 158px}}
+@keyframes raceiq-snowflakes{
+  0%{transform:translate(5px,-8px);opacity:.28}
+  45%{opacity:.8}
+  100%{transform:translate(-18px,30px);opacity:.15}
+}
+@keyframes raceiq-sleigh{50%{transform:translate(2.6px,-3px) rotate(-7deg);transform-origin:16px 18px}}
+
+[data-app-palette="christmas"] .privacy-brand-icon{display:none}
+[data-app-palette="christmas"] .maintenance-brand .palette-sleigh{width:clamp(76px,24vw,104px);height:auto}
 </style>
 </head>
 <body>
 <main>
-<header><span class="brand"><img src="./raceiq-icon.svg" width="34" height="34" alt=""><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 -1.9 16 17" overflow="visible" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(9.75 10.95) rotate(-34)"><rect x="-1.18" y=".42" width="2.36" height="5.42" rx=".3" fill="#fff" stroke="#841b2d" stroke-width=".55"/><path d="M-1.18 1.5h2.36v1.24h-2.36zm0 3.38h2.36v.82h-2.36z" fill="#cb243a"/><circle r="1.62" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-.93 0h1.86" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"/></g></svg></b></span></span><a class="home" href="./">Back to RaceIQ</a></header>
+<header class="palette-snow-target"><span class="palette-snow" aria-hidden="true"><svg viewBox="0 0 104 50" width="104" height="50" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M73 4v22M63 9l20 12M63 21 83 9m-10 1-3-3m3 3 3-3m-3 12-3 3m3-3 3 3M28 29v14m-6-10 12 6m-12 0 12-6"/></svg></span><span class="brand"><img class="privacy-brand-icon" src="./raceiq-icon.svg" width="34" height="34" alt=""><svg class="palette-sleigh" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6" fill="#142940"/><g fill="none" stroke="#d9f3ff" stroke-linecap="round" stroke-width="1.2"><path d="M6 6v5M3.5 8.5h5M26 6v4m-2-2h4"/></g><g class="palette-sleigh-body"><path d="M4 26h20c3 0 4-1.4 4-3M9 25l2-4m11 4-2-4" fill="none" stroke="#f4ca83" stroke-width="1.2" stroke-linecap="round"/><path d="M5 15h7l2 2h8l3-5h3l-3 8c-.5 1.2-2 2-4 2H10c-3 0-4.5-2-5-7Z" fill="#dc394e" stroke="#ffc1be" stroke-width=".7"/><path d="M11 15v-5h5v6m1 0v-4h5v5" fill="#92dcff"/><path d="M13.5 10v5m6-3v4" stroke="#fff2c6" stroke-width="1.1"/></g></svg><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 -1.9 16 17" overflow="visible" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(9.75 10.95) rotate(-34)"><rect x="-1.18" y=".42" width="2.36" height="5.42" rx=".3" fill="#fff" stroke="#841b2d" stroke-width=".55"/><path d="M-1.18 1.5h2.36v1.24h-2.36zm0 3.38h2.36v.82h-2.36z" fill="#cb243a"/><circle r="1.62" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-.93 0h1.86" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"/></g></svg></b></span></span><a class="home" href="./">Back to RaceIQ</a></header>
 <article>
 <h1>Privacy notice</h1>
 <p class="date">Last updated <time datetime="2026-12-15">15 December 2026</time></p>
@@ -58,5 +115,24 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
 <footer>RaceIQ · Data controller: Rob Jones</footer>
 </article>
 </main>
-</body>
+<script>
+(()=> {
+  const root=document.documentElement;
+  function applyAppearance(){
+    try{
+      const tone=localStorage.getItem("raceiq-app-theme-v1");
+      const palette=localStorage.getItem("raceiq-app-palette-v1");
+      if(["light","dark"].includes(tone))root.dataset.appTheme=tone;else delete root.dataset.appTheme;
+      if(["midnight","gold","christmas"].includes(palette))root.dataset.appPalette=palette;else delete root.dataset.appPalette;
+    }catch{}
+  }
+  applyAppearance();
+  addEventListener("pageshow",applyAppearance);
+  addEventListener("focus",applyAppearance);
+  addEventListener("storage",event=>{
+    if(event.key===null||event.key==="raceiq-app-theme-v1"||event.key==="raceiq-app-palette-v1")applyAppearance();
+  });
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)applyAppearance();});
+})();
+</script></body>
 </html>
