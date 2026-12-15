@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-clHwuFsSmr/IFJY9a58j+IxSNsaQwm4nfQO+cHGvqZ8='; style-src 'sha256-nrTTNCWedZs+Sp63dZXNxl8KWIiQ5MdEN43xltNM6rM='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-clHwuFsSmr/IFJY9a58j+IxSNsaQwm4nfQO+cHGvqZ8='; style-src 'sha256-69ZSrxj4S7dxAqiCCmgvuI5aUiyn1we0JyC7AGITN1o='">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Privacy notice | RaceIQ</title>
@@ -32,11 +32,11 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   --rq-mint-jade:linear-gradient(180deg,#edf9f0 0%,#d3eddd 42%,#b2d9c2 100%);
   --rq-mint-edge:#a28b60;
 }
-/* Velvet Enclosure retains the previous palette key, so synced preferences don't break. */
+/* Platinum uses the existing saved palette key so members' choices remain valid. */
 :root[data-app-palette="midnight"]{
-  --pal-header:#2c1420;--pal-header-end:#542638;--pal-mint:#f1d6c4;
-  --pal-light-page:#f4eeea;--pal-light-card:#fffaf5;--pal-light-wash:#f0e4de;--pal-light-line:#c9ada5;--pal-light-ink:#2f1b23;--pal-light-muted:#634b51;--pal-light-accent:#743348;--pal-light-on:#fffaf5;--pal-light-hover:#eaddd6;
-  --pal-dark-page:#1a1217;--pal-dark-card:#2a1d25;--pal-dark-wash:#3a2631;--pal-dark-line:#846771;--pal-dark-ink:#fff0e8;--pal-dark-muted:#dfc4c8;--pal-dark-accent:#efc2ad;--pal-dark-on:#2d1722;--pal-dark-hover:#4b303e;
+  --pal-header:#18191f;--pal-header-end:#282a36;--pal-mint:#e1e3f3;
+  --pal-light-page:#f0f1f4;--pal-light-card:#fafbfc;--pal-light-wash:#e9eaf0;--pal-light-line:#c6c8d2;--pal-light-ink:#20212a;--pal-light-muted:#565966;--pal-light-accent:#444963;--pal-light-on:#fcfcff;--pal-light-hover:#e1e3eb;
+  --pal-dark-page:#121319;--pal-dark-card:#1c1e26;--pal-dark-wash:#252834;--pal-dark-line:#5a5e71;--pal-dark-ink:#f0f0f7;--pal-dark-muted:#bcbfce;--pal-dark-accent:#c2c7ec;--pal-dark-on:#222438;--pal-dark-hover:#333748;
 }
 :root[data-app-palette="gold"]{--pal-header:#0d0c0a;--pal-header-end:#272017;--pal-mint:#f5d388;--pal-light-page:#faf4e8;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#211a12;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#14110e;--pal-dark-card:#231d16;--pal-dark-wash:#33271a;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
 :root[data-app-palette="christmas"]{
@@ -199,10 +199,10 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   --rq-finish-lustre:linear-gradient(108deg,transparent 8%,#dceadd0b 47%,#deebdf25 64%,transparent 86%);
 }
 :root[data-app-palette="midnight"]{
-  --rq-finish-metal:#bf9282;--rq-finish-light:#fff0e4;--rq-finish-depth:#2c1823;
-  --rq-finish-lustre:linear-gradient(114deg,transparent 9%,#efd4b91c 55%,#eed2bb2d 69%,transparent 93%);
-  --rq-velvet-chrome:radial-gradient(ellipse at 67% -95%,#97536a94,transparent 72%),linear-gradient(170deg,#52283a,#2b1421 63%,#1b1018);
-  --rq-velvet-selection:linear-gradient(166deg,#fff2e7 4%,#eacabd 49%,#d8ad9c 100%);
+  --rq-finish-metal:#969ab0;--rq-finish-light:#eff1fc;--rq-finish-depth:#171820;
+  --rq-finish-lustre:linear-gradient(115deg,transparent 22%,#d9ddf113 62%,transparent 92%);
+  --rq-platinum-chrome:radial-gradient(ellipse at 76% -65%,#8990ba44,transparent 67%),linear-gradient(170deg,#252733,#171820 69%,#15161b);
+  --rq-platinum-selection:linear-gradient(169deg,#f2f3f9,#d3d6e4);
 }
 :root[data-app-palette="gold"]{
   --rq-finish-metal:#bd9461;--rq-finish-light:#ffe5b6;--rq-finish-depth:#302419;
@@ -217,7 +217,7 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   --rq-finish-lustre:linear-gradient(114deg,transparent 16%,#fae4ae13 56%,#fae4ae36 69%,transparent 94%);
 }
 :root:not([data-app-palette]),:root[data-app-palette="mint"]{--rq-finish-chrome:var(--rq-mint-glass)}
-:root[data-app-palette="midnight"]{--rq-finish-chrome:var(--rq-velvet-chrome)}
+:root[data-app-palette="midnight"]{--rq-finish-chrome:var(--rq-platinum-chrome)}
 :root[data-app-palette="gold"]{--rq-finish-chrome:var(--rq-gold-chrome)}
 :root[data-app-palette="christmas"]{--rq-finish-chrome:var(--rq-frost-chrome)}
 :root[data-app-palette="paddock"]{--rq-finish-chrome:var(--rq-paddock-lacquer)}
@@ -226,20 +226,31 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
 }
 :root[data-app-palette="midnight"] :is(.site-nav,header.palette-snow-target:not(.hero),.maintenance-brand){
   border-bottom-color:var(--rq-finish-metal);
-  box-shadow:inset 0 1px 0 #ffe2cd42,inset 0 -1px 0 #e1b39f29,0 5px 16px #23111a38;
+  box-shadow:inset 0 1px 0 #eef0ff28,inset 0 -1px 0 #a6a9c336,0 6px 17px -9px #08091475;
 }
 :root[data-app-palette="midnight"] .site-nav .nav-links button[aria-selected="true"]:not(:disabled){
-  background-image:var(--rq-velvet-selection);
-  box-shadow:inset 0 1px 0 #fff8efdb,inset 0 -1px 0 #87576455,0 2px 6px #200f1a57;
+  background-image:var(--rq-platinum-selection);
+  box-shadow:inset 0 1px 0 #fff,0 3px 8px #07081045;
 }
 :root[data-app-palette="midnight"] :is(#racecards-heading,#today-date,#live-results-title,#follows-title,.hero-title,#auth-desktop-title){
-  font-family:Georgia,"Times New Roman",serif;
-  font-weight:600;line-height:1.15;letter-spacing:-.022em;
+  letter-spacing:-.032em;font-weight:720;
 }
-:root[data-app-palette="midnight"] :is(time,.race-time,.mobile-race-time,.odds-price){
-  font-variant-numeric:tabular-nums;
+:root[data-app-palette="midnight"] .site-nav .header-race-countdown{
+  background-color:#26293b;color:#f0f1fb;
+  box-shadow:inset 0 0 0 1px #b3b9ec48,0 0 9px #9da8ef16;
 }
-
+:root[data-app-palette="midnight"] .site-nav .mobile-race-art{
+  background-image:radial-gradient(ellipse at 50% 82%,#a7b1f82b,transparent 67%);
+}
+@media(prefers-reduced-motion:no-preference) and (prefers-contrast:no-preference){
+  :root[data-app-palette="midnight"] .site-nav .header-race-countdown:not([hidden]){
+    animation:raceiq-platinum-glow 8s ease-in-out infinite;
+  }
+}
+@keyframes raceiq-platinum-glow{
+  0%,100%{box-shadow:inset 0 0 0 1px #b3b9ec48,0 0 9px #9da8ef16}
+  50%{box-shadow:inset 0 0 0 1px #c7ccfc7a,0 0 15px #a5aff43b}
+}
 @supports(color:color-mix(in srgb,white,black)){
   :is(#dashboard .tab-view>section,.hero,.demo,body>main:has(>header.palette-snow-target)){
     box-shadow:inset 0 1px 0 color-mix(in srgb,var(--rq-finish-light) 27%,transparent),
