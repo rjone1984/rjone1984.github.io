@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-odiUoMiK/a/Z6z/6mUORZST/s1c236Ewiq1x6VaJ+Eo='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-c0PGyyuMlFS+iqKEEdQW14VCZy/wnl5V4azXD1Tz7/o='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -228,11 +228,6 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 :root[data-app-palette="gold"] :is(#races .forecast-meeting-heading,#today-meetings .today-meeting>summary){background-image:var(--rq-gold-meeting-rule);background-repeat:no-repeat;background-position:left bottom;background-size:100% 1px;border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(#races .meeting[open]>.forecast-meeting-heading,#today-meetings .today-meeting[open]>summary){background-image:var(--rq-gold-meeting-rule);border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(time,.race-time,.mobile-race-time,.mobile-meeting-times,.result-time,.odds-card-head h3,.odds-price,.model-odds,.field-odds,.history-price-source,.today-saved-finish-price){font-variant-numeric:tabular-nums}
-
-/* Inside the dashboard, Admin uses the same selection as Today and Watchlist. */
-:root[data-app-palette="christmas"] .view-switch.admin-sections button[aria-selected="true"]{
-  background:var(--segment-fill);color:var(--segment-ink);
-}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}

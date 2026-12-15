@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-nPypukx44cks08x2UZSjZpFmy46Q+ITwI5Hs4D+xGqk='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-4op5A2RyLDMl5juTSaVM9juqQ9e1MQ890zzOv0j5HwM='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -162,11 +162,6 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 :root[data-app-palette="gold"] :is(#races .forecast-meeting-heading,#today-meetings .today-meeting>summary){background-image:var(--rq-gold-meeting-rule);background-repeat:no-repeat;background-position:left bottom;background-size:100% 1px;border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(#races .meeting[open]>.forecast-meeting-heading,#today-meetings .today-meeting[open]>summary){background-image:var(--rq-gold-meeting-rule);border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(time,.race-time,.mobile-race-time,.mobile-meeting-times,.result-time,.odds-card-head h3,.odds-price,.model-odds,.field-odds,.history-price-source,.today-saved-finish-price){font-variant-numeric:tabular-nums}
-
-/* Inside the dashboard, Admin uses the same selection as Today and Watchlist. */
-:root[data-app-palette="christmas"] .view-switch.admin-sections button[aria-selected="true"]{
-  background:var(--segment-fill);color:var(--segment-ink);
-}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
