@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-vVkdeoL3JWp8zeHSyLXbOSjbaX5KSfIKcYDa/8bYyfw='; script-src 'sha256-YhNY4ZI3pGTHkHMon7T258NRIzCbcy83JjX8KZak/GA='; img-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-lKCpJFPZ6vlDUKTDRysYvx4ZqprnBzX+UJnZklEpyQ4='; script-src 'sha256-cIIj+cbmB1mMcQT0xjqI4n/JNN5Y5TUUSEDF5x38Gu0='; img-src 'self'">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -58,10 +58,55 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
     }
 
 :root[data-app-theme="light"]{color-scheme:light}:root[data-app-theme="dark"]{color-scheme:dark}
+
+/* Presentation only. Do not override win, place or loss colours. */
+:root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
+:root[data-app-palette="gold"]{--pal-header:#30251b;--pal-header-end:#47382a;--pal-mint:#f5d388;--pal-light-page:#f8f2e7;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#2e261c;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#211b17;--pal-dark-card:#30271e;--pal-dark-wash:#443421;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
+:root[data-app-palette="christmas"]{--pal-header:#102b42;--pal-header-end:#244c67;--pal-mint:#bbecff;--pal-light-page:#e7f3fa;--pal-light-card:#fcfeff;--pal-light-wash:#e3f4fc;--pal-light-line:#aac8da;--pal-light-ink:#142b40;--pal-light-muted:#405a70;--pal-light-accent:#125575;--pal-light-on:#ffffff;--pal-light-hover:#d6ecf9;--pal-dark-page:#0d1c2b;--pal-dark-card:#172d42;--pal-dark-wash:#213d55;--pal-dark-line:#507d99;--pal-dark-ink:#effaff;--pal-dark-muted:#c4e1ef;--pal-dark-accent:#a9e8ff;--pal-dark-on:#0b2b3f;--pal-dark-hover:#2a4c62}
+
+:root[data-app-palette]{--pal-page:var(--pal-light-page);--pal-card:var(--pal-light-card);--pal-wash:var(--pal-light-wash);--pal-line:var(--pal-light-line);--pal-ink:var(--pal-light-ink);--pal-muted:var(--pal-light-muted);--pal-accent:var(--pal-light-accent);--pal-on:var(--pal-light-on);--pal-hover:var(--pal-light-hover);
+  --header:var(--pal-header);--header-end:var(--pal-header-end);--mint:var(--pal-mint);
+  --member-header:var(--pal-header);--member-header-hover:var(--pal-header-end);
+  --member-header-contrast:var(--pal-header);--member-mint:var(--pal-mint);
+  --page:var(--pal-page);--page-surface:var(--pal-page);--surface:var(--pal-card);
+  --card:var(--pal-card);--display-surface:var(--pal-card);--glass-panel:var(--pal-card);
+  --wash:var(--pal-wash);--quiet:var(--pal-wash);--member-heading-end:var(--pal-wash);
+  --line:var(--pal-line);--field:var(--pal-line);--hairline:var(--pal-line);
+  --ink:var(--pal-ink);--muted:var(--pal-muted);--accent:var(--pal-accent);
+  --on:var(--pal-on);--segment-fill:var(--pal-accent);--segment-ink:var(--pal-on);
+  --hover-surface:var(--pal-hover);
+}
+:root[data-app-palette][data-app-theme="dark"]{--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}
+@media(prefers-color-scheme:dark){:root[data-app-palette]:not([data-app-theme="light"]){--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}}
+.palette-snow,.palette-sleigh{display:none}
+[data-app-palette="christmas"] .palette-snow-target{position:relative;isolation:isolate}
+[data-app-palette="christmas"] .palette-snow{
+  display:block;position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit;
+  background:
+    radial-gradient(ellipse at 92% 0%,#a9e6ff65,transparent 48%),
+    linear-gradient(155deg,transparent 66%,#c5f2ff40 85%,transparent 88%);
+}
+[data-app-palette="christmas"] .palette-snow svg{position:absolute;right:4%;top:5%;color:#a3e6ff;opacity:.45}
+[data-app-palette="christmas"] .palette-snow::after{
+  content:"";position:absolute;inset:0;opacity:.55;
+  background-image:radial-gradient(circle,#fff 1px,transparent 2px),radial-gradient(circle,#a8e1ff 1.1px,transparent 2.1px);
+  background-position:0 0,15px 38px;background-size:60px 60px,120px 120px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 32%,#000 84%);
+  mask-image:linear-gradient(90deg,transparent 32%,#000 84%);
+}
+[data-app-palette="christmas"] :is(.brand-gallop,.nav-brand img.brand-mark){display:none}
+[data-app-palette="christmas"] .palette-sleigh{display:block;flex:none}
+[data-app-palette="christmas"] .nav-brand .palette-sleigh{width:23px;height:23px}
+@media(prefers-reduced-motion:no-preference){
+  [data-app-palette="christmas"] .palette-snow::after{animation:raceiq-snow 18s linear infinite}
+  [data-app-palette="christmas"] .palette-sleigh-body{animation:raceiq-sleigh 3s ease-in-out infinite}
+}
+@keyframes raceiq-snow{to{background-position:0 120px,15px 158px}}
+@keyframes raceiq-sleigh{50%{transform:translateY(-1px)}}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 -1.9 16 17" overflow="visible" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(9.75 10.95) rotate(-34)"><rect x="-1.18" y=".42" width="2.36" height="5.42" rx=".3" fill="#fff" stroke="#841b2d" stroke-width=".55"/><path d="M-1.18 1.5h2.36v1.24h-2.36zm0 3.38h2.36v.82h-2.36z" fill="#cb243a"/><circle r="1.62" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-.93 0h1.86" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"/></g></svg></b></span></div><a href="./account.html">Log in</a></div></header>
+<header class="palette-snow-target"><span class="palette-snow" aria-hidden="true"><svg viewBox="0 0 104 50" width="104" height="50" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M73 4v22M63 9l20 12M63 21 83 9m-10 1-3-3m3 3 3-3m-3 12-3 3m3-3 3 3M28 29v14m-6-10 12 6m-12 0 12-6"/></svg></span><div class="top"><div class="brand"><svg class="brand-gallop" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6.25" fill="#0c252a"/><path d="M4.5 27.5h23" stroke="#84e3b1" stroke-width="1.4" stroke-linecap="round"/><g class="brand-horse"><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 16 9.2 19.6 8.3 22.7 M19.7 16.8l 2.1 2.4-1.4 3.6" stroke="#99abc3"/><path d="M10 16.5 8.7 20.2 7.6 23.3 M19 17l 1.4 3.1-3.4 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16 9 19.4 12.9 21.9 M18.8 17l 3.6 1.2 1.7 2.7" stroke="#99abc3"/><path d="M10.7 16.8 9.7 20 14 22.7 M19.7 16.7l 4.3 2.4 3.2 3.4" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 16 9.1 20.1 12.2 24.3 M19.3 16.6l 2.6 4.3 1.8 3.7" stroke="#99abc3"/><path d="M10.7 16.3 9.6 21.1 13.2 25 M19.3 16.7l 3.7 4.1 2.8 3" stroke="#fafbff"/></g><g class="brand-stride" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 16.4 8.4 20.2 7.4 23.9 M19.8 16.4l 1 4.2-2.9 4" stroke="#99abc3"/><path d="M10.8 16.3 8.5 21 6.8 24.7 M20.1 16.2l.9 4-4 3.7" stroke="#fafbff"/></g><path fill="#fafbff" d="M8.2 13.4c2.4-2.1 4.9-.7 7.7-.5 2 .2 3.2-.7 4.2-2.9l1.3-2.7 1.6.1 1.2-2.2.6 2.5 2.1 1.5 1.8 2.6c.5.8-.3 1.5-1.1 1.4l-3.7-1.4c-.6 3.6-2.5 6.6-6.8 6.6h-6.7c-2.9 0-4-2.9-2.2-5Z"/><path d="M8.7 14c-1.5-1.2-3.1-1.4-4.9.5" fill="none" stroke="#fafbff" stroke-width="1.3" stroke-linecap="round"/></g></svg><svg class="palette-sleigh" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="6" fill="#142940"/><g fill="none" stroke="#d9f3ff" stroke-linecap="round" stroke-width="1.2"><path d="M6 6v5M3.5 8.5h5M26 6v4m-2-2h4"/><path d="M4 26h20c3 0 4-1.4 4-3M9 25l2-4m11 4-2-4" stroke="#f4ca83"/></g><g class="palette-sleigh-body"><path d="M5 15h7l2 2h8l3-5h3l-3 8c-.5 1.2-2 2-4 2H10c-3 0-4.5-2-5-7Z" fill="#dc394e" stroke="#ffc1be" stroke-width=".7"/><path d="M11 15v-5h5v6m1 0v-4h5v5" fill="#92dcff"/><path d="M13.5 10v5m6-3v4" stroke="#fff2c6" stroke-width="1.1"/></g></svg><span role="img" aria-label="RaceIQ">Race<b>I<svg width=".79em" height=".83em" viewBox="0 -1.9 16 17" overflow="visible" aria-hidden="true" focusable="false"><ellipse cx="7" cy="7.7" rx="5.5" ry="6.1" fill="none" stroke="currentColor" stroke-width="2.55"/><g data-mark="winning-post" transform="translate(9.75 10.95) rotate(-34)"><rect x="-1.18" y=".42" width="2.36" height="5.42" rx=".3" fill="#fff" stroke="#841b2d" stroke-width=".55"/><path d="M-1.18 1.5h2.36v1.24h-2.36zm0 3.38h2.36v.82h-2.36z" fill="#cb243a"/><circle r="1.62" fill="#cb243a" stroke="#841b2d" stroke-width=".42"/><path d="M-.93 0h1.86" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"/></g></svg></b></span></div><a href="./account.html">Log in</a></div></header>
 <main>
 <section class="hero" aria-labelledby="hero-title">
 <div><p class="kicker">Independent racing research</p><h1 id="hero-title">See how RaceIQ reads a race.</h1>
@@ -85,4 +130,4 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 </section>
 </main>
 <footer>RaceIQ · Created by Rob Jones · <a href="./privacy.html">Privacy notice</a></footer>
-<script>try{const theme=localStorage.getItem("raceiq-app-theme-v1");if(theme==="light"||theme==="dark")document.documentElement.dataset.appTheme=theme;}catch{}try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k?.startsWith('raceiq-report:'))localStorage.removeItem(k);}}catch{}try{const s=JSON.parse(sessionStorage.getItem('raceiq-email-pilot-v1')||'null');if(typeof s?.access_token==='string'&&typeof s?.refresh_token==='string')location.replace('./dashboard.html'+location.search+location.hash);}catch{}</script></body></html>
+<script>try{const theme=localStorage.getItem("raceiq-app-theme-v1");if(theme==="light"||theme==="dark")document.documentElement.dataset.appTheme=theme;}catch{}try{const palette=localStorage.getItem("raceiq-app-palette-v1");if(["midnight","gold","christmas"].includes(palette))document.documentElement.dataset.appPalette=palette;}catch{}try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k?.startsWith('raceiq-report:'))localStorage.removeItem(k);}}catch{}try{const s=JSON.parse(sessionStorage.getItem('raceiq-email-pilot-v1')||'null');if(typeof s?.access_token==='string'&&typeof s?.refresh_token==='string')location.replace('./dashboard.html'+location.search+location.hash);}catch{}</script></body></html>
