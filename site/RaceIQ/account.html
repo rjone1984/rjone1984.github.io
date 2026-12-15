@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-Sa2GRyrm5Lwg4ST7hPt76N6KUAKW2OQFFPzVlKpVGSI='; script-src 'sha256-EnRTHOj+SdHw3KX0byqi9HQcEtxjjVBHZJavc69A39Q='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-6L5wTBmc3skcVAVeIFcdhFcvexkNkHsidR1uXFS3kxA='; script-src 'sha256-+ROXiXbFLH/EYyaev2sN8I7Tutt3Wj+iyR2NGbkgvOE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -267,6 +267,35 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   }
 }
 
+/* Paddock Club: smoked emerald lacquer, ivory paper and brushed-brass trim. */
+:root[data-app-palette="paddock"]{
+  --pal-header:#0c2820;--pal-header-end:#193e30;--pal-mint:#f4dfae;
+  --pal-light-page:#f3f1e7;--pal-light-card:#fffdf7;--pal-light-wash:#f3ead4;--pal-light-line:#c6bba2;--pal-light-ink:#153729;--pal-light-muted:#495e51;--pal-light-accent:#155340;--pal-light-on:#fffef8;--pal-light-hover:#eae8d9;
+  --pal-dark-page:#0e1914;--pal-dark-card:#16251d;--pal-dark-wash:#29291b;--pal-dark-line:#687260;--pal-dark-ink:#f5f1e4;--pal-dark-muted:#c3cebc;--pal-dark-accent:#e9d9ad;--pal-dark-on:#142d22;--pal-dark-hover:#2c4134;
+  --rq-paddock-rim:#a58a55;
+  --rq-paddock-lacquer:radial-gradient(ellipse at 97% -62%,#997443d6 0%,#86633a5e 41%,transparent 74%),linear-gradient(115deg,#0b221b 0%,#163e30 53%,#102b23 100%);
+  --rq-paddock-polish:linear-gradient(174deg,#fff6df 0%,#f1e3c0 50%,#dec79a 100%);
+}
+[data-app-palette="paddock"] :is(.site-nav,header.palette-snow-target:not(.hero),.maintenance-brand){
+  background-color:var(--pal-header);background-image:var(--rq-paddock-lacquer);
+  border-bottom-color:var(--rq-paddock-rim);
+  box-shadow:inset 0 1px 0 #f9e5bf45,inset 0 -1px 0 #f9e5bf28,0 4px 18px #1323182b;
+}
+[data-app-palette="paddock"] .auth-desktop-intro{background-color:var(--pal-header);background-image:var(--rq-paddock-lacquer)}
+[data-app-palette="paddock"] .hero{background:var(--pal-card)}
+[data-app-palette="paddock"] .site-nav .nav-links button[aria-selected="true"]:not(:disabled){
+  color:#183529;background-color:#f1e3c0;background-image:var(--rq-paddock-polish);
+  box-shadow:inset 0 1px 0 #fff9,inset 0 -1px 0 #a58a5566,0 2px 6px #0a1d164d;
+}
+[data-app-palette="paddock"] .site-nav .mobile-race-art{background:none}
+[data-app-palette="paddock"] .site-nav .header-race-countdown{color:#ffedc9;background:#0c231c78;box-shadow:inset 0 0 0 1px #e3ca905c}
+[data-app-palette="paddock"] :is(#racecards-heading,#today-heading,#follows-title,.hero-title){
+  font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.025em;line-height:1.15;
+}
+[data-app-palette="paddock"] #racecards-heading{font-size:clamp(1.55rem,4vw,2.1rem)}
+[data-app-palette="paddock"] :is(.forecast-meeting-heading,.today-meeting>summary){border-bottom-color:var(--line)}
+[data-app-palette="paddock"] :is(time,.top3-chance,.mobile-race-time,.model-odds){font-variant-numeric:tabular-nums}
+
 /* RaceIQ controls: share presentation by role while screens own their layout.
    Main navigation, segmented choices, text links, and status colours stay distinct. */
 :root{
@@ -499,6 +528,7 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
         <option value="midnight">Midnight Blue</option>
         <option value="gold">Warm Gold</option>
         <option value="christmas">Christmas</option>
+        <option value="paddock">Paddock Club</option>
       </select>
       <p id="appPaletteHelp" class="small">Works with any theme and stays on this device.</p>
       <p id="appPaletteStatus" class="small" role="status"></p>
@@ -1178,7 +1208,7 @@ function syncAccountAppearance(){
     const tone=localStorage.getItem('raceiq-app-theme-v1');
     const palette=localStorage.getItem('raceiq-app-palette-v1');
     if(['light','dark'].includes(tone))root.dataset.appTheme=tone;else delete root.dataset.appTheme;
-    if(['midnight','gold','christmas'].includes(palette))root.dataset.appPalette=palette;else delete root.dataset.appPalette;
+    if(['midnight','gold','christmas','paddock'].includes(palette))root.dataset.appPalette=palette;else delete root.dataset.appPalette;
     $('appTheme').value=root.dataset.appTheme||'system';
     $('appPalette').value=root.dataset.appPalette||'mint';
   }catch{}
@@ -1233,7 +1263,7 @@ $('appTheme').addEventListener('change',()=>{
 $('appPalette').addEventListener('change',()=>{
   if(!manageAccount||!user)return;
   const palette=$('appPalette').value,root=document.documentElement;
-  if(!['mint','midnight','gold','christmas'].includes(palette))return;
+  if(!['mint','midnight','gold','christmas','paddock'].includes(palette))return;
   if(palette==='mint')delete root.dataset.appPalette;else root.dataset.appPalette=palette;
   try{
     if(palette==='mint')localStorage.removeItem('raceiq-app-palette-v1');
