@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-id2PWazXG0pa5MdXtXwl62mzull2APUabz3zuSbPmgw='; script-src 'sha256-pVJiXMWvM74CYk3YSTIECB3QE+P5J6LTrA0pt/8Ox+Q='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-8cNS0OiVmAnnU2/83bs1qA2TebdFOQ2C2BrunLWbc9k='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -30,6 +30,10 @@ h1{margin:0;font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.06em;line-height:1
 .lede{font-size:clamp(1rem,2vw,1.14rem);max-width:45ch;color:var(--muted);margin:.85rem 0 1.1rem}
 .hero-small{color:var(--muted);font-size:.88rem;margin:.5rem 0 0}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem 1.05rem;color:var(--on);background:var(--accent);border-radius:12px;font-weight:750;text-decoration:none}
+.hero-actions{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+.hero-actions [hidden],#preview-signup-closed[hidden]{display:none!important}
+.cta-login{color:var(--accent);background:var(--surface);border:1px solid var(--line)}
+#preview-signup[hidden]+.cta-login{color:var(--on);background:var(--accent);border-color:var(--accent)}
 .callout{border:1px solid var(--line);background:var(--wash);border-radius:16px;padding:19px 21px}
 .callout h2{font-size:1.075rem;margin:0 0 .4rem}.callout ul{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.94rem}
 .demo{border:1px solid var(--line);margin-top:clamp(24px,6vw,42px);background:var(--surface);border-radius:19px;box-shadow:0 8px 30px var(--shadow)}
@@ -146,7 +150,11 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
 <section class="hero" aria-labelledby="hero-title">
 <div><p class="kicker">Independent racing research</p><h1 id="hero-title">See how RaceIQ reads a race.</h1>
 <p class="lede">Explore a sample meeting below. Members can open live racecards, RaceIQ picks, results and horse Lookup.</p>
-<a class="cta" href="./account.html">Continue to RaceIQ</a><p class="hero-small">Log in with a password or a one-time email code.</p></div>
+<div class="hero-actions">
+  <a id="preview-signup" class="cta" href="./account.html?mode=signup" hidden>Create an account</a>
+  <a class="cta cta-login" href="./account.html">Log in</a>
+</div>
+<p id="preview-signup-closed" class="hero-small" hidden>Registration is closed for now. Existing members can still log in.</p></div>
 <aside class="callout" aria-labelledby="member-features"><h2 id="member-features">What members see</h2><ul><li>Today’s racecards and picks</li><li>Results as they come in</li><li>Horse, jockey and trainer Lookup</li></ul></aside>
 </section>
 <section class="demo" aria-labelledby="sample-title">
@@ -241,4 +249,33 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
   });
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)applyAppearance();});
 })();
-try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k?.startsWith('raceiq-report:'))localStorage.removeItem(k);}}catch{}try{const s=JSON.parse(sessionStorage.getItem('raceiq-email-pilot-v1')||'null');if(typeof s?.access_token==='string'&&typeof s?.refresh_token==='string')location.replace('./dashboard.html'+location.search+location.hash);}catch{}</script></body></html>
+try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k?.startsWith('raceiq-report:'))localStorage.removeItem(k);}}catch{}try{const s=JSON.parse(sessionStorage.getItem('raceiq-email-pilot-v1')||'null');if(typeof s?.access_token==='string'&&typeof s?.refresh_token==='string')location.replace('./dashboard.html'+location.search+location.hash);}catch{}
+
+(() => {
+  const signup=document.getElementById("preview-signup"),closed=document.getElementById("preview-signup-closed");
+  if(!signup||!closed)return;
+  let pending=false,lastCheck=-Infinity;
+  async function checkSignup(){
+    if(pending||document.hidden||Date.now()-lastCheck<30_000)return;
+    pending=true;
+    lastCheck=Date.now();
+    try{
+      const response=await fetch("https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open",{
+        method:"POST",cache:"no-store",credentials:"omit",redirect:"error",
+        signal:AbortSignal.timeout(6500),
+        headers:{apikey:"sb_publishable_oAjo0GzmhK0-zvq8TmA7Xg_smZHt0KJ","Content-Type":"application/json"},body:"{}"
+      });
+      const open=response.ok?await response.json():null;
+      signup.hidden=open!==true;
+      closed.hidden=open!==false;
+    }catch{
+      signup.hidden=true;
+      closed.hidden=true;
+    }finally{pending=false;}
+  }
+  window.addEventListener("pageshow",checkSignup);
+  window.addEventListener("online",()=>{lastCheck=-Infinity;void checkSignup();});
+  document.addEventListener("visibilitychange",checkSignup);
+  void checkSignup();
+})();
+</script></body></html>
