@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-kRZTJ6RWeQAeF9edbYPcd2C1C91fpkcEuiBzUAtHJLQ='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-7RbEaHPwFRZcgkxMhD82DjPaKuwwVfhwX3XsDCFJCsY='">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Privacy notice | RaceIQ</title>
@@ -23,6 +23,15 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
 .date{font-size:.88rem;color:var(--muted);margin-bottom:.9rem}.intro{padding:.7rem .85rem;background:var(--wash);border:1px solid var(--line);border-radius:12px}ul{padding-inline-start:1.3rem;margin:.35rem 0 .75rem}li+li{margin-top:.23rem}footer{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:.75rem;color:var(--muted);font-size:.88rem}
 
 /* Presentation only. Do not override win, place or loss colours. */
+/* Classic Mint is the default when no alternate palette is selected. */
+:root:not([data-app-palette]),:root[data-app-palette="mint"]{
+  --pal-header:#102920;--pal-header-end:#285044;--pal-mint:#c7efdb;
+  --pal-light-page:#edf1eb;--pal-light-card:#fffef8;--pal-light-wash:#ebf2eb;--pal-light-line:#c5d4ca;--pal-light-ink:#182f26;--pal-light-muted:#486257;--pal-light-accent:#1b5945;--pal-light-on:#fff;--pal-light-hover:#e0eee5;
+  --pal-dark-page:#0e1916;--pal-dark-card:#192923;--pal-dark-wash:#22372f;--pal-dark-line:#526b60;--pal-dark-ink:#eef6ef;--pal-dark-muted:#bed0c7;--pal-dark-accent:#a5ddbe;--pal-dark-on:#102b21;--pal-dark-hover:#2d4a3d;
+  --rq-mint-glass:radial-gradient(ellipse at 35% -92%,#b0efce7a 0%,#598e7460 30%,transparent 68%),linear-gradient(174deg,#32554650 6%,#22463838 34%,#0d261f60 61%,#081811d4 100%);
+  --rq-mint-jade:linear-gradient(180deg,#edf9f0 0%,#d3eddd 42%,#b2d9c2 100%);
+  --rq-mint-edge:#a28b60;
+}
 :root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
 :root[data-app-palette="gold"]{--pal-header:#0d0c0a;--pal-header-end:#272017;--pal-mint:#f5d388;--pal-light-page:#faf4e8;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#211a12;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#14110e;--pal-dark-card:#231d16;--pal-dark-wash:#33271a;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
 :root[data-app-palette="christmas"]{
@@ -34,7 +43,7 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   --rq-frost-edge:#99afc3;
 }
 
-:root[data-app-palette]{--pal-page:var(--pal-light-page);--pal-card:var(--pal-light-card);--pal-wash:var(--pal-light-wash);--pal-line:var(--pal-light-line);--pal-ink:var(--pal-light-ink);--pal-muted:var(--pal-light-muted);--pal-accent:var(--pal-light-accent);--pal-on:var(--pal-light-on);--pal-hover:var(--pal-light-hover);
+:root:not([data-app-palette]),:root[data-app-palette]{--pal-page:var(--pal-light-page);--pal-card:var(--pal-light-card);--pal-wash:var(--pal-light-wash);--pal-line:var(--pal-light-line);--pal-ink:var(--pal-light-ink);--pal-muted:var(--pal-light-muted);--pal-accent:var(--pal-light-accent);--pal-on:var(--pal-light-on);--pal-hover:var(--pal-light-hover);
   --header:var(--pal-header);--header-end:var(--pal-header-end);--mint:var(--pal-mint);
   --member-header:var(--pal-header);--member-header-hover:var(--pal-header-end);
   --member-header-contrast:var(--pal-header);--member-mint:var(--pal-mint);
@@ -46,8 +55,8 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
   --on:var(--pal-on);--segment-fill:var(--pal-accent);--segment-ink:var(--pal-on);
   --hover-surface:var(--pal-hover);
 }
-:root[data-app-palette][data-app-theme="dark"]{--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}
-@media(prefers-color-scheme:dark){:root[data-app-palette]:not([data-app-theme="light"]){--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}}
+:root:not([data-app-palette])[data-app-theme="dark"],:root[data-app-palette][data-app-theme="dark"]{--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}
+@media(prefers-color-scheme:dark){:root:not([data-app-palette]):not([data-app-theme="light"]),:root[data-app-palette]:not([data-app-theme="light"]){--pal-page:var(--pal-dark-page);--pal-card:var(--pal-dark-card);--pal-wash:var(--pal-dark-wash);--pal-line:var(--pal-dark-line);--pal-ink:var(--pal-dark-ink);--pal-muted:var(--pal-dark-muted);--pal-accent:var(--pal-dark-accent);--pal-on:var(--pal-dark-on);--pal-hover:var(--pal-dark-hover)}}
 .palette-snow,.palette-sleigh{display:none}
 /* Midnight Frost: place reflections in the chrome, not across the race cards. */
 :root[data-app-palette="christmas"] :is(.site-nav,header.palette-snow-target:not(.hero),.maintenance-brand){
@@ -120,6 +129,35 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
 :root[data-app-palette="gold"] :is(#races .forecast-meeting-heading,#today-meetings .today-meeting>summary){background-image:var(--rq-gold-meeting-rule);background-repeat:no-repeat;background-position:left bottom;background-size:100% 1px;border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(#races .meeting[open]>.forecast-meeting-heading,#today-meetings .today-meeting[open]>summary){background-image:var(--rq-gold-meeting-rule);border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(time,.race-time,.mobile-race-time,.mobile-meeting-times,.result-time,.odds-card-head h3,.odds-price,.model-odds,.field-odds,.history-price-source,.today-saved-finish-price){font-variant-numeric:tabular-nums}
+
+
+/* One smoked glass surface; keep the information below it matte. */
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) :is(.site-nav,header.palette-snow-target:not(.hero),.maintenance-brand){
+  background-color:#102920;background-image:var(--rq-mint-glass);
+  border-bottom-color:var(--rq-mint-edge);
+  box-shadow:inset 0 1px 0 #ddf6e849,inset 0 -1px 0 #d1b77824,0 4px 14px #081b1321;
+}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav{
+  background-color:#102920ed;
+  -webkit-backdrop-filter:blur(18px) saturate(124%);
+  backdrop-filter:blur(18px) saturate(124%);
+}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) :is(.hero,.auth-desktop-intro){background-image:none}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .hero{background-color:var(--pal-card)}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .auth-desktop-intro{background-color:var(--pal-header)}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav .nav-links button[aria-selected="true"]:not(:disabled){
+  background-image:var(--rq-mint-jade);box-shadow:inset 0 1px 0 #fff9,inset 0 -1px 0 #385e4833,0 2px 5px #0b1a1166;
+}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav .mobile-race-art{background:none}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav .mobile-race-art::before{border-bottom-color:#cbe1cd55}
+:root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav .header-race-countdown{
+  background:none;box-shadow:inset 1px 0 0 #cbe1cd4d;border-radius:0;
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  :root:is(:not([data-app-palette]),[data-app-palette="mint"]) .site-nav{
+    background-color:var(--pal-header);-webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+}
 
 /* RaceIQ controls: share presentation by role while screens own their layout.
    Main navigation, segmented choices, text links, and status colours stay distinct. */
