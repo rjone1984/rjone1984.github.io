@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-UA8E5oLFfYKC1HyIBFFs1NYP/oxPtz40XTlg1Z66RAs='; script-src 'sha256-VY4KTwVii53srvKH29HNz45ySpStW/Yy49IzG0JHB1A='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-Ux+7wcM3w5Or20b/fvQp+LUhHrYQppOkALDuu95yLwU='; script-src 'sha256-Uyh8DdrIVUIrVm6/pjit45hDk/Fy9X//krG+XWJr1eY='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -149,6 +149,10 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   main:has(.account-body > :is(#emailForm,#codeForm):not([hidden])){grid-template-columns:minmax(0,1.04fr) minmax(0,1fr)}
   main:has(.account-body > :is(#emailForm,#codeForm):not([hidden]))>.auth-desktop-intro{padding:clamp(1.65rem,3.3vw,3rem)}
 }
+@media(max-width:650px){
+  body:has(#session[data-account-manage]),body:has(#account-opening:not([hidden])){align-items:start}
+}
+#account-opening{margin:.6rem 0 1rem}
 
 /* Presentation only. Do not override win, place or loss colours. */
 :root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
@@ -279,15 +283,16 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
 <p>From forecast to finish. All data is fictional.</p>
 <div class="auth-example-grid"><figure class="auth-example-print"><svg viewBox="0 0 640 388" role="img" aria-label="Example forecast with win estimates and starting stalls" focusable="false"><use href="#auth-example-cards"/></svg><figcaption>Win chances</figcaption></figure><figure class="auth-example-print"><svg viewBox="0 0 640 388" role="img" aria-label="Example pick explanation using recent form and official ratings" focusable="false"><use href="#auth-example-watch"/></svg><figcaption>Why this pick?</figcaption></figure><figure class="auth-example-print"><svg viewBox="0 0 640 388" role="img" aria-label="Fictional result: the RaceIQ pick won" focusable="false"><use href="#auth-example-results"/></svg><figcaption>Verified result</figcaption></figure></div></section>
 </aside>
-<div class="account-body"><aside id="site-notice" class="site-notice" aria-label="RaceIQ notice" hidden><div><strong>RaceIQ notice</strong><p id="site-notice-text" role="status"></p></div><button id="site-notice-dismiss" type="button" aria-label="Dismiss site notice">Dismiss</button></aside><h1 id="title">Log in to RaceIQ</h1>
-<p id="intro">Sign in to see RaceIQ’s picks and estimated win chances.</p>
+<div class="account-body"><aside id="site-notice" class="site-notice" aria-label="RaceIQ notice" hidden><div><strong>RaceIQ notice</strong><p id="site-notice-text" role="status"></p></div><button id="site-notice-dismiss" type="button" aria-label="Dismiss site notice">Dismiss</button></aside><h1 id="title">RaceIQ account</h1>
+<p id="account-opening" role="status">Opening your account…</p>
+<p id="intro" hidden>Sign in to see RaceIQ’s picks and estimated win chances.</p>
 <aside id="foundingOffer" class="founding-offer" aria-label="Early RaceIQ membership" hidden>
   <strong>No joining fee for the first 25 members</strong>
   <p>Verify your email to claim a spot. Registration closes when all spots are taken.</p>
   <button type="button" id="useSignup" class="secondary" hidden>Create an account</button>
 </aside>
 <p id="signupAvailability" class="small" role="status" hidden></p>
-<form id="emailForm" method="post" autocomplete="on">
+<form id="emailForm" method="post" autocomplete="on" hidden>
   <label for="email">Email address</label><input type="email" id="email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="you@example.com">
   <div id="signupNames" hidden>
     <div><label for="firstName">First name</label><input type="text" id="firstName" name="given-name" autocomplete="given-name" maxlength="80" required disabled></div>
@@ -298,7 +303,7 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
   <button type="submit" id="send" class="primary" disabled>Log in</button>
 </form>
 <noscript><p class="small">Turn on JavaScript to log in to RaceIQ.</p></noscript>
-<div id="accountSwitch" class="switches">
+<div id="accountSwitch" class="switches" hidden>
   <button type="button" id="useCode" class="secondary">Email me a code</button>
   <button type="button" id="forgotPassword" class="secondary">Forgot password?</button>
   <button type="button" id="useLogin" class="secondary" hidden>Back to login</button>
@@ -563,6 +568,7 @@ const deleteCode = $('deleteCode');
 const oldCode = params.get('code');
 const oldError = params.has('error') || params.has('error_code') || fragment.has('error') || fragment.has('access_token');
 if (oldCode || oldError) history.replaceState(null, '', location.pathname);
+let openingAccount=manageAccount&&!oldCode&&!oldError&&params.get('session')!=='ended';
 let mode = params.get('mode') === 'signup' ? 'signup' : 'login';
 let challenge = null, user = null, changingPassword = false, recovering = false, busy = false;
 let cooldownUntil = 0;
@@ -631,6 +637,11 @@ function renderMemberClock(clock,now){
   clock.dataset.clockMinute=String(key);
 }
 function paint() {
+  $('account-opening').hidden=!openingAccount;
+  if(openingAccount){
+    copy('title','Your RaceIQ account');
+    return;
+  }
   const wait = Math.max(0, Math.ceil((readDeadline() - Date.now()) / 1000));
   const passwordRequired = mode === 'login' || mode === 'signup';
   const entering = !challenge && !user;
@@ -1612,10 +1623,14 @@ else {
     const {data:current} = await Dt.getSession();
     const allowed = await raceiqSessionActive(current?.session?.access_token);
     if (busy || challenge || user) return;
-    if (allowed === true) signIn(data.user);
-    else if (allowed === false) await run(finishInactiveSession);
+    if (allowed === true) { openingAccount=false; signIn(data.user); }
+    else if (allowed === false) { openingAccount=false; await run(finishInactiveSession); }
     else status('Account access couldn’t be checked. Reload to continue.',true);
-  }).catch(() => {});
+  }).catch(() => {
+    if(openingAccount)status('Account access couldn’t be checked. Reload to continue.',true);
+  }).finally(() => {
+    if(openingAccount){openingAccount=false;paint();}
+  });
 }
 document.addEventListener('visibilitychange', () => { void recheckRaceIQSession(); });
 setInterval(() => { void recheckRaceIQSession(); },60000);
