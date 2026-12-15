@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-5TCkAqhShur55bZ8RlDsztPa1qLkQpL6U5AY98Xns6M='; script-src 'sha256-xuDrZDnThrYLry2XmXiQlGl0nGkhJfC02x6qLmZHkZA='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-a7BGBGYwaD6ZBdE57CEDsGPCm4EqIPtSz/EApg1ijE4='; script-src 'sha256-xuDrZDnThrYLry2XmXiQlGl0nGkhJfC02x6qLmZHkZA='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -74,7 +74,12 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
   --rq-mint-jade:linear-gradient(180deg,#edf9f0 0%,#d3eddd 42%,#b2d9c2 100%);
   --rq-mint-edge:#a28b60;
 }
-:root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
+/* Velvet Enclosure retains the previous palette key, so synced preferences don't break. */
+:root[data-app-palette="midnight"]{
+  --pal-header:#2c1420;--pal-header-end:#542638;--pal-mint:#f1d6c4;
+  --pal-light-page:#f4eeea;--pal-light-card:#fffaf5;--pal-light-wash:#f0e4de;--pal-light-line:#c9ada5;--pal-light-ink:#2f1b23;--pal-light-muted:#634b51;--pal-light-accent:#743348;--pal-light-on:#fffaf5;--pal-light-hover:#eaddd6;
+  --pal-dark-page:#1a1217;--pal-dark-card:#2a1d25;--pal-dark-wash:#3a2631;--pal-dark-line:#846771;--pal-dark-ink:#fff0e8;--pal-dark-muted:#dfc4c8;--pal-dark-accent:#efc2ad;--pal-dark-on:#2d1722;--pal-dark-hover:#4b303e;
+}
 :root[data-app-palette="gold"]{--pal-header:#0d0c0a;--pal-header-end:#272017;--pal-mint:#f5d388;--pal-light-page:#faf4e8;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#211a12;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#14110e;--pal-dark-card:#231d16;--pal-dark-wash:#33271a;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
 :root[data-app-palette="christmas"]{
   --pal-header:#101d33;--pal-header-end:#253950;--pal-mint:#d4e3ef;
@@ -236,10 +241,10 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
   --rq-finish-lustre:linear-gradient(108deg,transparent 8%,#dceadd0b 47%,#deebdf25 64%,transparent 86%);
 }
 :root[data-app-palette="midnight"]{
-  --rq-finish-metal:#92b2dd;--rq-finish-light:#dceaff;--rq-finish-depth:#162844;
-  --rq-finish-lustre:linear-gradient(114deg,transparent 9%,#a8c7f81f 55%,#a8c7f837 69%,transparent 93%);
-  --rq-midnight-chrome:radial-gradient(ellipse at 67% -95%,#577dafaa,transparent 75%),linear-gradient(170deg,#253b5d,#162640 65%,#101c30);
-  --rq-midnight-selection:linear-gradient(166deg,#e6f0ff 4%,#bad4f5 47%,#a6c1e5 100%);
+  --rq-finish-metal:#bf9282;--rq-finish-light:#fff0e4;--rq-finish-depth:#2c1823;
+  --rq-finish-lustre:linear-gradient(114deg,transparent 9%,#efd4b91c 55%,#eed2bb2d 69%,transparent 93%);
+  --rq-velvet-chrome:radial-gradient(ellipse at 67% -95%,#97536a94,transparent 72%),linear-gradient(170deg,#52283a,#2b1421 63%,#1b1018);
+  --rq-velvet-selection:linear-gradient(166deg,#fff2e7 4%,#eacabd 49%,#d8ad9c 100%);
 }
 :root[data-app-palette="gold"]{
   --rq-finish-metal:#bd9461;--rq-finish-light:#ffe5b6;--rq-finish-depth:#302419;
@@ -254,7 +259,7 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
   --rq-finish-lustre:linear-gradient(114deg,transparent 16%,#fae4ae13 56%,#fae4ae36 69%,transparent 94%);
 }
 :root:not([data-app-palette]),:root[data-app-palette="mint"]{--rq-finish-chrome:var(--rq-mint-glass)}
-:root[data-app-palette="midnight"]{--rq-finish-chrome:var(--rq-midnight-chrome)}
+:root[data-app-palette="midnight"]{--rq-finish-chrome:var(--rq-velvet-chrome)}
 :root[data-app-palette="gold"]{--rq-finish-chrome:var(--rq-gold-chrome)}
 :root[data-app-palette="christmas"]{--rq-finish-chrome:var(--rq-frost-chrome)}
 :root[data-app-palette="paddock"]{--rq-finish-chrome:var(--rq-paddock-lacquer)}
@@ -263,12 +268,20 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 }
 :root[data-app-palette="midnight"] :is(.site-nav,header.palette-snow-target:not(.hero),.maintenance-brand){
   border-bottom-color:var(--rq-finish-metal);
-  box-shadow:inset 0 1px 0 #deecff32,inset 0 -1px 0 #bed7fb30,0 5px 16px #101b3530;
+  box-shadow:inset 0 1px 0 #ffe2cd42,inset 0 -1px 0 #e1b39f29,0 5px 16px #23111a38;
 }
 :root[data-app-palette="midnight"] .site-nav .nav-links button[aria-selected="true"]:not(:disabled){
-  background-image:var(--rq-midnight-selection);
-  box-shadow:inset 0 1px 0 #f5fbffe0,inset 0 -1px 0 #3e557a45,0 2px 6px #0e1a2f50;
+  background-image:var(--rq-velvet-selection);
+  box-shadow:inset 0 1px 0 #fff8efdb,inset 0 -1px 0 #87576455,0 2px 6px #200f1a57;
 }
+:root[data-app-palette="midnight"] :is(#racecards-heading,#today-date,#live-results-title,#follows-title,.hero-title,#auth-desktop-title){
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600;line-height:1.15;letter-spacing:-.022em;
+}
+:root[data-app-palette="midnight"] :is(time,.race-time,.mobile-race-time,.odds-price){
+  font-variant-numeric:tabular-nums;
+}
+
 @supports(color:color-mix(in srgb,white,black)){
   :is(#dashboard .tab-view>section,.hero,.demo,body>main:has(>header.palette-snow-target)){
     box-shadow:inset 0 1px 0 color-mix(in srgb,var(--rq-finish-light) 27%,transparent),
