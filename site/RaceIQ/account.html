@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-qGBvLiZAv+tvb2Vb+lA+Ip1kQVvj4Zif0TvO38MCTto='; script-src 'sha256-9t/Gl0qarlTLL8q5xTrW8oHmW+kU9LzLFbVqwjovQvI='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-qGBvLiZAv+tvb2Vb+lA+Ip1kQVvj4Zif0TvO38MCTto='; script-src 'sha256-/1arnL1Fe6BE0Y5Zr+XHLL7aFKB6NjiTmfndef12AhA='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -567,7 +567,7 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
 </section>
 <p id="status" role="status" aria-live="polite"></p><a id="accountBack" class="back account-back" href="./">Back to RaceIQ</a>
 <a id="accountReturn" class="open-raceiq account-return" href="./dashboard.html" hidden>Back to RaceIQ</a>
-<footer class="account-foot"><p class="small"><a href="mailto:raceiqsiteuk@outlook.com">Contact RaceIQ</a> for account help. <a href="./privacy.html">Privacy notice</a></p></footer>
+<footer class="account-foot"><p class="small"><a href="mailto:raceiqsiteuk@outlook.com">Contact RaceIQ</a> for account help. <a id="accountPrivacy" href="./privacy.html">Privacy notice</a></p></footer>
 </div></main><script>(() => {
   const banner=document.getElementById('site-notice');
   const content=document.getElementById('site-notice-text');
@@ -653,7 +653,10 @@ const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
 const fragment = new URLSearchParams(location.hash.slice(1));
 const manageAccount = params.get('manage') === '1';
-if(manageAccount)$('session').setAttribute('data-account-manage','');
+if(manageAccount){
+  $('session').setAttribute('data-account-manage','');
+  $('accountPrivacy').href='./privacy.html?from=account';
+}
 const dashboardLink = $('session').querySelector('.open-raceiq');
 let openingTimer = null;
 let deleteStage = null, deletionAllowed = false;
