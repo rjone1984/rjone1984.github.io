@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-P5FEa8/wbMmODXKuwoxppu2AdNA6l4uiHsewtEz25T8='; script-src 'sha256-Uyh8DdrIVUIrVm6/pjit45hDk/Fy9X//krG+XWJr1eY='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-/9mHqskhk4CwjG25NAdMkYa5Ipjv3Z9CdrsgJN+QkUc='; script-src 'sha256-9uKxQll2TRwi2yJBAFqnhWV7PeL7Ipr0PsVtoHF2wt0='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -124,10 +124,13 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 .auth-desktop-intro{display:none}
 @media(min-width:880px){
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden])){display:grid;width:min(100%,64rem);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden]))>header{grid-column:1/-1;padding-inline:clamp(1.5rem,3.4vw,3.35rem)}
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden]))>.auth-desktop-intro{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(1.85rem,4.4vw,3.85rem);background:linear-gradient(150deg,var(--header),var(--header-end));color:#fff}
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden]))>.account-body{min-width:0;padding:clamp(1.85rem,4.4vw,3.45rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden])){display:grid;width:min(100%,64rem);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>header{grid-column:1/-1;padding-inline:clamp(1.5rem,3.4vw,3.35rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(1.85rem,4.4vw,3.85rem);background:linear-gradient(150deg,var(--header),var(--header-end));color:#fff}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.account-body{min-width:0;padding:clamp(1.85rem,4.4vw,3.45rem)}
+  .account-body:has(>#session:not([hidden],[data-account-manage])){align-self:center}
+  #autoOpenNote{padding:.7rem .8rem;border:1px solid var(--line);border-radius:11px;background:var(--wash)}
+  #autoOpenSeconds{color:var(--accent);font-weight:750;font-variant-numeric:tabular-nums}
   .auth-desktop-intro .auth-overline{color:var(--mint);text-transform:uppercase;letter-spacing:.13em;font-size:.76rem;font-weight:760;margin:0 0 1rem}
   .auth-desktop-intro h2{font-size:clamp(2.25rem,4.1vw,3.6rem);line-height:1.03;letter-spacing:-.055em;margin:0 0 1rem;text-wrap:balance}
   .auth-desktop-intro .auth-description{color:#fff;margin:0;max-width:27ch}
@@ -147,8 +150,8 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .auth-example-print svg{display:block;width:100%;height:auto;border:1px solid #d0ded9;border-radius:.3rem}
 .auth-example-print figcaption{text-align:center;font-size:.76rem;font-weight:720;line-height:1.25;margin-top:.25rem;overflow-wrap:anywhere}
 @media(min-width:880px){
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden])){grid-template-columns:minmax(0,1.04fr) minmax(0,1fr)}
-  main:has(.account-body > :is(#emailForm,#codeForm):not([hidden]))>.auth-desktop-intro{padding:clamp(1.65rem,3.3vw,3rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden])){grid-template-columns:minmax(0,1.04fr) minmax(0,1fr)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{padding:clamp(1.65rem,3.3vw,3rem)}
 }
 @media(max-width:650px){
   body:has(#session[data-account-manage]),body:has(#account-opening:not([hidden])){align-items:start}
@@ -1593,7 +1596,8 @@ $('cancelDeleteAccount').addEventListener('click', () => {
   });
 });
 out.addEventListener('click', () => { stopAutoOpen(); closeUsers(); void run(signOut); });
-for (const action of ['pointerdown', 'keydown', 'touchstart', 'wheel'])
+// Wait for a click to land before hiding the countdown, otherwise a button can move between press and release.
+for (const action of ['click', 'keydown', 'wheel'])
   document.addEventListener(action, stopAutoOpen, { capture:true, passive:true });
 document.addEventListener('visibilitychange', stopAutoOpen);
 paint();
