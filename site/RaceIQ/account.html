@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-cElFMvhF6gl2nTd3ZicfONyo2kGKYEEjpsPJFyshb80='; script-src 'sha256-aWPObtwCN/xG1TGTTsDfzsrPWxM5uHMkIuo88aJfSJs='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-+Qw0JJ9ZcLZ0U8pM/joIUQ/fbSG/TCBV+DxWy4sqh7E='; script-src 'sha256-Pf9CT4TX70lJ5WywVslvZe6V6LpZtDeQayUAzKoDSk8='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -102,6 +102,24 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #noticeReview{background:var(--wash);border:1px solid var(--line);border-radius:.75rem;padding:.45rem .75rem .85rem;margin-top:.7rem}
 #noticeStatus:empty{margin:0}
 .notice-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+.desktop-section-title,.desktop-settings-intro{display:none}
+#openAppSettings{width:100%;min-height:var(--settings-control-size);margin:.7rem 0 0;padding:.36rem .4rem}
+#nameChangeTiming:empty{display:none}
+@media(min-width:840px){
+  main:has(#session[data-account-manage]:not([hidden])){width:min(100%,61rem)}
+  #session[data-account-manage] .account-overview{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start;gap:clamp(1rem,2.7vw,1.6rem);margin-top:1rem}
+  #session[data-account-manage] :is(.account-profile,.account-settings){min-width:0;padding:1.15rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+  #session[data-account-manage] .desktop-section-title{display:block;margin:0;font-size:1.18rem;letter-spacing:-.025em}
+  #session[data-account-manage] .desktop-settings-intro{display:block;margin:.45rem 0 0}
+  #session[data-account-manage] #openAppSettings{display:flex;align-items:center;justify-content:space-between;gap:.7rem;margin:0;border:0;background:transparent;color:var(--ink);padding:.1rem 0;min-height:44px;font-size:1.18rem;letter-spacing:-.025em}
+  #session[data-account-manage] #openAppSettings::after{content:"+";color:var(--accent)}
+  #session[data-account-manage] #openAppSettings[aria-expanded="true"]::after{content:"−"}
+  #session[data-account-manage] #watchlistDefaultSection{margin-top:.85rem}
+  #session[data-account-manage] #watchlistDefaultHeading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #session[data-account-manage] .account-admin:has(#openUsers:not([hidden]),#openNotices:not([hidden])){padding:1.15rem;margin-top:1.2rem;border:1px solid var(--line);border-radius:16px}
+  #session[data-account-manage] .account-admin:not(:has(#openUsers:not([hidden]),#openNotices:not([hidden]))){display:none}
+  .account-body:has(#session[data-account-manage]:not([hidden])) .account-return{width:min(100%,17rem)}
+}
 
 /* Presentation only. Do not override win, place or loss colours. */
 :root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
@@ -218,14 +236,20 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
 <div id="session" hidden>
   <div class="signed-greeting"><time id="account-live-clock" class="account-clock" hidden><span class="account-clock-day" data-clock-day></span><span data-clock-date></span><span class="account-clock-digits"><span data-clock-hour></span><span class="account-clock-tick">:</span><span data-clock-minute></span></span></time><p id="signed"></p></div>
   <p id="autoOpenNote" class="small" hidden>RaceIQ opens in <span id="autoOpenSeconds">5</span><span id="autoOpenUnit"> seconds</span>. Select an account option to stay here.</p>
+  <div class="account-overview">
+    <div class="account-profile">
+    <h2 class="desktop-section-title">Profile &amp; security</h2>
   <div id="accountNameBlock" class="account-actions">
     <a id="openMainRaceIQ" class="primary open-raceiq" href="./dashboard.html">Open RaceIQ</a>
     <button type="button" id="editName" class="secondary" aria-describedby="nameChangeTiming">Edit name</button>
     <button type="button" id="setPassword" class="secondary">Set or change password</button>
     <button type="button" id="out" class="secondary">Log out</button>
-    <button type="button" id="openAppSettings" class="secondary" aria-controls="watchlistDefaultSection" aria-expanded="false" hidden>App Settings</button>
   </div>
   <p id="nameChangeTiming" class="small"></p>
+    </div>
+    <div class="account-settings">
+    <button type="button" id="openAppSettings" class="secondary" aria-controls="watchlistDefaultSection" aria-expanded="false" hidden>App Settings</button>
+  <p class="desktop-settings-intro small">Choose how RaceIQ opens, looks and saves to your Watchlist.</p>
   <section id="watchlistDefaultSection" aria-labelledby="watchlistDefaultHeading" hidden>
     <h2 id="watchlistDefaultHeading">App Settings</h2>
     <div class="app-preferences">
@@ -272,6 +296,10 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
     <p id="watchlistDefaultStatus" class="small" role="status"></p>
     <button type="button" id="retryWatchlistDefault" class="secondary" hidden>Try again</button>
   </section>
+    </div>
+  </div>
+  <div class="account-admin">
+    <h2 class="desktop-section-title">Site administration</h2>
   <button type="button" id="openNotices" class="secondary" aria-controls="noticeAdmin" aria-expanded="false" hidden>Site notices</button>
   <section id="noticeAdmin" aria-labelledby="noticeAdminHeading" hidden>
     <h2 id="noticeAdminHeading">Site notices</h2>
@@ -318,6 +346,7 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
     </div>
     <button type="button" id="closeUsers" class="secondary">Close users</button>
   </section>
+  </div>
   <button type="button" id="deleteAccount" hidden>Delete account</button>
 </div>
 <section id="deletePanel" aria-labelledby="title" hidden>
@@ -423,6 +452,7 @@ const resend = $('resend'), changeEmail = $('changeEmail'), out = $('out');
 const params = new URLSearchParams(location.search);
 const fragment = new URLSearchParams(location.hash.slice(1));
 const manageAccount = params.get('manage') === '1';
+if(manageAccount)$('session').setAttribute('data-account-manage','');
 const dashboardLink = $('session').querySelector('.open-raceiq');
 let openingTimer = null;
 let deleteStage = null, deletionAllowed = false;
@@ -583,6 +613,7 @@ function signIn(value, fromRecovery = false) {
   if (manageAccount && value && !fromRecovery) {
     void checkDeletionAllowed(value.id);
     void checkUsersAllowed(value.id);
+    if(typeof matchMedia==='function'&&matchMedia('(min-width:840px)').matches)showAppSettings(true);
   }
 }
 function choose(next) {
@@ -1104,13 +1135,13 @@ $('watchlistDefault').addEventListener('change',()=>{
   const value=$('watchlistDefault').value;
   if(watchlistDefault!==null&&(value==='today'||value==='keep'))void readOrSaveWatchlistDefault(value==='today');
 });
-$('openAppSettings').addEventListener('click',()=>{
+function showAppSettings(opening){
   if(!manageAccount||!user)return;
-  const section=$('watchlistDefaultSection'),opening=section.hidden;
-  section.hidden=!opening;
+  $('watchlistDefaultSection').hidden=!opening;
   $('openAppSettings').setAttribute('aria-expanded',String(opening));
   if(opening){paintAppPreferences();void readOrSaveWatchlistDefault();}
-});
+}
+$('openAppSettings').addEventListener('click',()=>showAppSettings($('watchlistDefaultSection').hidden));
 $('retryWatchlistDefault').addEventListener('click',()=>void readOrSaveWatchlistDefault());
 let activeSiteNotice=null,noticeReady=false,noticeBusy=false,noticeTurn=0,noticeDraft=null;
 function resetNoticeReview(){
