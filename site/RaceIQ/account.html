@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-s88ZB5Cyr/P+WdmqUIZNzPbtSaLznJzCIscAt2RBluE='; script-src 'sha256-9uKxQll2TRwi2yJBAFqnhWV7PeL7Ipr0PsVtoHF2wt0='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-EwQVMyL1h2cbqhjDug7iWD9hjMpK/Bmkvd3hUU7By/g='; script-src 'sha256-QRa7bKubRbOLr50Ovh9joviX4crF+xxp349cLy6jG2o='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -108,6 +108,9 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #nameChangeTiming:empty{display:none}
 @media(min-width:840px){
   main:has(#session[data-account-manage]:not([hidden])){width:min(100%,61rem)}
+  /* Signed-in editors are account screens, not part of the signup layout. */
+  main:has(.account-body > :is(#nameForm,#setPasswordForm:not([data-account-recovery="true"]),#deletePanel):not([hidden])){width:min(100%,46rem)}
+  .account-body:has(> :is(#nameForm,#setPasswordForm:not([data-account-recovery="true"]),#deletePanel):not([hidden])){padding:clamp(1.5rem,3vw,2.3rem)}
   #session[data-account-manage] .account-overview{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start;gap:clamp(1rem,2.7vw,1.6rem);margin-top:1rem}
   #session[data-account-manage] :is(.account-profile,.account-settings){min-width:0;padding:1.15rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
   #session[data-account-manage] .desktop-section-title{display:block;margin:0;font-size:1.18rem;letter-spacing:-.025em}
@@ -124,10 +127,10 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 .auth-desktop-intro{display:none}
 @media(min-width:880px){
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden])){display:grid;width:min(100%,64rem);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>header{grid-column:1/-1;padding-inline:clamp(1.5rem,3.4vw,3.35rem)}
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(1.85rem,4.4vw,3.85rem);background:linear-gradient(150deg,var(--header),var(--header-end));color:#fff}
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.account-body{min-width:0;padding:clamp(1.85rem,4.4vw,3.45rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden])){display:grid;width:min(100%,64rem);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden]))>header{grid-column:1/-1;padding-inline:clamp(1.5rem,3.4vw,3.35rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(1.85rem,4.4vw,3.85rem);background:linear-gradient(150deg,var(--header),var(--header-end));color:#fff}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden]))>.account-body{min-width:0;padding:clamp(1.85rem,4.4vw,3.45rem)}
   .account-body:has(>#session:not([hidden],[data-account-manage])){align-self:center}
   #autoOpenNote{padding:.7rem .8rem;border:1px solid var(--line);border-radius:11px;background:var(--wash)}
   #autoOpenSeconds{color:var(--accent);font-weight:750;font-variant-numeric:tabular-nums}
@@ -150,8 +153,8 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .auth-example-print svg{display:block;width:100%;height:auto;border:1px solid #d0ded9;border-radius:.3rem}
 .auth-example-print figcaption{text-align:center;font-size:.76rem;font-weight:720;line-height:1.25;margin-top:.25rem;overflow-wrap:anywhere}
 @media(min-width:880px){
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden])){grid-template-columns:minmax(0,1.04fr) minmax(0,1fr)}
-  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm,#nameForm,#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{padding:clamp(1.65rem,3.3vw,3rem)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden])){grid-template-columns:minmax(0,1.04fr) minmax(0,1fr)}
+  main:has(.account-body > :is(#accountSwitch,#emailForm,#codeForm,#setPasswordForm[data-account-recovery="true"],#session:not([data-account-manage])):not([hidden]))>.auth-desktop-intro{padding:clamp(1.65rem,3.3vw,3rem)}
 }
 @media(max-width:650px){
   body:has(#session[data-account-manage]),body:has(#account-opening:not([hidden])){align-items:start}
@@ -659,6 +662,7 @@ function paint() {
   if (signupUnavailable) copy('signupAvailability', foundingOpen === false ? signupClosedText :
     foundingChecked ? 'Signup availability couldn’t be checked. Reload to try again.' : 'Checking signup availability…');
   codeForm.hidden = !challenge || Boolean(user);
+  setPasswordForm.dataset.accountRecovery = String(recovering);
   setPasswordForm.hidden = !user || !changingPassword;
   nameForm.hidden = !user || !editingName;
   $('session').hidden = !user || changingPassword || editingName || Boolean(deleteStage);
