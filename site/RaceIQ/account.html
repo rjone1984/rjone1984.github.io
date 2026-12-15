@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-iBvwi8eCKx2QD+SOfVxLx3OEogRedEG40SLDqjGk8BQ='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-iBvwi8eCKx2QD+SOfVxLx3OEogRedEG40SLDqjGk8BQ='; script-src 'sha256-EnRTHOj+SdHw3KX0byqi9HQcEtxjjVBHZJavc69A39Q='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -496,7 +496,7 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
   <button type="button" id="confirmDeleteAccount" class="primary destructive" hidden>Permanently delete my account</button>
   <button type="button" id="cancelDeleteAccount" class="secondary">Cancel</button>
 </section>
-<p id="status" role="status" aria-live="polite"></p><a class="back account-back" href="./">Back to RaceIQ</a>
+<p id="status" role="status" aria-live="polite"></p><a id="accountBack" class="back account-back" href="./">Back to RaceIQ</a>
 <a id="accountReturn" class="open-raceiq account-return" href="./dashboard.html" hidden>Back to RaceIQ</a>
 <footer class="account-foot"><p class="small"><a href="mailto:raceiqsiteuk@outlook.com">Contact RaceIQ</a> for account help. <a href="./privacy.html">Privacy notice</a></p></footer>
 </div></main><script>(() => {
@@ -707,6 +707,7 @@ function paint() {
   $('forgotPassword').hidden = mode !== 'login';
   $('useSignup').hidden = mode !== 'login' || foundingOpen !== true;
   $('useLogin').hidden = mode === 'login';
+  $('accountBack').hidden = entering && mode === 'signup';
   copy('title', deleteStage ? 'Delete your RaceIQ account' : user ? (changingPassword ? (recovering ? 'Choose a new password' : 'Set or change your password') : editingName ? 'Edit your name' : (manageAccount ? 'Your RaceIQ account' : 'You’re signed in')) :
     challenge ? ({ signup:'Verify your email', recovery:'Enter your recovery code', code:'Enter your sign-in code' })[challenge.kind] : signupUnavailable && foundingOpen === false ? 'Registration closed' : views[mode][0]);
   copy('intro', views[mode][1]);
