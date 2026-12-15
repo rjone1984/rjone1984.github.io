@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-6L5wTBmc3skcVAVeIFcdhFcvexkNkHsidR1uXFS3kxA='; script-src 'sha256-+ROXiXbFLH/EYyaev2sN8I7Tutt3Wj+iyR2NGbkgvOE='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-6L5wTBmc3skcVAVeIFcdhFcvexkNkHsidR1uXFS3kxA='; script-src 'sha256-9t/Gl0qarlTLL8q5xTrW8oHmW+kU9LzLFbVqwjovQvI='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -520,8 +520,8 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
         <option value="light">Light</option>
         <option value="dark">Dark</option>
       </select>
-      <p id="appThemeHelp" class="small">Applies in this browser or Home Screen app.</p>
-      <p id="appThemeStatus" class="small" role="status"></p>
+      <p id="appThemeHelp" class="small">Choose Light or Dark for the same look on every device, or Follow device to use each device’s setting.</p>
+      
       <label for="appPalette">Colour palette</label>
       <select id="appPalette" aria-describedby="appPaletteHelp">
         <option value="mint">Classic Mint</option>
@@ -530,8 +530,9 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
         <option value="christmas">Christmas</option>
         <option value="paddock">Paddock Club</option>
       </select>
-      <p id="appPaletteHelp" class="small">Works with any theme and stays on this device.</p>
-      <p id="appPaletteStatus" class="small" role="status"></p>
+      <p id="appPaletteHelp" class="small">Save your appearance to use this palette on your other devices.</p>
+      <button type="button" id="saveAppearance" class="secondary">Save appearance</button>
+      <p id="appearanceStatus" class="small" role="status"></p>
     </div>
     <h3>Watchlist</h3>
     <div id="watchlistDefaultControl" hidden>
@@ -1201,17 +1202,31 @@ async function deletionRequest(name) {
 }
 const appFields={appOpeningTab:['raceiq_open_tab',['racecards','live','follows']],appRacecardView:['raceiq_card_view',['detailed','compact']],appMorningWatchlist:['raceiq_morning_watchlist',['off','on']]};
 let appPrefsTurn=0,appPrefsBusy=false;
-function syncAccountAppearance(){
-  try{
-    const root=document.documentElement;
-    if(!root)return;
-    const tone=localStorage.getItem('raceiq-app-theme-v1');
-    const palette=localStorage.getItem('raceiq-app-palette-v1');
-    if(['light','dark'].includes(tone))root.dataset.appTheme=tone;else delete root.dataset.appTheme;
-    if(['midnight','gold','christmas','paddock'].includes(palette))root.dataset.appPalette=palette;else delete root.dataset.appPalette;
-    $('appTheme').value=root.dataset.appTheme||'system';
-    $('appPalette').value=root.dataset.appPalette||'mint';
+const appearanceThemes=['system','light','dark'],appearancePalettes=['mint','midnight','gold','christmas','paddock'];
+let appearanceDraft=null,appearanceBusy=false,appearanceTurn=0;
+function validAppearance(value){
+  return appearanceThemes.includes(value?.theme)&&appearancePalettes.includes(value?.palette)?{theme:value.theme,palette:value.palette}:null;
+}
+function deviceAppearance(){
+  try{return validAppearance({theme:localStorage.getItem('raceiq-app-theme-v1')||'system',
+    palette:localStorage.getItem('raceiq-app-palette-v1')||'mint'})??{theme:'system',palette:'mint'};}
+  catch{return {theme:'system',palette:'mint'};}
+}
+function paintAppearance(value,cache=false){
+  const root=document.documentElement;
+  if(!root)return;
+  if(value.theme==='system')delete root.dataset.appTheme;else root.dataset.appTheme=value.theme;
+  if(value.palette==='mint')delete root.dataset.appPalette;else root.dataset.appPalette=value.palette;
+  if(cache)try{
+    if(value.theme==='system')localStorage.removeItem('raceiq-app-theme-v1');else localStorage.setItem('raceiq-app-theme-v1',value.theme);
+    if(value.palette==='mint')localStorage.removeItem('raceiq-app-palette-v1');else localStorage.setItem('raceiq-app-palette-v1',value.palette);
   }catch{}
+  $('appTheme').value=value.theme;
+  $('appPalette').value=value.palette;
+}
+function syncAccountAppearance(){
+  const saved=validAppearance(user?.user_metadata?.raceiq_appearance);
+  paintAppearance(appearanceDraft??saved??deviceAppearance(),Boolean(saved&&!appearanceDraft));
 }
 syncAccountAppearance();
 addEventListener('pageshow',syncAccountAppearance);
@@ -1223,18 +1238,18 @@ function paintAppPreferences(){
   for(const [id,[key,allowed]] of Object.entries(appFields)){
     const value=user?.user_metadata?.[key];
     $(id).value=allowed.includes(value)?value:allowed[0];
-    $(id).disabled=!user||appPrefsBusy;
+    $(id).disabled=!user||appPrefsBusy||appearanceBusy;
   }
-  $('appTheme').value=document.documentElement?.dataset.appTheme||'system';
-  $('appPalette').value=document.documentElement?.dataset.appPalette||'mint';
+  syncAccountAppearance();
+  $('appTheme').disabled=$('appPalette').disabled=$('saveAppearance').disabled=!user||appPrefsBusy||appearanceBusy;
 }
 async function saveAppPreference(id){
-  if(!manageAccount||!user||appPrefsBusy)return;
+  if(!manageAccount||!user||appPrefsBusy||appearanceBusy)return;
   const [key,allowed]=appFields[id],value=$(id).value;
   if(!allowed.includes(value)){paintAppPreferences();return;}
   const current=user.id,turn=++appPrefsTurn;
   appPrefsBusy=true;
-  for(const field of Object.keys(appFields))$(field).disabled=true;
+  for(const field of [...Object.keys(appFields),'appTheme','appPalette','saveAppearance'])$(field).disabled=true;
   copy('appViewStatus','Saving…');
   try{
     const {data,error}=await Dt.updateUser({data:{[key]:value}});
@@ -1249,32 +1264,36 @@ async function saveAppPreference(id){
   }
 }
 for(const id of Object.keys(appFields))$(id).addEventListener('change',()=>void saveAppPreference(id));
-$('appTheme').addEventListener('change',()=>{
-  if(!manageAccount||!user)return;
-  const theme=$('appTheme').value,root=document.documentElement;
-  if(!['system','light','dark'].includes(theme))return;
-  if(theme==='system')delete root.dataset.appTheme;else root.dataset.appTheme=theme;
-  try{
-    if(theme==='system')localStorage.removeItem('raceiq-app-theme-v1');
-    else localStorage.setItem('raceiq-app-theme-v1',theme);
-    copy('appThemeStatus','Theme saved on this device.');
-  }catch{copy('appThemeStatus','Theme changed, but this browser couldn’t save it.');}
+for(const id of ['appTheme','appPalette'])$(id).addEventListener('change',()=>{
+  if(!manageAccount||!user||appearanceBusy)return;
+  appearanceDraft=validAppearance({theme:$('appTheme').value,palette:$('appPalette').value});
+  if(appearanceDraft){paintAppearance(appearanceDraft);copy('appearanceStatus','Previewing. Save to apply on your other devices.');}
+  else syncAccountAppearance();
 });
-$('appPalette').addEventListener('change',()=>{
-  if(!manageAccount||!user)return;
-  const palette=$('appPalette').value,root=document.documentElement;
-  if(!['mint','midnight','gold','christmas','paddock'].includes(palette))return;
-  if(palette==='mint')delete root.dataset.appPalette;else root.dataset.appPalette=palette;
+async function saveAppearance(){
+  if(!manageAccount||!user||appearanceBusy||appPrefsBusy)return;
+  const value=validAppearance({theme:$('appTheme').value,palette:$('appPalette').value});
+  if(!value)return;
+  const id=user.id,turn=++appearanceTurn;
+  appearanceBusy=true;appearanceDraft=value;paintAppPreferences();copy('appearanceStatus','Saving…');
   try{
-    if(palette==='mint')localStorage.removeItem('raceiq-app-palette-v1');
-    else localStorage.setItem('raceiq-app-palette-v1',palette);
-    copy('appPaletteStatus','Palette saved on this device.');
-  }catch{copy('appPaletteStatus','Palette changed, but this browser couldn’t save it.');}
-});
+    const {data,error}=await Dt.updateUser({data:{raceiq_appearance:value}});
+    if(turn!==appearanceTurn||user?.id!==id)return;
+    const saved=validAppearance(data?.user?.user_metadata?.raceiq_appearance);
+    if(error||data?.user?.id!==id||saved?.theme!==value.theme||saved?.palette!==value.palette)throw Error('Save failed');
+    user=data.user;appearanceDraft=null;
+    copy('appearanceStatus','Appearance saved to your account.');
+  }catch{
+    if(turn===appearanceTurn&&user?.id===id)copy('appearanceStatus','Couldn’t save to your account. Your changes are only a preview. Try again.');
+  }finally{
+    if(turn===appearanceTurn&&user?.id===id){appearanceBusy=false;paintAppPreferences();}
+  }
+}
+$('saveAppearance').addEventListener('click',()=>void saveAppearance());
 let watchlistDefault=null, watchlistDefaultBusy=false, watchlistDefaultTurn=0;
 function resetWatchlistDefault() {
   ++watchlistDefaultTurn;
-  ++appPrefsTurn;appPrefsBusy=false;copy('appViewStatus','');copy('appThemeStatus','');copy('appPaletteStatus','');paintAppPreferences();
+  ++appPrefsTurn;appPrefsBusy=false;++appearanceTurn;appearanceBusy=false;appearanceDraft=null;copy('appViewStatus','');copy('appearanceStatus','');paintAppPreferences();
   watchlistDefault=null;watchlistDefaultBusy=false;
   $('openAppSettings').hidden=!manageAccount||!user;
   $('openAppSettings').setAttribute('aria-expanded','false');
