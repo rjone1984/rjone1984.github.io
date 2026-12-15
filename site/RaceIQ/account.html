@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-tizgSCuXPluUYSgNK0EepNrzZvvp6YCeFkpSlYr+oGI='; script-src 'sha256-QRa7bKubRbOLr50Ovh9joviX4crF+xxp349cLy6jG2o='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-uNxWOqSS+Iw44W8tMOxGua2qnEGtX+VEjhL1TtnBJUQ='; script-src 'sha256-x5FJ2SzPrD2WfY6gXZeRn9ywBw4Ti9HsjbrTmMC1KVc='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -33,7 +33,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 #session .account-actions,#nameForm .settings-actions,#setPasswordForm .settings-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(var(--settings-control-size),1fr);gap:.7rem;margin-top:.85rem}
 #session .account-actions :is(a,button),#openUsers,#nameForm .settings-actions button,#setPasswordForm .settings-actions button{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;min-height:var(--settings-control-size);padding:.36rem .4rem;text-align:center;white-space:normal;line-height:1.2}
 #session .account-actions :is(a,button),#nameForm .settings-actions button,#setPasswordForm .settings-actions button{margin:0}
-#nameForm input,#setPasswordForm input,#usersSearchForm :is(input,select){height:var(--settings-control-size);min-height:var(--settings-control-size);min-width:0;width:100%}
+#nameForm input,#setPasswordForm input{height:var(--settings-control-size);min-height:var(--settings-control-size);min-width:0;width:100%}
 #accountNameBlock button:disabled{cursor:default}
 #nameForm .name-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
 #nameForm .name-fields input{min-width:0}
@@ -62,47 +62,18 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 .founding-offer strong{display:block;color:var(--accent);line-height:1.3}
 .founding-offer p{margin:.3rem 0 0;font-size:.84rem}
 #signupAvailability{margin:.6rem 0}
-#openUsers{margin:.85rem 0 0}
 #openAppSettings{grid-column:1/-1}
-#usersPanel{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}
-#usersHeading{font-size:1.22rem;letter-spacing:-.025em;margin:0}
-#usersSummary{margin:.45rem 0 .65rem}
-#usersActive:empty{margin:0}.users-active-badge{display:inline-block;margin-inline-start:.45rem;padding:.08rem .43rem;border-radius:99px;background:var(--wash);color:var(--accent);font-size:.72rem;font-weight:750;white-space:nowrap}
-.users-list{list-style:none;padding:0;margin:0}
-.users-list li{padding:.64rem .7rem;border:1px solid var(--line);border-radius:11px;margin-bottom:.42rem;overflow-wrap:anywhere}
-.users-list summary{cursor:pointer;color:var(--accent);font-weight:700;min-height:36px;padding:.3rem 0}
 @media (pointer:coarse),(max-width:650px){.users-list summary{min-height:44px}}
-.users-list details[open] summary{margin-bottom:.2rem}
-.users-list span{display:block}
-#usersSearchForm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem .55rem;margin:.65rem 0}
-#usersSearchForm label{grid-column:1/-1;margin:0}
-#usersSearchForm .secondary{margin:0}
-#usersSearch{min-width:0}
 #watchlistDefaultSection{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}
 #watchlistDefaultSection h2{font-size:1.18rem;margin:0}
 #watchlistDefaultStatus{margin:.5rem 0 0}
 #watchlistDefaultStatus:empty{display:none}
 #watchlistDefault{height:var(--settings-control-size);min-width:0}
-#usersSort,#watchlistDefault{grid-column:1/-1;width:100%;min-height:44px;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit}
-.users-list span{font-size:.82rem;color:var(--muted)}
-.users-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
-.users-nav .secondary{margin:0}
-#closeUsers{margin:.7rem 0 0}
+#watchlistDefault{grid-column:1/-1;width:100%;min-height:44px;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit}
 
 :root[data-app-theme="light"]{color-scheme:light}:root[data-app-theme="dark"]{color-scheme:dark}
 .app-preferences select{width:100%;min-height:var(--settings-control-size);font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--field);border-radius:11px;padding:.5rem .7rem;margin-bottom:.7rem}
 .app-preferences p:empty{margin:0}.app-preferences h3{font-size:1rem}
-#openNotices{width:100%;min-height:var(--settings-control-size);margin:.85rem 0 0}
-#noticeAdmin{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}
-#noticeAdmin h2{font-size:1.18rem;margin:0}
-#noticeAdmin :is(textarea,select){width:100%;border:1px solid var(--field);border-radius:11px;padding:.58rem .75rem;background:var(--surface);color:var(--ink);font:inherit;margin-bottom:.65rem}
-#noticeAdmin textarea{min-height:6rem;resize:vertical}
-#noticeAdmin select{min-height:44px}
-#noticeAdmin #noticeCurrent{background:var(--wash);padding:.55rem .75rem;border-radius:.65rem}
-#noticeRemove,#noticeConfirmRemove{margin:0 0 .75rem}
-#noticeReview{background:var(--wash);border:1px solid var(--line);border-radius:.75rem;padding:.45rem .75rem .85rem;margin-top:.7rem}
-#noticeStatus:empty{margin:0}
-.notice-copy{white-space:pre-wrap;overflow-wrap:anywhere}
 .desktop-section-title,.desktop-settings-intro{display:none}
 #openAppSettings{width:100%;min-height:var(--settings-control-size);margin:.7rem 0 0;padding:.36rem .4rem}
 #nameChangeTiming:empty{display:none}
@@ -120,8 +91,6 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   #session[data-account-manage] #openAppSettings[aria-expanded="true"]::after{content:"−"}
   #session[data-account-manage] #watchlistDefaultSection{margin-top:.85rem}
   #session[data-account-manage] #watchlistDefaultHeading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-  #session[data-account-manage] .account-admin:has(#openUsers:not([hidden]),#openNotices:not([hidden])){padding:1.15rem;margin-top:1.2rem;border:1px solid var(--line);border-radius:16px}
-  #session[data-account-manage] .account-admin:not(:has(#openUsers:not([hidden]),#openNotices:not([hidden]))){display:none}
   .account-body:has(#session[data-account-manage]:not([hidden])) .account-return{width:min(100%,17rem)}
 }
 
@@ -163,7 +132,7 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 /* Presentation only. Do not override win, place or loss colours. */
 :root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
-:root[data-app-palette="gold"]{--pal-header:#0d0c0a;--pal-header-end:#272017;--pal-mint:#f5d388;--pal-light-page:#f8f2e7;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#2e261c;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#14110e;--pal-dark-card:#231d16;--pal-dark-wash:#33271a;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
+:root[data-app-palette="gold"]{--pal-header:#0d0c0a;--pal-header-end:#272017;--pal-mint:#f5d388;--pal-light-page:#faf4e8;--pal-light-card:#fffdf7;--pal-light-wash:#f3e7cd;--pal-light-line:#c7b38a;--pal-light-ink:#211a12;--pal-light-muted:#67543a;--pal-light-accent:#6c4817;--pal-light-on:#ffffff;--pal-light-hover:#efdfba;--pal-dark-page:#14110e;--pal-dark-card:#231d16;--pal-dark-wash:#33271a;--pal-dark-line:#806947;--pal-dark-ink:#fbf0db;--pal-dark-muted:#e1ca9f;--pal-dark-accent:#f0cc80;--pal-dark-on:#332209;--pal-dark-hover:#503d25}
 :root[data-app-palette="christmas"]{--pal-header:#102b42;--pal-header-end:#244c67;--pal-mint:#bbecff;--pal-light-page:#e7f3fa;--pal-light-card:#fcfeff;--pal-light-wash:#e3f4fc;--pal-light-line:#aac8da;--pal-light-ink:#142b40;--pal-light-muted:#405a70;--pal-light-accent:#125575;--pal-light-on:#ffffff;--pal-light-hover:#d6ecf9;--pal-dark-page:#0d1c2b;--pal-dark-card:#172d42;--pal-dark-wash:#213d55;--pal-dark-line:#507d99;--pal-dark-ink:#effaff;--pal-dark-muted:#c4e1ef;--pal-dark-accent:#a9e8ff;--pal-dark-on:#0b2b3f;--pal-dark-hover:#2a4c62}
 
 :root[data-app-palette]{--pal-page:var(--pal-light-page);--pal-card:var(--pal-light-card);--pal-wash:var(--pal-light-wash);--pal-line:var(--pal-light-line);--pal-ink:var(--pal-light-ink);--pal-muted:var(--pal-light-muted);--pal-accent:var(--pal-light-accent);--pal-on:var(--pal-light-on);--pal-hover:var(--pal-light-hover);
@@ -233,6 +202,13 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
   background-image:var(--rq-gold-gloss);
   box-shadow:inset 0 1px 0 #fff6da,0 1px 4px #0006;
 }
+
+/* Warm Gold: race-day programme typography and a fine brass meeting rule. */
+:root[data-app-palette="gold"]{--rq-gold-meeting-rule:linear-gradient(90deg,#aa7e34 0%,#be9a5b 50%,#aa7e34 100%)}
+:root[data-app-palette="gold"] :is(#dashboard h2,.forecast-meeting-heading .desktop-meeting-label,.forecast-meeting-heading .mobile-meeting-course,.today-meeting-name){color:var(--ink);font-weight:780}
+:root[data-app-palette="gold"] :is(#races .forecast-meeting-heading,#today-meetings .today-meeting>summary){background-image:var(--rq-gold-meeting-rule);background-repeat:no-repeat;background-position:left bottom;background-size:100% 1px;border-bottom-color:transparent}
+:root[data-app-palette="gold"] :is(#races .meeting[open]>.forecast-meeting-heading,#today-meetings .today-meeting[open]>summary){background-image:var(--rq-gold-meeting-rule);border-bottom-color:transparent}
+:root[data-app-palette="gold"] :is(time,.race-time,.mobile-race-time,.mobile-meeting-times,.result-time,.odds-card-head h3,.odds-price,.model-odds,.field-odds,.history-price-source,.today-saved-finish-price){font-variant-numeric:tabular-nums}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
@@ -429,55 +405,6 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
   </section>
     </div>
   </div>
-  <div class="account-admin">
-    <h2 class="desktop-section-title">Site administration</h2>
-  <button type="button" id="openNotices" class="secondary" aria-controls="noticeAdmin" aria-expanded="false" hidden>Site notices</button>
-  <section id="noticeAdmin" aria-labelledby="noticeAdminHeading" hidden>
-    <h2 id="noticeAdminHeading">Site notices</h2>
-    <p class="small">Public on the preview, login and signed-in app. One notice can be live at a time.</p>
-    <p id="noticeCurrent" class="notice-copy small"></p>
-    <button type="button" id="noticeRemove" class="secondary" hidden>Take notice down</button>
-    <button type="button" id="noticeConfirmRemove" class="secondary" hidden>Confirm removal</button>
-    <label for="noticeMessage">Message</label>
-    <textarea id="noticeMessage" maxlength="400" rows="4" placeholder="Write a short notice for visitors"></textarea>
-    <label for="noticeHours">Show for</label>
-    <select id="noticeHours"><option value="1">1 hour</option><option value="24" selected>24 hours</option><option value="168">7 days</option></select>
-    <button type="button" id="noticePreview" class="secondary">Preview notice</button>
-    <div id="noticeReview" hidden>
-      <p class="small"><strong>Preview only</strong></p>
-      <p id="noticeReviewText" class="notice-copy"></p>
-      <button type="button" id="noticePublish" class="primary">Publish notice</button>
-    </div>
-    <p id="noticeStatus" class="small" role="status"></p>
-  </section>
-  <button type="button" id="openUsers" class="secondary" aria-controls="usersPanel" aria-expanded="false" hidden>Users</button>
-  <section id="usersPanel" aria-labelledby="usersHeading" hidden>
-    <h2 id="usersHeading" tabindex="-1">Registered users</h2>
-    <form id="usersSearchForm" role="search" aria-label="Search registered users">
-      <label for="usersSearch">Search by name or email</label>
-      <input id="usersSearch" type="search" autocomplete="off" spellcheck="false" maxlength="254">
-      <button type="button" id="clearUsersSearch" class="secondary">Clear</button>
-      <label for="usersSort">Sort by</label>
-      <select id="usersSort">
-        <option value="newest">Sign-up date: newest first</option>
-        <option value="active">Active now first</option>
-        <option value="oldest">Sign-up date: oldest first</option>
-        <option value="name_asc">Name: A–Z</option>
-        <option value="name_desc">Name: Z–A</option>
-        <option value="email_asc">Email: A–Z</option>
-        <option value="email_desc">Email: Z–A</option>
-      </select>
-    </form>
-    <p id="usersSummary" role="status" aria-live="polite"></p>
-    <p id="usersActive" class="small"></p>
-    <ul id="usersList" class="users-list"></ul>
-    <div id="usersNav" class="users-nav" hidden>
-      <button type="button" id="previousUsers" class="secondary">Previous</button>
-      <button type="button" id="nextUsers" class="secondary">Next</button>
-    </div>
-    <button type="button" id="closeUsers" class="secondary">Close users</button>
-  </section>
-  </div>
   <button type="button" id="deleteAccount" hidden>Delete account</button>
 </div>
 <section id="deletePanel" aria-labelledby="title" hidden>
@@ -587,9 +514,6 @@ if(manageAccount)$('session').setAttribute('data-account-manage','');
 const dashboardLink = $('session').querySelector('.open-raceiq');
 let openingTimer = null;
 let deleteStage = null, deletionAllowed = false;
-let usersAllowed = false, usersOpen = false, usersPage = 0, usersRequest = 0;
-let usersSearchTimer = null;
-const usersSearch = $('usersSearch'), usersSort = $('usersSort');
 const deleteCode = $('deleteCode');
 const oldCode = params.get('code');
 const oldError = params.has('error') || params.has('error_code') || fragment.has('error') || fragment.has('access_token');
@@ -688,8 +612,6 @@ function paint() {
   copy('openMainRaceIQ',manageAccount ? 'Back to RaceIQ' : 'Open RaceIQ');
   $('accountReturn').hidden=!manageAccount||!user||recovering||Boolean(deleteStage);
   paintDeletion(wait);
-  $('openUsers').hidden = !manageAccount || !usersAllowed || !user;
-  $('openNotices').hidden = !manageAccount || !usersAllowed || !user;
   if (emailForm.isConnected) {
     $('passwordField').hidden = !passwordRequired;
     $('passwordHint').hidden = mode !== 'signup';
@@ -738,9 +660,6 @@ function signIn(value, fromRecovery = false) {
   editFirstName.value = editLastName.value = '';
   deleteStage = null;
   deletionAllowed = false;
-  usersAllowed = false;
-  closeSiteNotices(true);
-  closeUsers();
   deleteCode.value = '';
   challenge = null;
   changingPassword = recovering = fromRecovery;
@@ -750,7 +669,6 @@ function signIn(value, fromRecovery = false) {
   paint();
   if (manageAccount && value && !fromRecovery) {
     void checkDeletionAllowed(value.id);
-    void checkUsersAllowed(value.id);
     if(typeof matchMedia==='function'&&matchMedia('(min-width:840px)').matches)showAppSettings(true);
   }
 }
@@ -1022,7 +940,6 @@ $('setPassword').addEventListener('click', () => {
   if (busy || !user) return;
   stopAutoOpen();
   changingPassword = true;
-  closeUsers();
   status();
   paint();
   newPassword.focus();
@@ -1074,7 +991,6 @@ setPasswordForm.addEventListener('submit', e => {
 $('editName').addEventListener('click', () => {
   if (busy || !user || changingPassword || deleteStage || nameEditLocked()) return;
   stopAutoOpen();
-  closeUsers();
   editFirstName.value = profileName(user.user_metadata?.first_name);
   editLastName.value = profileName(user.user_metadata?.last_name);
   editingName = true;
@@ -1139,20 +1055,6 @@ async function deletionRequest(name) {
     body: '{}'
   });
   return reply.ok && (await reply.json()) === true;
-}
-async function usersRpc(pageNumber, query = '', ordering = 'newest') {
-  const { data } = await Dt.getSession();
-  const access = data?.session?.access_token;
-  if (!access || !user) return null;
-  const method = 'raceiq_browse_registered_users';
-  const request = {page_number:pageNumber,search_query:query,sort_order:ordering};
-  const response = await fetch('https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/' + method, {
-    method:'POST', redirect:'error', cache:'no-store', credentials:'omit',
-    signal:AbortSignal.timeout(7500),
-    headers:{ apikey:wt, Authorization:'Bearer ' + access, 'Content-Type':'application/json' },
-    body:JSON.stringify(request)
-  });
-  return response.ok ? await response.json() : null;
 }
 const appFields={appOpeningTab:['raceiq_open_tab',['racecards','live','follows']],appRacecardView:['raceiq_card_view',['detailed','compact']],appMorningWatchlist:['raceiq_morning_watchlist',['off','on']]};
 let appPrefsTurn=0,appPrefsBusy=false;
@@ -1281,251 +1183,6 @@ function showAppSettings(opening){
 }
 $('openAppSettings').addEventListener('click',()=>showAppSettings($('watchlistDefaultSection').hidden));
 $('retryWatchlistDefault').addEventListener('click',()=>void readOrSaveWatchlistDefault());
-let activeSiteNotice=null,noticeReady=false,noticeBusy=false,noticeTurn=0,noticeDraft=null;
-function resetNoticeReview(){
-  noticeDraft=null;
-  $('noticeReview').hidden=true;
-  $('noticeConfirmRemove').hidden=true;
-  copy('noticeReviewText','');
-}
-function closeSiteNotices(clear=false){
-  ++noticeTurn;noticeBusy=false;noticeReady=false;activeSiteNotice=null;
-  $('noticeAdmin').hidden=true;
-  $('openNotices').setAttribute('aria-expanded','false');
-  resetNoticeReview();
-  if(clear){$('noticeMessage').value='';$('noticeHours').value='24';}
-  copy('noticeStatus','');
-}
-function paintSiteNotice(value){
-  activeSiteNotice=value;
-  const when=value ? new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/London'}).format(new Date(value.expires_at)) : '';
-  copy('noticeCurrent',value ? 'Live until '+when+' UK time:\n'+value.message : 'No notice is live.');
-  $('noticeRemove').hidden=!value;
-}
-const validSiteNotice=value=>value===null || (
-  typeof value?.id==='string' && /^[0-9a-f-]{36}$/i.test(value.id) &&
-  typeof value.message==='string' && value.message.length<=800 &&
-  Number.isFinite(Date.parse(value.expires_at))
-);
-async function callSiteNotice(action=null){
-  const method=action?'raceiq_manage_site_notice':'raceiq_site_notice';
-  const token=action?(await Dt.getSession()).data?.session?.access_token:null;
-  if(action&&!token)throw Error('Sign-in required');
-  const response=await fetch('https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/'+method,{
-    method:'POST',redirect:'error',cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(7000),
-    headers:{apikey:wt,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},
-    body:JSON.stringify(action||{})
-  });
-  if(!response.ok)throw Error('Notice request failed');
-  const value=await response.json();
-  if(!validSiteNotice(value))throw Error('Unexpected notice');
-  return value;
-}
-async function refreshSiteNoticeAdmin(){
-  const turn=++noticeTurn;
-  noticeReady=false;noticeBusy=true;copy('noticeCurrent','Checking for a live notice…');
-  $('noticePreview').disabled=true;$('noticeRemove').hidden=true;
-  try{
-    const value=await callSiteNotice();
-    if(turn!==noticeTurn)return;
-    paintSiteNotice(value);noticeReady=true;
-  }catch{if(turn===noticeTurn)copy('noticeCurrent','Couldn’t check the notice. Close and reopen Site notices to try again.');}
-  finally{if(turn===noticeTurn){noticeBusy=false;$('noticePreview').disabled=!noticeReady;}}
-}
-$('openNotices').addEventListener('click',()=>{
-  if(!manageAccount||!usersAllowed||!user)return;
-  if(!$('noticeAdmin').hidden){closeSiteNotices();return;}
-  $('noticeAdmin').hidden=false;
-  $('openNotices').setAttribute('aria-expanded','true');
-  void refreshSiteNoticeAdmin();
-});
-for(const id of ['noticeMessage','noticeHours'])$(id).addEventListener('input',resetNoticeReview);
-$('noticeHours').addEventListener('change',resetNoticeReview);
-$('noticePreview').addEventListener('click',()=>{
-  if(!noticeReady||noticeBusy||!usersAllowed||!user)return;
-  const message=$('noticeMessage').value.trim().replace(/\r\n/g,'\n');
-  const hours=Number($('noticeHours').value);
-  if(!message||message.length>400||!/^[^\x00-\x08\x0b-\x1f\x7f]+$/u.test(message)||![1,24,168].includes(hours)){
-    copy('noticeStatus','Enter a notice of up to 400 characters.');return;
-  }
-  resetNoticeReview();
-  noticeDraft={message,hours};
-  copy('noticeReviewText',message);
-  copy('noticePublish',activeSiteNotice?'Replace live notice':'Publish notice');
-  copy('noticeStatus','');
-  $('noticeReview').hidden=false;
-});
-async function saveSiteNotice(action){
-  if(!manageAccount||!noticeReady||noticeBusy||!usersAllowed||!user)return;
-  const draft=noticeDraft,current=activeSiteNotice,id=user.id,turn=++noticeTurn;
-  if(action==='publish'&&!draft || action==='clear'&&!current)return;
-  noticeBusy=true;
-  for(const key of ['noticePreview','noticePublish','noticeRemove','noticeConfirmRemove'])$(key).disabled=true;
-  copy('noticeStatus','Saving…');
-  try{
-    const value=await callSiteNotice({action,expected_id:current?.id??null,wanted_message:draft?.message??null,hours_live:draft?.hours??null});
-    if(turn!==noticeTurn||user?.id!==id)return;
-    if(action==='publish'&&!value || action==='clear'&&value)throw Error('Unexpected notice state');
-    paintSiteNotice(value);resetNoticeReview();
-    if(action==='publish')$('noticeMessage').value='';
-    copy('noticeStatus',action==='publish'?'Notice published.':'Notice taken down.');
-    window.dispatchEvent(new Event('raceiq:notice-change'));
-  }catch{
-    if(turn===noticeTurn&&user?.id===id){
-      copy('noticeStatus','Couldn’t save. Check the live notice and try again.');
-      resetNoticeReview();void refreshSiteNoticeAdmin();
-    }
-  }finally{
-    if(user?.id===id){
-      for(const key of ['noticePublish','noticeRemove','noticeConfirmRemove'])$(key).disabled=false;
-      if(turn===noticeTurn){noticeBusy=false;$('noticePreview').disabled=false;}
-    }
-  }
-}
-$('noticePublish').addEventListener('click',()=>void saveSiteNotice('publish'));
-$('noticeRemove').addEventListener('click',()=>{
-  if(!noticeReady||noticeBusy||!activeSiteNotice)return;
-  resetNoticeReview();$('noticeConfirmRemove').hidden=false;
-});
-$('noticeConfirmRemove').addEventListener('click',()=>{
-  if(!$('noticeConfirmRemove').hidden)void saveSiteNotice('clear');
-});
-async function checkUsersAllowed(id) {
-  const result = await usersRpc(null).catch(() => null);
-  if (user?.id !== id || !manageAccount) return;
-  usersAllowed = result?.allowed === true;
-  paint();
-}
-function closeUsers(restoreFocus = false) {
-  ++usersRequest;
-  usersOpen = false;
-  clearTimeout(usersSearchTimer);
-  usersSearchTimer = null;
-  usersSearch.value = '';
-  usersSort.value = 'newest';
-  $('usersPanel').hidden = true;
-  $('usersNav').hidden = true;
-  $('usersList').textContent = '';
-  copy('usersSummary','');copy('usersActive','');
-  $('openUsers').setAttribute('aria-expanded','false');
-  if (restoreFocus) $('openUsers').focus();
-}
-async function loadUsers(page,quiet=false) {
-  if (!usersOpen || !usersAllowed || !user) return;
-  const token = ++usersRequest;
-  if(!quiet){
-    $('usersList').textContent = '';
-    $('usersNav').hidden = true;
-    copy('usersSummary','Loading accounts…');
-  }
-  const query = usersSearch.value.trim();
-  const result = await usersRpc(page,query,usersSort.value || 'newest').catch(() => null);
-  if (!usersOpen || token !== usersRequest) return;
-  if (!Number.isSafeInteger(result?.total) || !Array.isArray(result.users)) {
-    if(quiet)copy('usersActive','Couldn’t refresh activity just now.');
-    else copy('usersSummary','Couldn’t load accounts. Close and reopen Users to try again.');
-    return;
-  }
-  if (!result.users.length && page > 0) return loadUsers(0);
-  usersPage = page;
-  const count = result.total;
-  const first = page * 25 + 1;
-  const shown = count > 25 ? ' · Showing ' + first + '–' + (first + result.users.length - 1) : '';
-  const total = result.registered_total ?? count;
-  const label = query
-    ? (count ? count + ' of ' + total + ' accounts match' : 'No matching accounts')
-    : count + (count === 1 ? ' registered account' : ' registered accounts');
-  if(!quiet||$('usersSummary').textContent!==label+shown)copy('usersSummary', label + shown);
-  copy('usersActive',Number.isSafeInteger(result.active_total)?result.active_total+' active now · seen in the last 2 minutes':'');
-  const list=$('usersList');
-  const openRows=new Set(Array.from(list.querySelectorAll?.('details[open]')??[],row=>row.dataset.email));
-  const focusedEmail=document.activeElement?.closest?.('details[data-email]')?.dataset.email;
-  list.textContent='';
-  const ukDate = new Intl.DateTimeFormat('en-GB',{
-    dateStyle:'medium',timeStyle:'short',timeZone:'Europe/London'
-  });
-  for (const record of result.users) {
-    const row = document.createElement('li');
-    const disclosure = document.createElement('details');
-    const address = document.createElement('summary');
-    const details = document.createElement('span');
-    const date = Date.parse(record.signed_up_at || '');
-    address.textContent = record.email;
-    disclosure.dataset.email=record.email;
-    disclosure.open=openRows.has(record.email);
-    if(record.active_now===true){
-      const badge=document.createElement('b');
-      badge.className='users-active-badge';badge.textContent='Active now';address.append(badge);
-    }
-    details.textContent = (Number.isFinite(date) ? 'Joined ' + ukDate.format(date) + ' UK time · ' : '')
-      + (record.verified === true ? 'Email verified' : 'Email not yet verified');
-    disclosure.append(address);
-    const name = [record.first_name,record.last_name].filter(value => typeof value === 'string' && value.trim()).map(value => value.trim()).join(' ');
-    if (name) {
-      const nameLine = document.createElement('span');
-      nameLine.textContent = name;
-      disclosure.append(nameLine);
-    }
-    disclosure.append(details);
-    const seen=Date.parse(record.last_seen_at||'');
-    if(Number.isFinite(seen)){
-      const last=document.createElement('span');
-      last.textContent='Last seen '+ukDate.format(seen)+' UK time';
-      disclosure.append(last);
-    }
-    row.append(disclosure);
-    list.append(row);
-    if(focusedEmail===record.email)address.focus({preventScroll:true});
-  }
-  $('previousUsers').disabled = page === 0;
-  $('nextUsers').disabled = (page + 1) * 25 >= count;
-  $('usersNav').hidden = count <= 25;
-}
-$('openUsers').addEventListener('click', () => {
-  if (!manageAccount || !usersAllowed || !user || busy) return;
-  if (usersOpen) return closeUsers(true);
-  stopAutoOpen();
-  usersOpen = true;
-  $('usersPanel').hidden = false;
-  $('openUsers').setAttribute('aria-expanded','true');
-  $('usersHeading').focus();
-  void loadUsers(0);
-});
-$('closeUsers').addEventListener('click', () => closeUsers(true));
-function searchUsers(delay) {
-  if (!usersOpen) return;
-  ++usersRequest;
-  clearTimeout(usersSearchTimer);
-  $('usersList').textContent = '';
-  $('usersNav').hidden = true;
-  copy('usersSummary', 'Searching…');
-  if (!delay) {
-    usersSearchTimer = null;
-    void loadUsers(0);
-  } else {
-    usersSearchTimer = setTimeout(() => {
-      usersSearchTimer = null;
-      void loadUsers(0);
-    }, delay);
-  }
-}
-usersSearch.addEventListener('input', () => searchUsers(250));
-usersSort.addEventListener('change', () => searchUsers(0));
-$('usersSearchForm').addEventListener('submit', event => {
-  event.preventDefault();
-  searchUsers(0);
-});
-$('clearUsersSearch').addEventListener('click', () => {
-  usersSearch.value = '';
-  searchUsers(0);
-  usersSearch.focus();
-});
-$('previousUsers').addEventListener('click', () => { if (usersPage > 0) void loadUsers(usersPage - 1); });
-$('nextUsers').addEventListener('click', () => { if (!$('nextUsers').disabled) void loadUsers(usersPage + 1); });
-setInterval(()=>{
-  if(!document.hidden&&usersOpen&&usersSearchTimer===null&&$('usersSummary').textContent!=='Loading accounts…')void loadUsers(usersPage,true);
-},30000);
-addEventListener('pagehide', () => closeUsers());
 async function checkDeletionAllowed(id) {
   const ok = await deletionRequest('raceiq_account_deletion_allowed').catch(() => false);
   if (user?.id !== id || !manageAccount) return;
@@ -1618,7 +1275,7 @@ $('cancelDeleteAccount').addEventListener('click', () => {
     status('Account deletion cancelled.');
   });
 });
-out.addEventListener('click', () => { stopAutoOpen(); closeUsers(); void run(signOut); });
+out.addEventListener('click', () => { stopAutoOpen(); void run(signOut); });
 // Wait for a click to land before hiding the countdown, otherwise a button can move between press and release.
 for (const action of ['click', 'keydown', 'wheel'])
   document.addEventListener(action, stopAutoOpen, { capture:true, passive:true });
