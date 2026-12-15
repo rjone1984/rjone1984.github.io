@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-8cNS0OiVmAnnU2/83bs1qA2TebdFOQ2C2BrunLWbc9k='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-H/etGAnSLF7CbrF+W9wX9rEvJ8qIbM85lFnuxP2HnII='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -62,6 +62,7 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
     }
 
 :root[data-app-theme="light"]{color-scheme:light}:root[data-app-theme="dark"]{color-scheme:dark}
+.sample-stall{display:block;color:var(--muted);font-size:.78em;font-weight:500}
 
 /* Presentation only. Do not override win, place or loss colours. */
 :root[data-app-palette="midnight"]{--pal-header:#142743;--pal-header-end:#253f66;--pal-mint:#b7d6ff;--pal-light-page:#edf3fb;--pal-light-card:#ffffff;--pal-light-wash:#e7effb;--pal-light-line:#aabfd6;--pal-light-ink:#17283f;--pal-light-muted:#43566b;--pal-light-accent:#254e86;--pal-light-on:#ffffff;--pal-light-hover:#dce8f8;--pal-dark-page:#101728;--pal-dark-card:#1a2741;--pal-dark-wash:#26395a;--pal-dark-line:#5b7599;--pal-dark-ink:#eef5ff;--pal-dark-muted:#c0d1e9;--pal-dark-accent:#aacaFF;--pal-dark-on:#10243d;--pal-dark-hover:#2b4163}
@@ -160,12 +161,12 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
 <section class="demo" aria-labelledby="sample-title">
 <div class="demo-head"><span class="badge">Illustrative preview</span><h2 id="sample-title">Sandmere · Sample meeting</h2><p>Fictional runners and results. This isn’t today’s racing.</p></div>
 <details open><summary><strong>13:40 · Racecard</strong><span>1 mile · 8 runners</span></summary>
-<div class="detail"><p>Three of the eight fictional runners are shown below.</p><p><strong>Harbour Slate</strong> · Stall 3 · Official rating 78</p><p>Moorland Signal · Stall 5 · Official rating 80</p><p>Silver Quay · Stall 1 · Official rating 76</p>
+<div class="detail"><p>Three of the eight fictional runners are shown below.</p><p><strong>Harbour Slate</strong><span class="sample-stall">Stall 3 · Official rating 78</span></p><p><strong>Moorland Signal</strong><span class="sample-stall">Stall 5 · Official rating 80</span></p><p><strong>Silver Quay</strong><span class="sample-stall">Stall 1 · Official rating 76</span></p>
 <details class="demo-form"><summary>Form &amp; runner details</summary>
-<p><strong>Harbour Slate</strong></p>
+<p><strong>Harbour Slate</strong><span class="sample-stall">Stall 3</span></p>
 <p><strong>Last run:</strong> Finished 2nd.</p>
 <p><strong>Previous runs:</strong> Won the run before that; finished 4th three starts ago.</p>
-<p><strong>Today’s race:</strong> Stall 3 · Carries 9 st 2 lb · Official rating 78.</p>
+<p><strong>Today’s race:</strong> Carries 9 st 2 lb · Official rating 78.</p>
 <p class="form-tip">The official rating is the handicapper’s mark. The weight shown is what the horse carries in this race.</p>
 </details></div></details>
 <details><summary><strong>13:40 · RaceIQ pick</strong><span>Before the race</span></summary><div class="detail"><p><strong>Harbour Slate · 31% estimated win chance</strong></p><p>Finished second last time and won the race before that. Moorland Signal has the higher official rating, so the top pick and highest-rated horse are different.</p><p>Highest official rating: <strong>Moorland Signal</strong> · 24% estimated win chance</p></div></details>
