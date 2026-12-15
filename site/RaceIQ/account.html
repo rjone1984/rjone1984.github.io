@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-+Qw0JJ9ZcLZ0U8pM/joIUQ/fbSG/TCBV+DxWy4sqh7E='; script-src 'sha256-Pf9CT4TX70lJ5WywVslvZe6V6LpZtDeQayUAzKoDSk8='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-+Qw0JJ9ZcLZ0U8pM/joIUQ/fbSG/TCBV+DxWy4sqh7E='; script-src 'sha256-5G1QQB4xaJ37bvEOf2z9wVRWoaBsUxlYZ81Fqc6AuqQ='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -265,6 +265,12 @@ main>.site-notice,.account-body>.site-notice{width:100%;margin-block:0 1rem}
         <option value="compact">Compact</option>
       </select>
       <p id="appViewHelp" class="small">These settings follow your account. Compact keeps the main picks visible and tucks the explanations under Race details.</p>
+      <label for="appMorningWatchlist">Morning Watchlist roundup</label>
+      <select id="appMorningWatchlist" aria-describedby="appMorningWatchlistHelp">
+        <option value="off">Off</option>
+        <option value="on">Show in RaceIQ</option>
+      </select>
+      <p id="appMorningWatchlistHelp" class="small">See one roundup after today’s racecards are published if any of your followed horses, jockeys or trainers are on the cards. This setting follows your account.</p>
       <p id="appViewStatus" class="small" role="status"></p>
       <label for="appTheme">Theme</label>
       <select id="appTheme" aria-describedby="appThemeHelp">
@@ -1016,7 +1022,7 @@ async function usersRpc(pageNumber, query = '', ordering = 'newest') {
   });
   return response.ok ? await response.json() : null;
 }
-const appFields={appOpeningTab:['raceiq_open_tab',['racecards','live','follows']],appRacecardView:['raceiq_card_view',['detailed','compact']]};
+const appFields={appOpeningTab:['raceiq_open_tab',['racecards','live','follows']],appRacecardView:['raceiq_card_view',['detailed','compact']],appMorningWatchlist:['raceiq_morning_watchlist',['off','on']]};
 let appPrefsTurn=0,appPrefsBusy=false;
 function syncAccountAppearance(){
   try{
