@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-4op5A2RyLDMl5juTSaVM9juqQ9e1MQ890zzOv0j5HwM='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-s4koZ1ew9mWrUMJNq96eKkanFdLrtF3LHCV+Io8z8ww='; script-src 'sha256-5hZzyNGi6Lgi899No9+arydKXGekwl05A5PA12smVTk='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_founding_signup_open">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -162,6 +162,62 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 :root[data-app-palette="gold"] :is(#races .forecast-meeting-heading,#today-meetings .today-meeting>summary){background-image:var(--rq-gold-meeting-rule);background-repeat:no-repeat;background-position:left bottom;background-size:100% 1px;border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(#races .meeting[open]>.forecast-meeting-heading,#today-meetings .today-meeting[open]>summary){background-image:var(--rq-gold-meeting-rule);border-bottom-color:transparent}
 :root[data-app-palette="gold"] :is(time,.race-time,.mobile-race-time,.mobile-meeting-times,.result-time,.odds-card-head h3,.odds-price,.model-odds,.field-odds,.history-price-source,.today-saved-finish-price){font-variant-numeric:tabular-nums}
+
+/* RaceIQ controls: share presentation by role while screens own their layout.
+   Main navigation, segmented choices, text links, and status colours stay distinct. */
+:root{
+  --rq-control-height:44px;
+  --rq-control-radius:10px;
+  --rq-control-line:var(--line,var(--hairline));
+  --rq-control-surface:var(--card,var(--surface));
+  --rq-control-accent:var(--segment-fill,var(--accent));
+  --rq-control-on:var(--segment-ink,var(--on));
+  --rq-control-hover:var(--hover-surface,var(--quiet,var(--wash)));
+  --rq-field-line:color-mix(in srgb,var(--muted) 68%,var(--rq-control-line));
+}
+
+:where(#dashboard,.account-body,#race-save-dialog) :is(select,textarea,input:not([type]),input:is([type="search"],[type="text"],[type="email"],[type="password"],[type="number"],[type="date"])){
+  box-sizing:border-box;min-height:var(--rq-control-height);
+  border-radius:var(--rq-control-radius);border:1px solid var(--rq-field-line);
+  background-color:var(--rq-control-surface);color:var(--ink);
+  font-size:max(16px,1em);
+}
+/* These filters have existing sizing and layouts; only their paint is shared. */
+#dashboard :is(#course-filter,#top3-course,#history-window,#history-date,#history-from,#history-to),
+#race-save-dialog select{
+  border-radius:var(--rq-control-radius);border-color:var(--rq-field-line);
+}
+.account-body :is(.app-preferences select,#watchlistDefault){
+  border-radius:var(--rq-control-radius);border-color:var(--rq-field-line);
+}
+
+:is(.hero-actions .cta,.account-body .primary,.account-body .open-raceiq,#dashboard .owner-primary,#race-save-dialog .refresh){
+  box-sizing:border-box;min-height:var(--rq-control-height);border-radius:var(--rq-control-radius);
+}
+:is(.hero-actions .cta:not(.cta-login),.account-body .primary:not(.destructive),.account-body .open-raceiq,#dashboard .owner-primary,#race-save-confirm:not(:disabled)),
+#preview-signup[hidden]+.cta-login{
+  background:var(--rq-control-accent);color:var(--rq-control-on);
+  border:1px solid var(--rq-control-accent);
+}
+:is(.hero-actions .cta-login,.account-body .secondary,#dashboard .refresh,#dashboard .follow-toggle,#race-save-dialog .refresh):not(:where(#next-race,.owner-primary,#race-save-confirm,#follow-confirm-remove,#noticeConfirmRemove,#preview-signup[hidden]+.cta-login)){
+  box-sizing:border-box;min-height:var(--rq-control-height);border-radius:var(--rq-control-radius);
+  border:1px solid var(--rq-control-line);background:var(--rq-control-surface);color:var(--accent);
+}
+:is(.hero-actions .cta-login,.account-body .secondary,#dashboard .refresh,#dashboard .follow-toggle,#race-save-dialog .refresh):not(:where(#next-race,.owner-primary,#race-save-confirm,#follow-confirm-remove,#noticeConfirmRemove,#preview-signup[hidden]+.cta-login,:disabled)):hover{
+  background:var(--rq-control-hover);
+}
+:is(#follow-confirm-remove,#noticeConfirmRemove){
+  border:1px solid var(--bad-text);border-radius:var(--rq-control-radius);background:var(--bad-fill);color:var(--bad-text);
+}
+
+/* A common keyboard ring, without overriding the high-contrast header ring. */
+:where(.account-body,#dashboard,#race-save-dialog,.hero-actions) :is(button,input,select,textarea,.cta,.open-raceiq):focus-visible{
+  outline:2px solid var(--accent);outline-offset:3px;
+}
+
+/* The countdown and winning post remain; only the Christmas sleigh moves. */
+:is(.site-nav,.palette-snow-target) .brand-gallop,
+.site-nav .race-strip-horses{display:none}
 
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
