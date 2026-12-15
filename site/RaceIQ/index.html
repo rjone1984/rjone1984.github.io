@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="same-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-NN2TkDPSXs1Aaaipg5LqVr0EfeqKutW/2WaLMo0dj5Q='; script-src 'sha256-pVJiXMWvM74CYk3YSTIECB3QE+P5J6LTrA0pt/8Ox+Q='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-id2PWazXG0pa5MdXtXwl62mzull2APUabz3zuSbPmgw='; script-src 'sha256-pVJiXMWvM74CYk3YSTIECB3QE+P5J6LTrA0pt/8Ox+Q='; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co/rest/v1/rpc/raceiq_site_notice">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Preview RaceIQ</title>
 <style>
@@ -112,6 +112,23 @@ footer{padding:14px 0 20px;color:var(--muted);font-size:.82rem}
 
 [data-app-palette="christmas"] .privacy-brand-icon{display:none}
 [data-app-palette="christmas"] .maintenance-brand .palette-sleigh{width:clamp(76px,24vw,104px);height:auto}
+
+@media(prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition{pointer-events:none}
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){
+    animation-duration:150ms;
+    animation-timing-function:ease-out;
+  }
+  .account-body :is(#emailForm,#codeForm,#setPasswordForm,#nameForm,#session,#watchlistDefaultSection,
+                    #noticeAdmin,#usersPanel,#deletePanel,#signupNames,#confirmPasswordField):not([hidden]){
+    animation:raceiq-pane-enter 145ms ease-out;
+  }
+  @keyframes raceiq-pane-enter{
+    from{opacity:.76;transform:translateY(4px)}
+    to{opacity:1;transform:none}
+  }
+}
 
 .site-notice{width:min(var(--content-width,58rem),calc(100% - var(--page-gutter,18px)*2));margin:.7rem auto 1rem;padding:.55rem .75rem;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:.55rem;background:var(--quiet,var(--wash));color:var(--ink);border:1px solid var(--hairline,var(--line));border-radius:.75rem;font-size:.9rem}
 .site-notice[hidden]{display:none!important}

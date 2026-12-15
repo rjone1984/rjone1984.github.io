@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-ZX5ZC/ppbMnfPKf5QuOlBO94qk9DeTYVEVVU3raoWkY='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self'; script-src 'sha256-GgpD3c0zNzb5a2v6vfECwhDF42E4zqoZPlrc6ZNUJ+0='; style-src 'sha256-0Xh7IuXjNErG8pYvEQiF1mpL+MUvK1P32Tjjpdsd1kA='">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="./raceiq-icon.svg">
 <title>Privacy notice | RaceIQ</title>
@@ -75,6 +75,23 @@ a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px sol
 
 [data-app-palette="christmas"] .privacy-brand-icon{display:none}
 [data-app-palette="christmas"] .maintenance-brand .palette-sleigh{width:clamp(76px,24vw,104px);height:auto}
+
+@media(prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition{pointer-events:none}
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){
+    animation-duration:150ms;
+    animation-timing-function:ease-out;
+  }
+  .account-body :is(#emailForm,#codeForm,#setPasswordForm,#nameForm,#session,#watchlistDefaultSection,
+                    #noticeAdmin,#usersPanel,#deletePanel,#signupNames,#confirmPasswordField):not([hidden]){
+    animation:raceiq-pane-enter 145ms ease-out;
+  }
+  @keyframes raceiq-pane-enter{
+    from{opacity:.76;transform:translateY(4px)}
+    to{opacity:1;transform:none}
+  }
+}
 </style>
 </head>
 <body>

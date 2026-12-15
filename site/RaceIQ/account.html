@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-+Qw0JJ9ZcLZ0U8pM/joIUQ/fbSG/TCBV+DxWy4sqh7E='; script-src 'sha256-5G1QQB4xaJ37bvEOf2z9wVRWoaBsUxlYZ81Fqc6AuqQ='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src https://aabkozogxcwkxtjzbkoa.supabase.co; style-src 'sha256-RiHrjzkx3f/eBTxBib44sAkhShXoUVWA6zmooLxuBh8='; script-src 'sha256-5G1QQB4xaJ37bvEOf2z9wVRWoaBsUxlYZ81Fqc6AuqQ='"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="raceiq-icon.svg"><title>RaceIQ | Account</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color-scheme:light dark;--ink:#15252a;--muted:#42545a;--surface:#fff;--page:#edf2f4;--line:#cbd8d8;--field:#7a908d;--wash:#eaf5ef;--accent:#145941;--on:#fff;--header:#10282e;--header-end:#254147;--mint:#84e3b1;--shadow:#10282e0c;--error:#9c2c25}
 @media(prefers-color-scheme:dark){
@@ -174,6 +174,23 @@ a{color:var(--accent);text-underline-offset:.2em}.small{font-size:.85rem}.error{
 
 [data-app-palette="christmas"] .privacy-brand-icon{display:none}
 [data-app-palette="christmas"] .maintenance-brand .palette-sleigh{width:clamp(76px,24vw,104px);height:auto}
+
+@media(prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition{pointer-events:none}
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){
+    animation-duration:150ms;
+    animation-timing-function:ease-out;
+  }
+  .account-body :is(#emailForm,#codeForm,#setPasswordForm,#nameForm,#session,#watchlistDefaultSection,
+                    #noticeAdmin,#usersPanel,#deletePanel,#signupNames,#confirmPasswordField):not([hidden]){
+    animation:raceiq-pane-enter 145ms ease-out;
+  }
+  @keyframes raceiq-pane-enter{
+    from{opacity:.76;transform:translateY(4px)}
+    to{opacity:1;transform:none}
+  }
+}
 
 .site-notice{width:min(var(--content-width,58rem),calc(100% - var(--page-gutter,18px)*2));margin:.7rem auto 1rem;padding:.55rem .75rem;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:.55rem;background:var(--quiet,var(--wash));color:var(--ink);border:1px solid var(--hairline,var(--line));border-radius:.75rem;font-size:.9rem}
 .site-notice[hidden]{display:none!important}
