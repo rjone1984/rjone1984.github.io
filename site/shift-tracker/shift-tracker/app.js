@@ -1441,97 +1441,6 @@ function trackerShiftCardsDate() {
 }
 let refreshTrackerShiftCards = () => {
 };
-const myShiftPreference = "padeswood-my-team-v1";
-const myShiftHorizon = 14;
-const myShiftDateFormat = new Intl.DateTimeFormat("en-GB", {weekday:"short",day:"numeric",month:"short"});
-let myShiftTeam = "";
-try {
-  const saved = localStorage.getItem(myShiftPreference);
-  if (teamCodes.includes(saved)) myShiftTeam = saved;
-} catch {}
-
-function myShiftIsWork(code) {
-  return code === "D" || code === "N";
-}
-function myShiftDate(date) {
-  return h("time", {datetime:trackerDateKey(date)}, myShiftDateFormat.format(date));
-}
-function renderMyShift() {
-  const selector = h("select", {id:"my-shift-team"},
-    h("option", {value:""}, "Choose team"),
-    teamCodes.map(team => h("option", {value:team}, "Shift " + team)));
-  selector.value = myShiftTeam;
-  const todayLine = h("p", {class:"my-shift-today"});
-  const note = h("p", {class:"my-shift-note"});
-  const details = h("div", {class:"my-shift-details", "aria-live":"polite"});
-  const card = h("section", {class:"card my-shift-card", "aria-labelledby":"my-shift-title"},
-    h("div", {class:"my-shift-heading"},
-      h("div", {}, h("h2", {id:"my-shift-title"}, "My Shift"), todayLine),
-      h("label", {for:"my-shift-team"}, "My team", selector)),
-    details, note);
-  let revision = 0;
-  function paint() {
-    const turn = ++revision;
-    const team = myShiftTeam;
-    const date = TODAY;
-    const record = rotaRows.get(trackerDateKey(date))?.[team];
-    details.replaceChildren();
-    details.hidden = !team;
-    note.textContent = team ? "Standard rota. Personal swaps aren’t included." : "Pick A–E to see your next shift and days off.";
-    if (!team) {
-      todayLine.textContent = "Your rota at a glance";
-      card.style.removeProperty("--my-shift-colour");
-      return;
-    }
-    card.style.setProperty("--my-shift-colour", SHIFTS.find(shift => shift.id === team).color);
-    function paintToday(current) {
-      todayLine.textContent = current === "D" ? "Day shift today" : current === "N" ? "Night shift today" :
-        current === "O" || current === "X" ? "Off today" : "Checking today’s shift…";
-    }
-    paintToday(record?.[0]);
-    const days = Array.from({length:myShiftHorizon + 1}, (_, offset) => addDays(date, offset));
-    const keys = days.map(trackerDateKey);
-    function paintDates() {
-      if (turn !== revision || !card.isConnected || date !== TODAY) return;
-      const codes = keys.map(key => rotaRows.get(key)?.[team]?.[0]);
-      paintToday(codes[0]);
-      const next = codes.findIndex((code, i) => i > 0 && myShiftIsWork(code));
-      const off = codes.findIndex(code => code === "O" || code === "X");
-      const back = off < 0 ? -1 : codes.findIndex((code, i) => i > off && myShiftIsWork(code));
-      const nextText = next < 0 ? "Not shown in the next 14 days" :
-        [myShiftDate(days[next]), codes[next] === "N" ? " · Night shift" : " · Day shift"];
-      const offText = off < 0 ? "Not shown in the next 14 days" :
-        back < 0 ? ["From ", myShiftDate(days[off])] :
-        off === 0 ? ["Through ", myShiftDate(days[back - 1])] :
-        back - off === 1 ? myShiftDate(days[off]) :
-        [myShiftDate(days[off]), " to ", myShiftDate(days[back - 1])];
-      details.replaceChildren(h("dl", {},
-        h("div", {}, h("dt", {}, "Next shift"), h("dd", {}, nextText)),
-        h("div", {}, h("dt", {}, off === 0 ? "Days off now" : "Next days off"), h("dd", {}, offText))));
-    }
-    if (hasRota(keys)) {
-      queueMicrotask(paintDates);
-      return;
-    }
-    details.textContent = "Checking your upcoming shifts…";
-    void loadRota(keys).then(paintDates, () => {
-      if (turn !== revision || !card.isConnected || date !== TODAY) return;
-      details.replaceChildren(h("p", {}, "Couldn’t load your upcoming shifts. ",
-        h("button", {type:"button",class:"today-btn",onClick:paint}, "Try again")));
-    });
-  }
-  selector.addEventListener("change", () => {
-    myShiftTeam = teamCodes.includes(selector.value) ? selector.value : "";
-    try {
-      if (myShiftTeam) localStorage.setItem(myShiftPreference, myShiftTeam);
-      else localStorage.removeItem(myShiftPreference);
-    } catch {}
-    paint();
-  });
-  paint();
-  return card;
-}
-
 function renderTrackerReady() {
   const _0xf33727 = {
       "DqBAB": function (_0x3a617c, _0xb1dd9c) {
@@ -1630,7 +1539,6 @@ function renderTrackerReady() {
       "margin": "0 0 14px"
     }
   }, "Padeswood Shift Tracker"));
-  if (_0x538de3 === "Today") _0x56b55a.appendChild(renderMyShift());
   function buildShiftCards(date) {
     const _0x4572ab = h("div", {
       "id": "tracker-shift-cards",
